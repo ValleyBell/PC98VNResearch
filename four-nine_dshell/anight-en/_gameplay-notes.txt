@@ -1,0 +1,89 @@
+# Gameplay Info
+
+## Technical info about stats
+
+- The character stats are stored in the following variables:
+  - Tillis: r60..r67
+  - Emaris: r72..r79
+  - parameters:
+    1. emotion (r60/r72)
+    2. mood (r61/r73)
+    3. love (r62/r74)
+    4. sensitivity (r63/r75)
+    5. wisdom (r64/r76)
+    6. fatigue (r65/r77)
+    7. demonic (r66/r78)
+    8. life (r67/r79)
+- When updating stats, the game calls AN_SUB, function r519=11, r520=character ID (0 = Tillis, 1 = Emaris)
+  - r533/r535/r537 = stat type to change (1 = emotion .. 7 = demonic, parameter "life" can not be changed)
+  - r534/r536/r538 = amount of change
+
+## Prologue, part 1
+
+- When Emaris and Tillis meet each other the first time, the choices determine their initial stats. (PR01.DSR)
+  - Look twice, then choose: ティリス「あの・・・、あなた・・・だあれ？」 / Tillis: “Um... who are you?”
+    - parameter type 1 [r31 = 1]
+      - Tillis: 17, 14, 26, 20, 15, 23, 100
+      - Emaris: 23, 27, 18, 15, 17, 17, 100
+  - Look twice, then choose: エマリス「にゃは💓、かあいいおんなのこ〜💓」 / Emaris: “Nya-ha💓, cute little girl~💓”
+    - parameter type 2 [r31 = 2]
+      - Tillis: 15, 23, 20, 18, 12, 16, 100
+      - Emaris: 22, 18, 16, 14, 12, 25, 100
+  - Talk twice, then choose: ティリス「・・・・・・・・・・・・」 / Tillis: “...”
+    - parameter type 3 [r31 = 3]
+      - Tillis: 17, 14, 13, 28, 24, 23, 100
+      - Emaris: 16, 24, 28, 26, 18, 18, 100
+  - Talk twice, then choose: エマリス（ちょっぴり驚かせちゃおっかな💓） / Emaris: (Maybe I'll surprise her a little.💓)
+    - parameter type 4 [r31 = 4]
+      - Tillis: 15, 22, 18, 17, 23, 16, 100
+      - Emaris: 29, 24, 12, 17, 23, 26, 100
+- If you instead skip the prologue entirely, you get a different set of initial stats:
+  - parameter type 5 [r31 = 5]
+    - Tillis: 17, 17, 17, 17, 17, 20, 100
+    - Emaris: 17, 17, 17, 17, 17, 20, 100
+
+## Prologue, part 2
+
+- while waiting for Emaris:
+  - 伯爵「ティリス、貴方は人間を知っているか・・・」 / Count: “Tillis, do you know humans...” (PR05.DSR)
+    - Tillis: emotion +2, love +2, demonic +2
+  - 伯爵「・・・・・・・・・・・・・・・」 / Count: “..............................”
+    - Tillis: emotion +3, love +3, sensitivity +2
+- when wondering about how to catch a human: (PR07.DSR)
+  - ティリス「執事さんに教えてもらうのがいいかな・・・」 / Tillis: “Maybe we should ask the butler...”
+    - choice result:
+      - Tillis: love +1, wisdom +1, fatigue +0
+      - Emaris: emotion -2, mood +3, love -2
+    - during the following dialogue:
+      - Tillis: emotion -2, sensitivity -2, wisdom +3
+    - *summary of stats for this route:*
+      - Tillis: emotion -2, love +1, sensitivity -2, wisdom +4
+      - Emaris: emotion -2, mood +3, love -2
+  - エマリス「あたし、お義兄さまに教えてもらってくる❢」 / Emaris: “I'll go ask my brother-in-law!”
+    - This results in a H scene later.
+    - castle main hall (PR09)
+      - choice how to drain life force:
+        - 伯爵「エマリス、私の精気を奪わせてやろうか・・・」 / Count: “Emaris, shall I let you drain my life force...”
+          - Emaris: emotion +3, love +2, demonic +3
+        - 伯爵「そういう事はカルルに聞けばいいだろう・・・」 / Count: “You should ask Karl about such things...”
+          - Emaris: emotion +2, love +2, wisdom +3
+      - following dialogue (regardless of previous choice):
+        - Emaris: emotion +2, mood +2, love +3
+    - bed room / H scene (PR10)
+      - no meaningful choices
+    - back in castle main hall (PR11)
+      - Tillis: emotion +2, love +2, wisdom +3
+      - Emaris: emotion +2, love +3, wisdom +2
+    - *summary of stats for this route:*
+      - Tillis: emotion +2, love +2, wisdom +3
+      - Emaris: emotion +6..+7, mood +2, love +10, wisdom +2..+5, demonic +0..+3
+- when about to leave for the trial (PR12.DSR)
+  - Tillis: emotion +2, mood -5, sensitivity +5
+  - Emaris: emotion +2, mood -5, sensitivity +5
+  - When the count has something to tell before leaving:
+    - 伯爵「天使という種族に出会ったら気をつける事だ・・・」 / Count: “Be careful if you encounter a race called angels...”
+      - Tillis: emotion +3, love +3, wisdom +5
+      - Emaris: emotion +2, love +3, wisdom +6
+    - 伯爵「貴方が小さいという事は承知の上だが・・・」 / Count: “I know you're small, but...”
+      - no stats changes
+

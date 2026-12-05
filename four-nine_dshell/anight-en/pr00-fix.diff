@@ -1,0 +1,11 @@
+--- a/PR00.ASM	2026-11-23 23:25:18.941540500 +0100
++++ b/PR00.ASM	2026-11-23 23:44:06.355531400 +0100
+@@ -564,7 +564,7 @@
+ 	GPASET	1
+ 	MOV	r600, 1
+ 	DUMMY5F
+-	JPIDX	r535, 2, [loc_0FB6, loc_0F62]
++	JPIDX	r535, 2, [loc_0F62, loc_0FB6]	; fixed selection -Valley Bell
+ loc_0F62:
+ 	DUMMY5E
+ 	MOV	r519, 1

@@ -1,0 +1,28 @@
+--- a/RUN.ASM	2026-11-23 23:24:36.882818100 +0100
++++ b/RUN.ASM	2026-12-05 18:08:54.030326000 +0100
+@@ -56,6 +56,25 @@
+ 	IMGLD	17, "\x01FROSE.P"
+ 	IMGLD	18, "\x01PARAW.P"
+ 	IMGLD	19, "\x01CHIBI.P"
++	
++	GPASET	0
++	TBACTV	0
++	TBSTYLE	0
++	TBOLD	1
++	TBCOORD	10, 112, 30, 11
++	TBOPN
++	TCOLOR	14, 1, 1
++	PRINT	"Note:\r\n"
++	TCOLOR	15, 1, 0x10
++	PRINT	"This is a proof-of-concept and machine translation.\r\n"
++	PRINT	"It covers only the prologue and will be hard to read.\r\n"
++	PRINT	"\r\n"
++	PRINT	"If you are a translator and interested in this game,\r\n"
++	PRINT	"feel free to contact me at:\r\n                valleybell\x40\x67\x6D\x78\x2E\x64\x65"
++	KEYGET2	r871
++	TPOSRES
++	TBCLS
++	
+ 	MOVM	r354, r371, -1
+ 	TBACTV	0
+ 	TBOLD	1

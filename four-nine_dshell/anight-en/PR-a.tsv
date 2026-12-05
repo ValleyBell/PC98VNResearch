@@ -1,0 +1,31 @@
+#file	line,idx	label	type	textbox	text-JP	text-EN
+PR.ASM	304	loc_05E6+3	prt	46x4	プロローグをスキップしますか？	Skip the prologue?
+PR.ASM	323,0	loc_05E6+22	sel	14x2	    は　い    	      Yes     
+PR.ASM	324,1	loc_05E6+23	sel	14x2	    いいえ    	      No      
+PR.ASM	379	loc_0719+13	prt	42x4	      人々が眠る、深く静かな夜・・・\r\n	A deep, quiet night, while people sleep...\r\n
+PR.ASM	385	loc_0719+19	prt	42x4	　　       天使たちは舞い降りる\r\n	    The angels descend\r\n
+PR.ASM	391	loc_0719+25	prt	42x4	　　　　　      　聖なる夜とともに・・・\r\n	        along with the holy night...\r\n
+PR.ASM	418	loc_0719+52	prt	42x4	       人々が眠る、深く静かな夜・・・\r\n	 A deep, quiet night, while people sleep..\r\n
+PR.ASM	424	loc_0719+58	prt	42x4	　　        天使たちは舞い降りる\r\n	     The angels descend,\r\n
+PR.ASM	430	loc_0719+64	prt	42x4	　　　　　       妖艶なる夜とともに・・・\r\n	         along with an enchanting night...\r\n
+PR.ASM	455	loc_0719+89	prt	42x4	　　夜空に黒い翼をはためかせ\r\n	Flapping dark wings against the night sky,
+PR.ASM	466	loc_0719+100	prt	42x4	　　　  愛と死の契りを交わす\r\n	    they exchange a vow of love and death.\r\n
+PR.ASM	477	loc_0719+111	prt	42x4	　　　　    闇夜を翔ける天使たちの物語・・・\r\n	        A story of angels soaring through\r\n            the dark night...\r\n
+PR.ASM	597	loc_0BA2+27	prt	62x5	こうして吸血鬼とサキュバスの二人の少女は出会いました\r\n	And so, the two girls—vampire and succubus—met.\r\n
+PR.ASM	603	loc_0BA2+33	prt	62x5	　 そしていつか二人は人間界への冒険に旅立つのです\r\n	   And one day, the two of them set off on an adventure\r\n       to the human world.\r\n
+PR.ASM	609	loc_0BA2+39	prt	62x5	  \r\n
+PR.ASM	615	loc_0BA2+45	prt	62x5	　　　　 魔族として目覚める為に・・・・・・\r\n	        In order to awaken as a member of the demon race...\r\n
+PR.ASM	719	loc_0EA9+3	prt	62x5	あなたの選択によりゲームの開始ステイタスが決定されました。\r\n	Your choices have determined your starting status in the game.
+PR.ASM	738	loc_0F36+3	prt	62x5	   初期パラメータ　１　をロードしてゲームを開始します\r\n	Load initial parameters 1 and start the game.
+PR.ASM	758	loc_0FB0+3	prt	62x5	   初期パラメータ　２　をロードしてゲームを開始します\r\n	Load initial parameters 2 and start the game.
+PR.ASM	778	loc_102A+3	prt	62x5	   初期パラメータ　３　をロードしてゲームを開始します\r\n	Load initial parameters 3 and start the game.
+PR.ASM	798	loc_10A4+3	prt	62x5	   初期パラメータ　４　をロードしてゲームを開始します\r\n	Load initial parameters 4 and start the game.
+PR.ASM	818	loc_111E+3	prt	62x5	   初期パラメータ　５　をロードしてゲームを開始します\r\n	Load initial parameters 5 and start the game.
+PR.ASM	838	loc_1198+3	prt	62x5	    それでは　魔界　幻想世界　人間界　への扉を開きます\r\n	    And now, I shall open the doors to the Demon Realm,\r\n       the fantasy world, and the human world.
+PR.ASM	844	loc_1198+9	prt	62x5	  \r\n
+PR.ASM	850	loc_1198+15	prt	62x5	             時は少女たちの旅立ちの夜に・・・・・・\r\n	             The time is the night of the girls' departure...
+PR.ASM	1417	loc_1CFB+5	prt	46x4	ティリス「エマリス、どこに出かけようか\j7637」	Tillis: "Emaris, where shall we go?\j7637"
+PR.ASM	1662	loc_210D+5	prt	46x4	ティリス「エマリス、どこに出かけようか\j7637」	Tillis: "Emaris, where shall we go?\j7637"
+PR.ASM	1673,1	str_2159+1	sel	14x5	    王  宮    	 Royal Palace 
+PR.ASM	1674,1	str_2159+2	sel	14x5	 女の子の部屋 	  Girl's Room 
+PR.ASM	1675,1	str_2159+3	sel	14x5	   薔 薇 園   	  Rose Garden 

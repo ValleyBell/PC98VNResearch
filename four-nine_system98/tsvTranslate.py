@@ -413,44 +413,62 @@ def translate_text(text: str) -> typing.Optional[str]:
 		}))
 	#return unicodedata.normalize("NFKC", text)
 	
-	if (translate_req_id % REQS_WAIT) == 0 and translate_req_id > 0:
-		print("Waiting a bit ...", end="", flush=True)
-		time.sleep(REQ_WAIT_TIME)
+	if False:
+		if (translate_req_id % REQS_WAIT) == 0 and translate_req_id > 0:
+			print("Waiting a bit ...", end="", flush=True)
+			time.sleep(REQ_WAIT_TIME)
 
-	req = requests.get("https://translate.google.com/m",
-		params = {
-			"sl": LANGUAGE_SRC, # source language
-			"tl": LANGUAGE_TGT, # target language
-			"q":  text,         # query
-		}
-	)
-	
-	CONTAINER_START_STR = 'result-container">'
-	CONTAINER_END_STR = '</div>'
-	html_data = req.text
-	if DEBUG_OUTPUT_PATH:
-		fname = DEBUG_OUTPUT_PATH + f"05-{translate_req_id:03}_translate-"
-		with open(fname + "request.txt", "wt") as f:
-			f.write(req.request.method + " " + req.request.url + "\n")
-			f.write(str(req.request.headers) + "\n\n")
-			tmp = req.request.url[req.request.url.find('?')+1 :]
-			tmp = requests.utils.unquote(tmp)
-			f.write(tmp + "\n")
-		with open(fname + "result.html", "wt") as f:
-			f.write(html_data)
-	translate_req_id += 1
+		req = requests.get("https://translate.google.com/m",
+			params = {
+				"sl": LANGUAGE_SRC, # source language
+				"tl": LANGUAGE_TGT, # target language
+				"q":  text,         # query
+			}
+		)
+		
+		CONTAINER_START_STR = 'result-container">'
+		CONTAINER_END_STR = '</div>'
+		html_data = req.text
+		if DEBUG_OUTPUT_PATH:
+			fname = DEBUG_OUTPUT_PATH + f"05-{translate_req_id:03}_translate-"
+			with open(fname + "request.txt", "wt") as f:
+				f.write(req.request.method + " " + req.request.url + "\n")
+				f.write(str(req.request.headers) + "\n\n")
+				tmp = req.request.url[req.request.url.find('?')+1 :]
+				tmp = requests.utils.unquote(tmp)
+				f.write(tmp + "\n")
+			with open(fname + "result.html", "wt") as f:
+				f.write(html_data)
+		translate_req_id += 1
 
-	start_pos = html_data.find(CONTAINER_START_STR)
-	if start_pos < 0:
-		print("Web service returned unparseable page!")
-		return None
-	start_pos += len(CONTAINER_START_STR)
-	end_pos = html_data.find(CONTAINER_END_STR, start_pos)
-	if end_pos < 0:
-		print("Web service returned unparseable page!")
-		return None
-	
-	trans_text = html.unescape(html_data[start_pos : end_pos])
+		start_pos = html_data.find(CONTAINER_START_STR)
+		if start_pos < 0:
+			print("Web service returned unparseable page!")
+			return None
+		start_pos += len(CONTAINER_START_STR)
+		end_pos = html_data.find(CONTAINER_END_STR, start_pos)
+		if end_pos < 0:
+			print("Web service returned unparseable page!")
+			return None
+		
+		trans_text = html.unescape(html_data[start_pos : end_pos])
+	else:
+		text_file = "R:/Temp/translate.txt"
+		with open(text_file, "wt", encoding="utf-8") as f:
+			f.write(text)
+		
+		#print(f"Waiting for {text_file} ...", flush=True);
+		tf_mtime_org = os.path.getmtime(text_file)
+		while True:
+			tf_mtime = os.path.getmtime(text_file)
+			if tf_mtime != tf_mtime_org:
+				break
+			time.sleep(0.2)
+		#print("\r" + " "*70 + "\r")
+		
+		with open(text_file, "rt", encoding="utf-8") as f:
+			trans_text = f.read()
+		
 	#print(f"Source text: {text}")
 	#print(f"Translated text: {trans_text}")
 

@@ -26,7 +26,7 @@ The FNT file is usually 6016 bytes large and stores 752 8x8 characters or 188 16
 ANNOTATE = 2
 
 if len(sys.argv) < 3:
-	print("Usage: {} pc98_font.rom pc98_font.bmp".format(sys.argv[0]))
+	print("Usage: {} gao.fnt gao_font.bmp".format(sys.argv[0]))
 	sys.exit(0)
 
 with open(sys.argv[1], "rb") as f:

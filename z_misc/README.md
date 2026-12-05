@@ -21,7 +21,6 @@
   - optional hyphenation via `-p` parameter (Note: requires "PyHyphen" pip package)
 
 - [uk2DlbUnpack.py](uk2DlbUnpack.py) - `DLB` archive unpacker for the format used by the *AyPio UK2* engine [^1]
-- [dshellDlbUnpack.py](dshellDlbUnpack.py) - `DLB` archive unpacker for the format used by the *Four･Nine D-SHELL* engine [^1]
 - [DragonHalf.txt](DragonHalf.txt) - notes about file formats used by the game "Dragon Half", published by Micro Cabin
 - [FrontierUniverse.txt](FrontierUniverse.txt) - hacking notes for "Frontier Universe", published by B.P.S. (mostly information about how the game loads code segments at runtime)
 - [lenam_packer.py](lenam_packer.py) - archive (un-)packer for "Lenam: Sword of Legend", published by Hertz [^1]

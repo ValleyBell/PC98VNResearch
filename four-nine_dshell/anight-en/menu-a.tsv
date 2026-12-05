@@ -1,0 +1,209 @@
+#file	line,idx	label	type	textbox	text-JP	text-EN
+AN_SUB.ASM	21,1	loc_0055+15	sel	14x5	    話  す    	     Talk     
+AN_SUB.ASM	22,2	loc_0055+16	sel	14x5	    使い魔    	   Familiar   
+AN_SUB.ASM	23,3	loc_0055+17	sel	14x5	   血の儀式   	 Blood Ritual 
+AN_SUB.ASM	24,4	loc_0055+18	sel	14x5	   試練終了   	Trial complete
+AN_SUB.ASM	25,5	loc_0055+19	sel	14x5	    移  動    	     Move     
+AN_SUB.ASM	127	loc_025A+2	txt	46x4	「伯爵とカルルは、ただいま外出中です」	"The Count and Karl are currently out.”
+AN_SUB.ASM	141	loc_0299+6	txt	46x4	「伯爵とカルルは、ただいま外出中です」	"The Count and Karl are currently out.”
+AN_SUB.ASM	197	sub_0347+26	txt	46x4	カルル「お嬢さまたちの記録を見てみよっと・・・」	Karl: “I'll take a look at the ladies'\r\nrecords...”
+AN_SUB.ASM	230,1	loc_046B+11	sel	14x5	  日記に書く  	 Write Diary  
+AN_SUB.ASM	231,2	loc_046B+12	sel	14x5	  日記を読む  	  Read Diary  
+AN_SUB.ASM	232,3	loc_046B+13	sel	14x5	ステイタス速度	Display Speed 
+AN_SUB.ASM	233,4	loc_046B+14	sel	14x5	タイトルに戻る	  Go to Title 
+AN_SUB.ASM	234,5	loc_046B+15	sel	14x5	  ゲーム終了  	   End Game   
+AN_SUB.ASM	248	loc_0528+2	txt	46x4	カルル「行動の記録を残しておかなきゃね\j7637」	Karl: “I need to keep a record of our\r\nactions\j7637”
+AN_SUB.ASM	262	loc_0528+16	txt	14x1	  日記に書く  	 Write Diary  
+AN_SUB.ASM	273,1	loc_0528+27	sel	34x8	・記 録   １・	・File  　１・
+AN_SUB.ASM	274,2	loc_0528+28	sel	34x8	・記 録   ２・	・File  　２・
+AN_SUB.ASM	275,3	loc_0528+29	sel	34x8	・記 録   ３・	・File  　３・
+AN_SUB.ASM	276,4	loc_0528+30	sel	34x8	・記 録   ４・	・File  　４・
+AN_SUB.ASM	277,5	loc_0528+31	sel	34x8	・記 録   ５・	・File  　５・
+AN_SUB.ASM	278,6	loc_0528+32	sel	34x8	・記 録   ６・	・File  　６・
+AN_SUB.ASM	279,7	loc_0528+33	sel	34x8	・記 録   ７・	・File  　７・
+AN_SUB.ASM	355	loc_0745+2	txt	46x4	カルル「どのページを読もうかな・・・」	Karl: “Which page should I read, I wonder...”
+AN_SUB.ASM	368	loc_0745+15	txt	14x1	  日記を読む  	  Read Diary  
+AN_SUB.ASM	379,1	loc_0745+26	sel	34x8	・記 録   １・	・File  　１・
+AN_SUB.ASM	380,2	loc_0745+27	sel	34x8	・記 録   ２・	・File  　２・
+AN_SUB.ASM	381,3	loc_0745+28	sel	34x8	・記 録   ３・	・File  　３・
+AN_SUB.ASM	382,4	loc_0745+29	sel	34x8	・記 録   ４・	・File  　４・
+AN_SUB.ASM	383,5	loc_0745+30	sel	34x8	・記 録   ５・	・File  　５・
+AN_SUB.ASM	384,6	loc_0745+31	sel	34x8	・記 録   ６・	・File  　６・
+AN_SUB.ASM	385,7	loc_0745+32	sel	34x8	・記 録   ７・	・File  　７・
+AN_SUB.ASM	521,7	str_09FE+1	prt	-	  Ｂａｎｋ１  	   Bank １    
+AN_SUB.ASM	522,7	str_09FE+2	prt	-	  Ｂａｎｋ２  	   Bank ２    
+AN_SUB.ASM	523,7	str_09FE+3	prt	-	  Ｂａｎｋ３  	   Bank ３    
+AN_SUB.ASM	524,7	str_09FE+4	prt	-	  Ｂａｎｋ４  	   Bank ４    
+AN_SUB.ASM	525,7	str_09FE+5	prt	-	  Ｂａｎｋ５  	   Bank ５    
+AN_SUB.ASM	531,1	loc_0A59+1	sel	14x5	・記 録   １・	・File  　１・
+AN_SUB.ASM	532,2	loc_0A59+2	sel	14x5	・記 録   ２・	・File  　２・
+AN_SUB.ASM	533,3	loc_0A59+3	sel	14x5	・記 録   ３・	・File  　３・
+AN_SUB.ASM	534,4	loc_0A59+4	sel	14x5	・記 録   ４・	・File  　４・
+AN_SUB.ASM	535,5	loc_0A59+5	sel	14x5	・記 録   ５・	・File  　５・
+AN_SUB.ASM	536,6	loc_0A59+6	sel	14x5	・記 録   ６・	・File  　６・
+AN_SUB.ASM	537,7	loc_0A59+7	sel	14x5	・記 録   ７・	・File  　７・
+AN_SUB.ASM	538,51	loc_0A59+8	sel	14x5	・Bank2  ▽ ・
+AN_SUB.ASM	542,8	loc_0AEA+1	sel	14x5	・記 録   ８・	・File  　８・
+AN_SUB.ASM	543,9	loc_0AEA+2	sel	14x5	・記 録   ９・	・File  　９・
+AN_SUB.ASM	544,10	loc_0AEA+3	sel	14x5	・記 録 １０・  	・File  １０・
+AN_SUB.ASM	545,11	loc_0AEA+4	sel	14x5	・記 録 １１・  	・File  １１・
+AN_SUB.ASM	546,12	loc_0AEA+5	sel	14x5	・記 録 １２・  	・File  １２・
+AN_SUB.ASM	547,13	loc_0AEA+6	sel	14x5	・記 録 １３・  	・File  １３・
+AN_SUB.ASM	548,14	loc_0AEA+7	sel	14x5	・記 録 １４・  	・File  １４・
+AN_SUB.ASM	549,52	loc_0AEA+8	sel	14x5	・Bank3  ▽ ・	・Bank 3 ▽ ・
+AN_SUB.ASM	553,15	loc_0B7B+1	sel	14x5	・記 録 １５・  	・File  １５・
+AN_SUB.ASM	554,16	loc_0B7B+2	sel	14x5	・記 録 １６・  	・File  １６・
+AN_SUB.ASM	555,17	loc_0B7B+3	sel	14x5	・記 録 １７・  	・File  １７・
+AN_SUB.ASM	556,18	loc_0B7B+4	sel	14x5	・記 録 １８・  	・File  １８・
+AN_SUB.ASM	557,19	loc_0B7B+5	sel	14x5	・記 録 １９・  	・File  １９・
+AN_SUB.ASM	558,20	loc_0B7B+6	sel	14x5	・記 録 ２０・  	・File  ２０・
+AN_SUB.ASM	559,21	loc_0B7B+7	sel	14x5	・記 録 ２１・  	・File  ２１・
+AN_SUB.ASM	560,53	loc_0B7B+8	sel	14x5	・Bank4  ▽ ・	・Bank 4 ▽ ・
+AN_SUB.ASM	564,22	loc_0C0C+1	sel	14x5	・記 録 ２２・  	・File  ２２・
+AN_SUB.ASM	565,23	loc_0C0C+2	sel	14x5	・記 録 ２３・  	・File  ２３・
+AN_SUB.ASM	566,24	loc_0C0C+3	sel	14x5	・記 録 ２４・  	・File  ２４・
+AN_SUB.ASM	567,25	loc_0C0C+4	sel	14x5	・記 録 ２５・  	・File  ２５・
+AN_SUB.ASM	568,26	loc_0C0C+5	sel	14x5	・記 録 ２６・  	・File  ２６・
+AN_SUB.ASM	569,27	loc_0C0C+6	sel	14x5	・記 録 ２７・  	・File  ２７・
+AN_SUB.ASM	570,28	loc_0C0C+7	sel	14x5	・記 録 ２８・  	・File  ２８・
+AN_SUB.ASM	571,54	loc_0C0C+8	sel	14x5	・Bank5  ▽ ・	・Bank 5 ▽ ・
+AN_SUB.ASM	575,29	loc_0C9D+1	sel	14x5	・記 録 ２９・  	・File  ２９・
+AN_SUB.ASM	576,30	loc_0C9D+2	sel	14x5	・記 録 ３０・  	・File  ３０・
+AN_SUB.ASM	577,31	loc_0C9D+3	sel	14x5	・記 録 ３１・  	・File  ３１・
+AN_SUB.ASM	578,32	loc_0C9D+4	sel	14x5	・記 録 ３２・  	・File  ３２・
+AN_SUB.ASM	579,33	loc_0C9D+5	sel	14x5	・記 録 ３３・  	・File  ３３・
+AN_SUB.ASM	580,34	loc_0C9D+6	sel	14x5	・記 録 ３４・  	・File  ３４・
+AN_SUB.ASM	581,35	loc_0C9D+7	sel	14x5	・記 録 ３５・  	・File  ３５・
+AN_SUB.ASM	582,50	loc_0C9D+8	sel	14x5	・Bank1  ▽ ・	・Bank 1 ▽ ・
+AN_SUB.ASM	605,r622	sub_0D2E+20	str	-	--/--/-- --:--:--
+AN_SUB.ASM	609,r631	loc_0D9E+3	str	-	--/--/-- --:--:--
+AN_SUB.ASM	613,r640	loc_0DBB+3	str	-	--/--/-- --:--:--
+AN_SUB.ASM	617,r658	loc_0DD8+3	str	-	--/--/-- --:--:--
+AN_SUB.ASM	621,r667	loc_0DF5+3	str	-	--/--/-- --:--:--
+AN_SUB.ASM	625,r772	loc_0E12+3	str	-	--/--/-- --:--:--
+AN_SUB.ASM	629,r781	loc_0E2F+3	str	-	--/--/-- --:--:--
+AN_SUB.ASM	636	loc_0E4E+2	txt	46x4	カルル「ステイタス表示速度を変えますね\j7623」	Karl: “I’ll adjust the status display\r\nspeed.\j7623”
+AN_SUB.ASM	649	loc_0E4E+15	txt	16x1	  ステイタス速度	  Display Speed 
+AN_SUB.ASM	657,1	loc_0E4E+23	sel	14x5	 ノーウェイト 	    No Wait   
+AN_SUB.ASM	658,2	loc_0E4E+24	sel	14x5	    早  い    	     Fast     
+AN_SUB.ASM	659,3	loc_0E4E+25	sel	14x5	    普  通    	    Normal    
+AN_SUB.ASM	660,4	loc_0E4E+26	sel	14x5	    遅  い    	     Slow     
+AN_SUB.ASM	661,5	loc_0E4E+27	sel	14x5	   凄く遅い   	   Very Slow  
+AN_SUB.ASM	701	loc_0FC5+2	txt	46x4	カルル「タイトル画面に戻りますね\j7637」	Karl: “I'm heading back to the title screen\r\nnow\j7637”
+AN_SUB.ASM	714	loc_0FC5+15	txt	16x1	  タイトルに戻る	   Go to Title  
+AN_SUB.ASM	722,1	loc_0FC5+23	sel	14x5	    は  い    	      Yes     
+AN_SUB.ASM	723,2	loc_0FC5+24	sel	14x5	    いいえ    	      No      
+AN_SUB.ASM	736	loc_10B0+2	txt	46x4	カルル「ゲームを終了するのですか？」	Karl: “Are you going to end the game?”
+AN_SUB.ASM	749	loc_10B0+15	txt	14x1	  ゲーム終了  	   End Game   
+AN_SUB.ASM	757,1	loc_10B0+23	sel	14x5	    は  い    	      Yes     
+AN_SUB.ASM	758,2	loc_10B0+24	sel	14x5	    いいえ    	      No      
+AN_SUB.ASM	801,1	loc_11E6+10	sel	14x5	    見  る    	     Look     
+AN_SUB.ASM	802,2	loc_11E6+11	sel	14x5	    話  す    	     Talk     
+AN_SUB.ASM	805,3	loc_11E6+14	sel	14x5	    道  具    	     Tools    
+AN_SUB.ASM	807,4	loc_1252+1	sel	14x5	    休  憩    	     Rest     
+AN_SUB.ASM	808,5	loc_1252+2	sel	14x5	    移  動    	     Move     
+AN_SUB.ASM	1501	loc_1E34+7	txt	12x1	    道  具    	     Tools    
+AN_SUB.ASM	1512,1	loc_1E34+18	sel	14x5	  赤の木の実  	  Red Berries 
+AN_SUB.ASM	1517,2	loc_1EAC+3	sel	14x5	  白の木の実  	 White Berries
+AN_SUB.ASM	1522,4	loc_1ECA+3	sel	14x5	 蝙蝠の髪飾り 	 Bat Hair-Orn.
+AN_SUB.ASM	1527,5	loc_1EE8+3	sel	14x5	  妖精 の 笛  	  Fairy Flute 
+AN_SUB.ASM	1532,3	loc_1F06+3	sel	14x5	  時の水晶玉  	 Time Crystal 
+AN_SUB.ASM	1557	loc_1F94+1	txt	12x1	  赤の木の実  	  Red Berries 
+AN_SUB.ASM	1561	loc_1FA7+1	txt	-	  白の木の実  	 White Berries
+AN_SUB.ASM	1565	loc_1FBA+1	txt	-	  時の水晶玉  	 Time Crystal 
+AN_SUB.ASM	1575,1	loc_1FEF+1	sel	14x5	    見  る    	     Look     
+AN_SUB.ASM	1576,2	loc_1FEF+2	sel	14x5	    使  う    	      Use     
+AN_SUB.ASM	1622	loc_2079+7	txt	16x1	  蝙蝠の髪飾り	 Bat Hair-Orn.
+AN_SUB.ASM	1630,1	loc_2079+15	sel	14x5	    見  る    	     Look     
+AN_SUB.ASM	1631,2	loc_2079+16	sel	14x5	 カルルを呼ぶ 	   Call Karl  
+AN_SUB.ASM	1632,3	loc_2079+17	sel	14x5	 蝙蝠傘にする 	 Make Umbrella
+AN_SUB.ASM	1662	loc_2140+7	txt	12x1	  妖精 の 笛  	  Fairy Flute 
+AN_SUB.ASM	1670,1	loc_2140+15	sel	14x5	    見  る    	     Look     
+AN_SUB.ASM	1671,2	loc_2140+16	sel	14x5	  妖精 の 泉  	 Fairy Spring 
+AN_SUB.ASM	1672,3	loc_2140+17	sel	14x5	  夜  の  泉  	Night Fountain
+AN_SUB.ASM	1700	loc_2213+2	txt	-	\j7648
+AN_SUB.ASM	1706	loc_2213+8	txt	-	\j7649
+AN_SUB.ASM	1712	loc_2213+14	txt	-	\j764A
+AN_SUB.ASM	1718	loc_2213+20	txt	-	\j764B
+AN_SUB.ASM	1724	loc_2213+26	txt	-	\j764C
+AN_SUB.ASM	1730	loc_2213+32	txt	-	\j764D
+AN_SUB.ASM	1746	loc_22DA+2	txt	-	\j7667
+AN_SUB.ASM	1752	loc_22DA+8	txt	-	\j7668
+AN_SUB.ASM	1758	loc_22DA+14	txt	-	\j7669
+AN_SUB.ASM	1764	loc_22DA+20	txt	-	\j766A
+AN_SUB.ASM	1770	loc_22DA+26	txt	-	\j766B
+AN_SUB.ASM	1776	loc_22DA+32	txt	-	\j766C
+AN_SUB.ASM	1782	loc_22DA+38	txt	-	\j766D
+AN_SUB.ASM	1788	loc_22DA+44	txt	-	\j766E
+AN_SUB.ASM	1794	loc_22DA+50	txt	-	　
+AN_SUB.ASM	1918	loc_2568+1	txt	46x4	背景ＣＧは４つ重ね合わせは出来ません	You cannot layer four background CGs on top of\r\none another.
+AN_SUB.ASM	6678,0	loc_66F1+12	sel	14x5	    見  る    	     Look     
+AN_SUB.ASM	6679,1	loc_66F1+13	sel	14x5	    話  す    	     Talk     
+OPEN.ASM	45,1	loc_0078+14	sel	50x4	    最初から始める    	       New Game       
+OPEN.ASM	46,2	loc_0078+15	sel	50x4	    途中から始める    	      Load Game       
+OPEN.ASM	47,3	loc_0078+16	sel	50x4	わくわくフォア・ナイン	  Exciting Four-Nine  
+OPEN.ASM	48,4	loc_0078+17	sel	50x4	   ゲームを終了する   	      Exit Game       
+OPEN.ASM	372,1	loc_070C+15	sel	34x8	・記 録   １・	・File    １・
+OPEN.ASM	373,2	loc_070C+16	sel	34x8	・記 録   ２・	・File    ２・
+OPEN.ASM	374,3	loc_070C+17	sel	34x8	・記 録   ３・	・File    ３・
+OPEN.ASM	375,4	loc_070C+18	sel	34x8	・記 録   ４・	・File    ４・
+OPEN.ASM	376,5	loc_070C+19	sel	34x8	・記 録   ５・	・File    ５・
+OPEN.ASM	377,6	loc_070C+20	sel	34x8	・記 録   ６・	・File    ６・
+OPEN.ASM	378,7	loc_070C+21	sel	34x8	・記 録   ７・	・File    ７・
+OPEN.ASM	508,7	str_094C+1	prt	-	  Ｂａｎｋ１  	   Bank １    
+OPEN.ASM	509,7	str_094C+2	prt	-	  Ｂａｎｋ２  	   Bank ２    
+OPEN.ASM	510,7	str_094C+3	prt	-	  Ｂａｎｋ３  	   Bank ３    
+OPEN.ASM	511,7	str_094C+4	prt	-	  Ｂａｎｋ４  	   Bank ４    
+OPEN.ASM	512,7	str_094C+5	prt	-	  Ｂａｎｋ５  	   Bank ５    
+OPEN.ASM	518,1	loc_09A7+1	sel	14x5	・記 録   １・	・File    １・
+OPEN.ASM	519,2	loc_09A7+2	sel	14x5	・記 録   ２・	・File    ２・
+OPEN.ASM	520,3	loc_09A7+3	sel	14x5	・記 録   ３・	・File    ３・
+OPEN.ASM	521,4	loc_09A7+4	sel	14x5	・記 録   ４・	・File    ４・
+OPEN.ASM	522,5	loc_09A7+5	sel	14x5	・記 録   ５・	・File    ５・
+OPEN.ASM	523,6	loc_09A7+6	sel	14x5	・記 録   ６・	・File    ６・
+OPEN.ASM	524,7	loc_09A7+7	sel	14x5	・記 録   ７・	・File    ７・
+OPEN.ASM	525,51	loc_09A7+8	sel	14x5	・Bank1  ▽ ・	・Bank 2 ▽ ・
+OPEN.ASM	529,8	loc_0A38+1	sel	14x5	・記 録   ８・	・File    ８・
+OPEN.ASM	530,9	loc_0A38+2	sel	14x5	・記 録   ９・	・File    ９・
+OPEN.ASM	531,10	loc_0A38+3	sel	14x5	・記 録 １０・	・File  １０・
+OPEN.ASM	532,11	loc_0A38+4	sel	14x5	・記 録 １１・	・File  １１・
+OPEN.ASM	533,12	loc_0A38+5	sel	14x5	・記 録 １２・	・File  １２・
+OPEN.ASM	534,13	loc_0A38+6	sel	14x5	・記 録 １３・	・File  １３・
+OPEN.ASM	535,14	loc_0A38+7	sel	14x5	・記 録 １４・	・File  １４・
+OPEN.ASM	536,52	loc_0A38+8	sel	14x5	・Bank2  ▽ ・	・Bank 3 ▽ ・
+OPEN.ASM	540,15	loc_0AC9+1	sel	14x5	・記 録 １５・	・File  １５・
+OPEN.ASM	541,16	loc_0AC9+2	sel	14x5	・記 録 １６・	・File  １６・
+OPEN.ASM	542,17	loc_0AC9+3	sel	14x5	・記 録 １７・	・File  １７・
+OPEN.ASM	543,18	loc_0AC9+4	sel	14x5	・記 録 １８・	・File  １８・
+OPEN.ASM	544,19	loc_0AC9+5	sel	14x5	・記 録 １９・	・File  １９・
+OPEN.ASM	545,20	loc_0AC9+6	sel	14x5	・記 録 ２０・	・File  ２０・
+OPEN.ASM	546,21	loc_0AC9+7	sel	14x5	・記 録 ２１・	・File  ２１・
+OPEN.ASM	547,53	loc_0AC9+8	sel	14x5	・Bank3  ▽ ・	・Bank 4 ▽ ・
+OPEN.ASM	551,22	loc_0B5A+1	sel	14x5	・記 録 ２２・	・File  ２２・
+OPEN.ASM	552,23	loc_0B5A+2	sel	14x5	・記 録 ２３・	・File  ２３・
+OPEN.ASM	553,24	loc_0B5A+3	sel	14x5	・記 録 ２４・	・File  ２４・
+OPEN.ASM	554,25	loc_0B5A+4	sel	14x5	・記 録 ２５・	・File  ２５・
+OPEN.ASM	555,26	loc_0B5A+5	sel	14x5	・記 録 ２６・	・File  ２６・
+OPEN.ASM	556,27	loc_0B5A+6	sel	14x5	・記 録 ２７・	・File  ２７・
+OPEN.ASM	557,28	loc_0B5A+7	sel	14x5	・記 録 ２８・	・File  ２８・
+OPEN.ASM	558,54	loc_0B5A+8	sel	14x5	・Bank4  ▽ ・	・Bank 5 ▽ ・
+OPEN.ASM	562,29	loc_0BEB+1	sel	14x5	・記 録 ２９・	・File  ２９・
+OPEN.ASM	563,30	loc_0BEB+2	sel	14x5	・記 録 ３０・	・File  ３０・
+OPEN.ASM	564,31	loc_0BEB+3	sel	14x5	・記 録 ３１・	・File  ３１・
+OPEN.ASM	565,32	loc_0BEB+4	sel	14x5	・記 録 ３２・	・File  ３２・
+OPEN.ASM	566,33	loc_0BEB+5	sel	14x5	・記 録 ３３・	・File  ３３・
+OPEN.ASM	567,34	loc_0BEB+6	sel	14x5	・記 録 ３４・	・File  ３４・
+OPEN.ASM	568,35	loc_0BEB+7	sel	14x5	・記 録 ３５・	・File  ３５・
+OPEN.ASM	569,50	loc_0BEB+8	sel	14x5	・Bank0  ▽ ・	・Bank 1 ▽ ・
+OPEN.ASM	591,r622	sub_0C7C+19	str	-	--/--/-- --:--:--
+OPEN.ASM	595,r631	loc_0CEB+3	str	-	--/--/-- --:--:--
+OPEN.ASM	599,r640	loc_0D08+3	str	-	--/--/-- --:--:--
+OPEN.ASM	603,r658	loc_0D25+3	str	-	--/--/-- --:--:--
+OPEN.ASM	607,r667	loc_0D42+3	str	-	--/--/-- --:--:--
+OPEN.ASM	611,r772	loc_0D5F+3	str	-	--/--/-- --:--:--
+OPEN.ASM	615,r781	loc_0D7C+3	str	-	--/--/-- --:--:--
+OPEN.ASM	638	loc_0DC3+9	txt	30x2	ゲームを終了します	Exiting the game.
+RUN.ASM	29,0	start_0000+29	sel	20x4	   音 源  無 し   	     No Sound     
+RUN.ASM	30,1	start_0000+30	sel	20x4	 モノラルＦＭ音源 	   Mono FM Sound  
+RUN.ASM	31,2	start_0000+31	sel	20x4	 ステレオＦＭ音源 	  Stereo FM Sound 
+RUN.ASM	32,3	start_0000+32	sel	20x4	 ＧＳＭＩＤＩ音源 	   GS MIDI Sound  

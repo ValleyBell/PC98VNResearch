@@ -1,0 +1,119 @@
+#file	line,idx	label	type	textbox	text-JP	text-EN
+WAKUWAKU.ASM	33	loc_00C3+9	txt	24x1	　わくわくフォア・ナイン\r\n	　  Exciting Four-Nine\r\n
+WAKUWAKU.ASM	45,1	loc_00C3+21	sel	20x5	・グラフィックを見る・	・   View graphics  ・
+WAKUWAKU.ASM	46,2	loc_00C3+22	sel	20x5	・Ｈシーンを回想する・	・   View Ｈ Scene  ・
+WAKUWAKU.ASM	47,3	loc_00C3+23	sel	20x5	・　 ＢＧＭを聴く 　・	・  Listen to Music ・
+WAKUWAKU.ASM	48,4	loc_00C3+24	sel	20x5	・エンディングを見る・	・   Watch Endings  ・
+WAKUWAKU.ASM	49,5	loc_00C3+25	sel	20x5	・　マニュアル補足　・	・ Manual Supplement・
+WAKUWAKU.ASM	92	loc_024B+7	txt	24x1	　  グラフィックを見る\r\n	　     View graphics  \r\n
+WAKUWAKU.ASM	104,1	loc_024B+19	sel	22x3	・イベントグラフィック・	・   Event Graphics   ・
+WAKUWAKU.ASM	105,2	loc_024B+20	sel	22x3	・Ｈシーングラフィック・	・  H-scene graphics  ・
+WAKUWAKU.ASM	106,3	loc_024B+21	sel	22x3	・ イベント＋Ｈシーン ・	・   Event + H-scene  ・
+WAKUWAKU.ASM	1124	loc_1155+7	txt	24x1	　  Ｈシーンを回想する\r\n	　    View Ｈ Scene  \r\n
+WAKUWAKU.ASM	1162,1	loc_1223+4	sel	22x99	・ティリス＋エマリス・	・ Tillis + Emaris  ・
+WAKUWAKU.ASM	1167,2	loc_124B+4	sel	22x99	・ティリス／エマリス・	・ Tillis / Emaris  ・
+WAKUWAKU.ASM	1172,3	loc_1273+4	sel	22x99	・　　 カ ル ル 　　・
+WAKUWAKU.ASM	1177,4	loc_129B+4	sel	22x99	・　　 フィリー 　　・
+WAKUWAKU.ASM	1185,5	loc_12C6+4	sel	22x99	・　　 フローラ 　　・
+WAKUWAKU.ASM	1190,6	loc_12EE+4	sel	22x99	・　　 ア ミ ア 　　・
+WAKUWAKU.ASM	1195,7	loc_1316+4	sel	22x99	・　　 リ ン ス 　　・
+WAKUWAKU.ASM	1200,8	loc_133E+4	sel	22x99	・　　 セリーナ 　　・
+WAKUWAKU.ASM	1208,9	loc_1369+4	sel	22x99	・　 クリスティア 　・
+WAKUWAKU.ASM	1213,10	loc_1391+4	sel	22x99	・　　 シンシア 　　・
+WAKUWAKU.ASM	1218,11	loc_13B9+4	sel	22x99	・　　 テレーゼ 　　・
+WAKUWAKU.ASM	1223,12	loc_13E1+4	sel	22x99	・　　 ノ ー ラ 　　・
+WAKUWAKU.ASM	1225,13	loc_1409+1	sel	22x99	・　　 そ の 他 　　・	・　　  other   　　・
+WAKUWAKU.ASM	1276,1	loc_14A7+17	sel	22x99	・　二 人 の 幸 せ　・
+WAKUWAKU.ASM	1280,2	loc_1516+3	sel	22x99	・ティリスにあげる\j762C・
+WAKUWAKU.ASM	1284,3	loc_1539+3	sel	22x99	・　アダルトパワー　・
+WAKUWAKU.ASM	1459,1	loc_17EE+18	sel	22x99	・ お兄さま・・・\j762C ・
+WAKUWAKU.ASM	1463,2	loc_1862+3	sel	22x99	・ 吸血少女の秘め事 ・
+WAKUWAKU.ASM	1467,3	loc_1885+3	sel	22x99	・　 淫魔の目覚め 　・
+WAKUWAKU.ASM	1471,4	loc_18A8+3	sel	22x99	・　グラマラス淫魔　・
+WAKUWAKU.ASM	1639,1	loc_1B96+11	sel	22x99	・　　執事の受難　　・
+WAKUWAKU.ASM	1712,1	loc_1CD3+16	sel	22x99	・　 薔薇園の人魚 　・
+WAKUWAKU.ASM	1716,2	loc_1D3D+3	sel	22x99	・　 足が欲しい\j7637 　・
+WAKUWAKU.ASM	1826,1	loc_1EFA+16	sel	22x99	・　美・めぐり逢い　・
+WAKUWAKU.ASM	1830,2	loc_1F64+3	sel	22x99	・　　麗しき狩人　　・
+WAKUWAKU.ASM	1940,1	loc_2121+16	sel	22x99	・　　ワインと兎　　・
+WAKUWAKU.ASM	1944,2	loc_218B+3	sel	22x99	・　キノコの上にて　・
+WAKUWAKU.ASM	2054,1	loc_2348+16	sel	22x99	・　　ワインと猫　　・
+WAKUWAKU.ASM	2058,2	loc_23B2+3	sel	22x99	・　 野生の蜜の味 　・
+WAKUWAKU.ASM	2168,1	loc_256F+16	sel	22x99	・　少女からの伝言　・
+WAKUWAKU.ASM	2172,2	loc_25D9+3	sel	22x99	・羽化、そして大人へ・
+WAKUWAKU.ASM	2265,1	loc_276A+11	sel	22x99	・　　 使徒陵辱 　　・
+WAKUWAKU.ASM	2321,1	loc_287B+11	sel	22x99	・　　 魔女陵辱 　　・
+WAKUWAKU.ASM	2377,1	loc_298C+11	sel	22x99	・　　 司祭陵辱 　　・
+WAKUWAKU.ASM	2433,1	loc_2A9D+11	sel	22x99	・　　 剣士陵辱 　　・
+WAKUWAKU.ASM	2498	loc_2BC2+13	txt	20x1	    ＢＧＭ鑑賞モード\r\n	    Listen to Music\r\n
+WAKUWAKU.ASM	2519,1	loc_2C70+1	sel	26x5	#01-わくわくフォア・ナイン
+WAKUWAKU.ASM	2520,2	loc_2C70+2	sel	26x5	#02-楽しいお茶会
+WAKUWAKU.ASM	2521,3	loc_2C70+3	sel	26x5	#03-ときめく心
+WAKUWAKU.ASM	2522,4	loc_2C70+4	sel	26x5	#04-逃走のテーマ
+WAKUWAKU.ASM	2526,5	loc_2CCB+1	sel	26x5	#05-晴れた日には森へ行こう
+WAKUWAKU.ASM	2527,6	loc_2CCB+2	sel	26x5	#06-涙こぼれて
+WAKUWAKU.ASM	2528,7	loc_2CCB+3	sel	26x5	#07-戦いの刻
+WAKUWAKU.ASM	2529,8	loc_2CCB+4	sel	26x5	#08-２人の渚
+WAKUWAKU.ASM	2533,9	loc_2D1E+1	sel	26x5	#09-時のない世界
+WAKUWAKU.ASM	2534,10	loc_2D1E+2	sel	26x5	#10-夜の帳の中で・・・
+WAKUWAKU.ASM	2535,11	loc_2D1E+3	sel	26x5	#11-いつかあの人と
+WAKUWAKU.ASM	2536,12	loc_2D1E+4	sel	26x5	#12-麗しの王宮
+WAKUWAKU.ASM	2540,13	loc_2D77+1	sel	26x5	#13-孤独な魂
+WAKUWAKU.ASM	2541,14	loc_2D77+2	sel	26x5	#14-ぱ〜てぃ気分\j762D
+WAKUWAKU.ASM	2542,15	loc_2D77+3	sel	26x5	#15-突撃ぃ〜\j7637
+WAKUWAKU.ASM	2543,16	loc_2D77+4	sel	26x5	#16-あなたと踊りたい\j762D
+WAKUWAKU.ASM	2547,17	loc_2DCC+1	sel	26x5	#17-ベッドでデート\j762D
+WAKUWAKU.ASM	2548,18	loc_2DCC+2	sel	26x5	#18-天使の舞う夜
+WAKUWAKU.ASM	2551,19	loc_2DFD+1	sel	26x5	----つぎのページに進む----	---- Go to next page  ----
+WAKUWAKU.ASM	2592	loc_2E74+11	txt	20x1	　エンディングの確認\r\n	　  Watch Endings\r\n
+WAKUWAKU.ASM	2868,0	loc_3272+5	sel	46x99	・       ↑前頁       ・	・     ↑Previous     ・
+WAKUWAKU.ASM	2877,1	loc_32A0+8	sel	46x99	・   兄妹、禁断の愛   ・
+WAKUWAKU.ASM	2889,2	loc_32EB+6	sel	46x99	・ 愛の深さ故に・・・ ・
+WAKUWAKU.ASM	2901,3	loc_332C+6	sel	46x99	・     美の罪と罰     ・
+WAKUWAKU.ASM	2913,4	loc_336D+6	sel	46x99	・   ルカとティリス   ・
+WAKUWAKU.ASM	2925,5	loc_33AE+6	sel	46x99	・それぞれの道へ・・・・
+WAKUWAKU.ASM	2937,6	loc_33EF+6	sel	46x99	・エンドレスチャイルド・
+WAKUWAKU.ASM	2949,7	loc_3430+6	sel	46x99	・  二人と共に・・・  ・
+WAKUWAKU.ASM	2961,8	loc_3471+6	sel	46x99	・   ティリスと伯爵   ・
+WAKUWAKU.ASM	2973,9	loc_34B2+6	sel	46x99	・   エマリスと伯爵   ・
+WAKUWAKU.ASM	2985,10	loc_34F3+6	sel	46x99	・ ティリスとエマリス ・
+WAKUWAKU.ASM	2997,11	loc_3534+6	sel	46x99	・   エマリスの企み   ・
+WAKUWAKU.ASM	3009,12	loc_3575+6	sel	46x99	・    女王エマリス    ・
+WAKUWAKU.ASM	3021,13	loc_35B6+6	sel	46x99	・    アミアと二人    ・
+WAKUWAKU.ASM	3033,14	loc_35F7+6	sel	46x99	・  残されたティリス  ・
+WAKUWAKU.ASM	3045,15	loc_3638+6	sel	46x99	・  傷を舐めあう二人  ・
+WAKUWAKU.ASM	3057,16	loc_3679+6	sel	46x99	・私を見て・・・カルル・
+WAKUWAKU.ASM	3069,17	loc_36BA+6	sel	46x99	・   フィリーその愛   ・
+WAKUWAKU.ASM	3081,18	loc_36FB+6	sel	46x99	・    人魚の見る夢    ・
+WAKUWAKU.ASM	3093,19	loc_373C+6	sel	46x99	・  フローラ白鳥の湖  ・
+WAKUWAKU.ASM	3105,20	loc_377D+6	sel	46x99	・  フローラ逢魔の湖  ・
+WAKUWAKU.ASM	3117,21	loc_37BE+6	sel	46x99	・     森の喫茶店     ・
+WAKUWAKU.ASM	3129,22	loc_37FF+6	sel	46x99	・    アミアの秘密    ・
+WAKUWAKU.ASM	3141,23	loc_3840+6	sel	46x99	・  お姉ちゃんいい人  ・
+WAKUWAKU.ASM	3153,24	loc_3881+6	sel	46x99	・    秘密の果樹園    ・
+WAKUWAKU.ASM	3165,25	loc_38C2+6	sel	46x99	・  ワインをふたたび  ・
+WAKUWAKU.ASM	3177,26	loc_3903+6	sel	46x99	・    精霊セリーナ    ・
+WAKUWAKU.ASM	3189,27	loc_3944+6	sel	46x99	・   セリーナの想い   ・
+WAKUWAKU.ASM	3201,28	loc_3985+6	sel	46x99	・    勇気を出して    ・
+WAKUWAKU.ASM	3213,29	loc_39C6+6	sel	46x99	・   ティリス大失敗   ・
+WAKUWAKU.ASM	3225,30	loc_3A07+6	sel	46x99	・   エマリス大失敗   ・
+WAKUWAKU.ASM	3237,31	loc_3A48+6	sel	46x99	・     二人大失敗     ・
+WAKUWAKU.ASM	3249,32	loc_3A89+6	sel	46x99	・    帰らない二人    ・
+WAKUWAKU.ASM	3262,33	loc_3ADB+1	sel	46x99	・       次頁↓       ・	・       Next↓       ・
+WAKUWAKU.ASM	4544	loc_51A6+23	txt	20x1	　エンディングの確認\r\n	Checking the ending\r\n
+WAKUWAKU.ASM	4565	loc_5263+5	txt	62x5	マニュアル補足\r\n	Manual Supplement\r\n
+WAKUWAKU.ASM	4568	loc_5263+8	txt	62x5	ここではマニュアルで説明の足りない点などを補足します。ゲーム攻略のヒントにもなりますから、しっかり読んでくださいね。\r\n	This section supplements any points not fully explained in the manual. It will also provide hints for gameplay, so please read it carefully.\r\n
+WAKUWAKU.ASM	4571	loc_5263+11	txt	62x5	・月の満ち欠けについて\r\n	・About the phases of the moon\r\n
+WAKUWAKU.ASM	4574	loc_5263+14	txt	62x5	　この世界には魔界・人間界・幻想界にそれぞれ一つずつ月が存在しており、これらは互いに別の周期で満ち欠けを繰り返しています。画面左上にはこれらが順に並んで表示されています。\r\n	　In this world, there is one moon in each of the demon world, the human world, and the fantasy world, and these moons wax and wane at different cycles. They are displayed in order in the upper left corner of the screen.\r\n
+WAKUWAKU.ASM	4577	loc_5263+17	txt	62x5	・日付の進行について\r\n	・Regarding the progression of dates\r\n
+WAKUWAKU.ASM	4580	loc_5263+20	txt	62x5	　本ゲームではほとんどの場合、移動することによって日付が進行していきます。１日に移動できるのは３回です。その内訳は魔界では昼・夜・夜、人間界では昼・昼・夜となっています。\r\n	　In this game, the date progresses mostly by moving. You can move three times per day. In the demon world, the sequence is day, night, night, and in the human world, it's day, day, night.\r\n
+WAKUWAKU.ASM	4583	loc_5263+23	txt	62x5	・場所による疲労の増減\r\n	・Increase or decrease in fatigue depending on location\r\n
+WAKUWAKU.ASM	4586	loc_5263+26	txt	62x5	　移動を行うと時間が経過するとともに、女の子の疲労が増えていきます。疲労の増えかたは人間界が最も大きく、逆に魔界では移動ごとにわずかに回復していきます。\r\n	　As time passes while traveling, the girl's fatigue increases. The rate of fatigue increase is greatest in the human world, while in the demon world, she recovers slightly with each trip.\r\n
+WAKUWAKU.ASM	4589	loc_5263+29	txt	62x5	疲労がたまりすぎるといったん王宮に戻されてしまいますので、休憩を取るか、アイテムを使って回復させましょう。\r\n	　If you become too fatigued, you will be sent back to the palace, so take a rest or use items to recover.\r\n
+WAKUWAKU.ASM	4592	loc_5263+32	txt	62x5	・パラメータ表示速度の調整\r\n	・Adjusting the parameter display speed\r\n
+WAKUWAKU.ASM	4595	loc_5263+35	txt	62x5	　女の子のパラメータに変化があると、画面左上にその都度表示されます。このときの表示時間はシステムメニュー（カルルの部屋）で調整できます。\r\n	　Whenever there is a change in the girl's parameters, it will be displayed in the upper left corner of the screen. The display time can be adjusted in the system menu (Karl's Room).\r\n
+WAKUWAKU.ASM	4598	loc_5263+38	txt	62x5	・伯爵モードと探索モードの切替について\r\n	・Switching between Earl Mode and Exploration Mode\r\n
+WAKUWAKU.ASM	4601	loc_5263+41	txt	62x5	　通常、伯爵モードと探索モードはアイコンを経由して往き来できますが、女の子が王宮に入ると自動的に伯爵モードに入ります。\r\n	　Normally, you can switch between Earl Mode and Exploration Mode via an icon, but when the girl enters the palace, she automatically enters Earl Mode.\r\n
+WAKUWAKU.ASM	4604	loc_5263+44	txt	62x5	この場合、女の子を見送らないと移動できませんので注意してください。また、伯爵モードには通常１回の移動につき一回しか入れません。\r\n	In this case, please note that you cannot move until you see the girl off. Also, you can usually only enter Earl Mode once per move.\r\n
+WAKUWAKU.ASM	4607	loc_5263+47	txt	62x5	・ちょっとしたヒント\r\n	A little hint\r\n
+WAKUWAKU.ASM	4610	loc_5263+50	txt	62x5	　この世界ではさまざまなイベントや結末があなたを待ち構えています。もし、イベントがうまく発生しないとお嘆きでしたら、例えば時間帯をずらしてその場所に行ってみる、アイテムを持っていく、パラメータを上げてから行く、などを試してみてください。\r\n	　In this world, various events and outcomes await you. If you're frustrated that events aren't triggering as expected, try things like going to the location at a different time of day, bringing certain items, or raising your parameters before going.\r\n

@@ -1,0 +1,92 @@
+# some common subroutines for opening/closing text boxes in "Angel Night"
+initial:
+  #- box_id: 0
+  #  width: 0
+  #  height: 0
+scalls: # sub-script calls
+  # from AN_SUB.ASM
+  sub_2468:
+    condition:
+      r519: 1
+    boxes:
+      - box_id: 0
+        active: true
+        open: true
+        # TBCOORD	16, 256, 26, 7
+        x: 128
+        y: 256
+        width: 46
+        height: 4
+  loc_33FB:
+    condition:
+      r519: 6
+    boxes:
+      - box_id: 0
+        active: true
+        open: true
+        # TBCOORD	11, 312, 34, 6
+        x: 88
+        y: 312
+        width: 62
+        height: 3
+  sub_3475:
+    condition:
+      r519: 26
+    boxes:
+      - open: false # close text box
+  loc_6497:
+    condition:
+      r519: 18
+    boxes:
+      - box_id: 0
+        active: true
+        open: true
+        # TBCOORD	16, 192, 24, 7
+        x: 128
+        y: 192
+        width: 42
+        height: 4
+  loc_6C07:
+    condition:
+      r519: 29
+    boxes:
+      - box_id: 0
+        active: true
+        open: true
+        # TBCOORD	16, 304, 24, 7
+        x: 128
+        y: 304
+        width: 42
+        height: 4
+calls:  # normal calls
+  # from AN_SUB.ASM
+  sub_2468:
+    - box_id: 0
+      active: true
+      open: true
+      # TBCOORD	16, 256, 26, 7
+      x: 128
+      y: 256
+      width: 46
+      height: 4
+  sub_3475:
+    - open: false # close text box
+  # from PR.ASM
+  sub_2187: #loc_2199:
+    - box_id: 0
+      active: true
+      open: true
+      # TBCOORD	16, 304, 24, 7
+      x: 128
+      y: 304
+      width: 42
+      height: 4
+  sub_21AF: #loc_21C1:
+    - box_id: 0
+      active: true
+      open: true
+      # TBCOORD	10, 160, 34, 8
+      x: 80
+      y: 160
+      width: 62
+      height: 5

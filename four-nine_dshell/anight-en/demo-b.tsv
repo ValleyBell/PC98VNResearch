@@ -1,0 +1,180 @@
+#file	line,idx	label	type	textbox	text-JP	text-EN
+AMIA_D.ASM	26	st_0000+26	txt	46x4	アミア「ごくろうさま、助かっちゃった\j762D」\r\n	Amia: “Thanks for your hard work, that was a lifesaver\j762D”\r\n
+AMIA_D.ASM	47	loc_009A+11	txt	46x4	エマリス「えへへっ、別にいいってぇ\j7625」\r\n	Emaris: “Hehe, it's really fine\j7625”\r\n
+AMIA_D.ASM	68	loc_00FD+11	txt	46x4	ティリス（調子いいんだから・・・\j7643）\r\n	Tillis: (She's in a good mood...\j7643)\r\n
+AMIA_D.ASM	89	loc_015E+11	txt	46x4	アミア「ちょっと待っててね、何か作ってあげる\j7637」\r\n	Amia: “Wait a moment, I'll make you something\j7637”\r\n
+AMIA_D.ASM	114	loc_01CB+15	txt	46x4	エマリス「ティリス、うさぎちゃんが何かくれるって\j7637」\r\n	Emaris: “Tillis, Bunny said she'd give you something\j7637”\r\n
+AMIA_D.ASM	144	loc_0246+20	txt	46x4	アミア「はい、お待たせっ\j762D」\r\n	Amia: “Here you go, sorry to keep you waiting\j762D”\r\n
+AMIA_D.ASM	165	loc_02C0+11	txt	46x4	エマリス「・・・何これ？」\r\n	Emaris: “...What's this?”\r\n
+AMIA_D.ASM	186	loc_0317+11	txt	46x4	アミア「あたしの特製はちみつミルクよ\j7637」\r\n	Amia: “It's my special honey milk\j7637”\r\n
+AMIA_D.ASM	207	loc_037C+11	txt	46x4	エマリス「うさぎちゃん特製・・・ミルク・・・」\r\n	Emaris: “Bunny's special... milk...”\r\n
+AMIA_D.ASM	228	loc_03E7+11	txt	46x4	アミア「・・・んん？」\r\n	Amia: “...Hmm?”\r\n
+AMIA_D.ASM	249	loc_043A+11	txt	46x4	ティリス「こら、エマリスったら\j7636」\r\n	Tillis: “Come on, Emaris\j7636”\r\n
+AMIA_D.ASM	270	loc_0499+11	txt	46x4	エマリス「えへへっ、そんなはずないかぁ\j7644」\r\n	Emaris: “Hehe, that can't be true, can it\j7644”\r\n
+CARURU_D.ASM	26	st_0000+26	txt	46x4	カルル「あ、お嬢さま、ティリスさま、お帰りなさいませ\j7637」\r\n	Karl: “Ah, my lady, Lady Tillis, welcome back\j7637”\r\n
+CARURU_D.ASM	47	loc_00AA+11	txt	46x4	エマリス「その眼、怖いから何とかしてよ・・・」\r\n	Emaris: “Those eyes are scary, do something about them...”\r\n
+CARURU_D.ASM	68	loc_0115+11	txt	46x4	カルル「この眼はあたしの意思では動かないんですっ\j7636」\r\n	Karl: “These eyes don't move on their own\j7636”\r\n
+CARURU_D.ASM	89	loc_0186+11	txt	46x4	カルル「お嬢さま、ティリスさま、今日はこちらでお休みですか？」\r\n	Karl: “My lady, Lady Tillis, are you staying here tonight?”\r\n
+CARURU_D.ASM	110	loc_0201+11	txt	46x4	ティリス「そうね、どうしようかな・・・」\r\n	Tillis: “Well, I wonder what I should do...”\r\n
+CARURU_D.ASM	131	loc_0266+11	txt	46x4	エマリス「あたしは早く外の世界に行きたいよぉ\j7637」\r\n	Emaris: “I want to go out into the outside world as soon as possible\j7637”\r\n
+CARURU_D.ASM	152	loc_02D3+11	txt	46x4	ティリス「エマリスがそう言うのなら、外の世界に出ようかな・・・」\r\n	Tillis: “If Emaris says so, maybe I'll go out into the outside world...”\r\n
+CARURU_D.ASM	173	loc_0350+11	txt	46x4	エマリス「へへっ、やったぁ\j7637」\r\n	Emaris: “Hehe, yay\j7637”\r\n
+CARURU_D.ASM	194	loc_03AB+11	txt	46x4	カルル（相変わらずのわがままだなぁ・・・）\r\n	Karl (She's as selfish as ever...)\r\n
+CARURU_D.ASM	220	loc_0412+16	txt	46x4	カルル「ティリスさま、お嬢さまが迷惑ばかりかけているのでは・・・」\r\n	Karl: “Lady Tillis, I'm worried that your daughter is causing you so much trouble...”\r\n
+CARURU_D.ASM	241	loc_04A0+11	txt	46x4	ティリス「・・・ううん、そんな事はないと思うよ？」\r\n	Tillis: “...No, I don't think so.”\r\n
+CARURU_D.ASM	262	loc_050F+11	txt	46x4	カルル「そうですか、それならいいんですけど・・・」\r\n	Karl: “Is that so? Well, if that's the case...”\r\n
+CARURU_D.ASM	283	loc_057E+11	txt	46x4	エマリス「カルルっ、それどういう意味よぉ\j7636」\r\n	Emaris: “Karl, what do you mean by that?\j7636”\r\n
+CARURU_D.ASM	304	loc_05E7+11	txt	46x4	カルル「・・・・・・・・・・」\r\n	Karl: “....................”\r\n
+CARURU_D.ASM	325	loc_0642+11	txt	46x4	カルル「ティリスさまと一緒に育ったのに、どうしてこんなに性格が違うのかなぁ\j7643」\r\n	Karl: “We grew up together, Lady Tillis, so why are our personalities so different?\j7643”\r\n
+CARURU_D.ASM	346	loc_06CD+11	txt	46x4	エマリス「・・・あたしは、あたしなんだもんっ\j7636」\r\n	Emaris: “...I'm just me, after all.\j7636”\r\n
+CARURU_D.ASM	367	loc_073A+11	txt	46x4	ティリス（私は何も話さない方がいいかな\j7643）\r\n	Tillis (Maybe I shouldn't say anything.\j7643)\r\n
+CARURU_D.ASM	393	loc_07A1+16	txt	46x4	カルル「お嬢さまが、少しだけでも淑やかになってくれたら・・・」\r\n	Karl: “I hope your daughter becomes even a little bit more refined...”\r\n
+CARURU_D.ASM	414	loc_082B+11	txt	46x4	エマリス「うるさいっ\j7627」\r\n	Emaris: “Shut up!\j7627”\r\n
+CRIS_D.ASM	26	st_0000+26	txt	46x4	ティリス「エマリス、あれも人間・・・かな・・・」\r\n	Tillis: “Emaris, is that a human...?”\r\n
+CRIS_D.ASM	47	loc_00A2+11	txt	46x4	エマリス「何でもいいじゃん、捕まえようよっ\j7625」\r\n	Emaris: “Whatever, let's catch it!\j7625”\r\n
+CRIS_D.ASM	68	loc_010D+11	txt	46x4	クリスティア「・・・ん？」\r\n	Christia: “...Hmm?”\r\n
+CRIS_D.ASM	89	loc_0164+11	txt	46x4	エマリス（ティリス、見つかったかなっ\j7644）\r\n	Emaris: (I wonder if Tillis has been found?\j7644)\r\n
+CRIS_D.ASM	110	loc_01C9+11	txt	46x4	クリスティア「そこに隠れていないで、出てきたらどうなの？」\r\n	Christia: “Why don't you come out instead of hiding there?”\r\n
+CRIS_D.ASM	131	loc_0240+11	txt	46x4	エマリス「ティリス、見つかってたみたいだねっ\j7644」\r\n	Emaris: “Tillis, it looks like you've been found!\j7644”\r\n
+CRIS_D.ASM	152	loc_02AD+11	txt	46x4	クリスティア「ふん、こんなザコが相手だったんだ・・・」\r\n	Christia: “Hmph, so this is all we had to deal with...”\r\n
+CRIS_D.ASM	173	loc_0320+11	txt	46x4	ティリス「・・・ザコ？」\r\n	Tillis: “...A weakling?”\r\n
+CRIS_D.ASM	194	loc_0375+11	txt	46x4	クリスティア「久しぶりの人間の祈りが、ザコの魔物退治だったとはね・・・」\r\n	Christia: “To think that the first human prayer in a long time would end up being the extermination of some weak monster...”\r\n
+CRIS_D.ASM	215	loc_03FA+11	txt	46x4	エマリス「人間の祈りとか、魔物退治って何なのよっ\j7636」\r\n	Emaris: “What's all this about human prayers and monster hunting?\j7636”\r\n
+CRIS_D.ASM	236	loc_046B+11	txt	46x4	クリスティア「人間たちが、私を天界から呼び出したのよ」\r\n	Christia: “The humans summoned me from heaven.”\r\n
+CRIS_D.ASM	257	loc_04DE+11	txt	46x4	クリスティア「だから、魔物の通り道で待っていたの・・・」\r\n	Christia: “So I was waiting at the monsters' path...”\r\n
+CRIS_D.ASM	278	loc_0553+11	txt	46x4	クリスティア「お前たちをね・・・」\r\n	Christia: “For you...”\r\n
+CRIS_D.ASM	299	loc_05B2+11	txt	46x4	ティリス「エマリス、もしかして『天使』っていう種族じゃないかな\j7644」\r\n	Tillis: “Emaris, are you perhaps of the 'angel' race?\j7644”\r\n
+CRIS_D.ASM	320	loc_0631+11	txt	46x4	クリスティア「あら、私のことを知っているの・・・」\r\n	Christia: “Oh, you know me...”\r\n
+CRIS_D.ASM	341	loc_06A0+11	txt	46x4	クリスティア「私は天界からの使者、クリスティア・・・」\r\n	Christia: “I'm Christia, a messenger from heaven...”\r\n
+CRIS_D.ASM	362	loc_0713+11	txt	46x4	ティリス「・・・天使？　・・・天界からの使者？」\r\n	Tillis: “...An angel? ...Messenger from heaven?"\r\n
+CRIS_D.ASM	383	loc_0780+11	txt	46x4	クリスティア「お前たちを滅ぼすために降りてきたのよ\j7636」\r\n	Christia: “They've come down to destroy you.\j7636”\r\n
+CRIS_D.ASM	404	loc_07F3+11	txt	46x4	エマリス「出会ったら逃げなきゃいけない種族だあっ\j7644」\r\n	Emaris: “They're a species you have to run away from if you encounter them.\j7644”\r\n
+CRIS_D.ASM	425	loc_0864+11	txt	46x4	ティリス「エマリス、逃げなきゃ\j7644」\r\n	Tillis: “Emaris, we have to run.\j7644”\r\n
+CYNSIA_D.ASM	21	st_0000+21	txt	46x4	エマリス「シンシア、いるかなっ\j7637」\r\n	Emaris: “Is Cynthia there?\j7637”\r\n
+CYNSIA_D.ASM	47	loc_0085+16	txt	46x4	シンシア「家の中で大声出して、どうしたの？」\r\n	Cynthia: “You're shouting in the house, what's going on?”\r\n
+CYNSIA_D.ASM	68	loc_00FD+11	txt	46x4	エマリス「あのね、シンシアは人間の魔法使いなんだよねっ\j7637」\r\n	Emaris: “Well, Cynthia, you're a human sorceress, right?\j7637”\r\n
+CYNSIA_D.ASM	89	loc_0174+11	txt	46x4	エマリス「だったらさ、人魚の魔法使いって知らないかなっ\j7625」\r\n	Emaris: “Then, do you know anything about mermaid sorcerers?\j7625”\r\n
+CYNSIA_D.ASM	115	loc_01EB+16	txt	46x4	シンシア「・・・何それ？」\r\n	Cynthia: “...What's that?”\r\n
+CYNSIA_D.ASM	136	loc_0251+11	txt	46x4	ティリス「お友達にいるんじゃないかと思って・・・」\r\n	Tillis: “I thought you might have a friend like that...”\r\n
+CYNSIA_D.ASM	157	loc_02C0+11	txt	46x4	シンシア「人魚だって見たことないのに・・・」\r\n	Cynthia: “But I've never even seen a mermaid...”\r\n
+CYNSIA_D.ASM	178	loc_0329+11	txt	46x4	シンシア「だから人魚の魔法使いなんて知らないわよ\j7637」\r\n	Cynthia: “That's why I don't know anything about mermaid sorcerers.\j7637”\r\n
+CYNSIA_D.ASM	199	loc_039A+11	txt	46x4	エマリス「そっか、仕方ないね・・・」\r\n	Emaris: “I see, well, I guess there's no other way...”\r\n
+CYNSIA_D.ASM	220	loc_03FB+11	txt	46x4	ティリス「人間の魔法使いだと作れないと思うのよね・・・」\r\n	Tillis: “I don't think a human wizard could make it...”\r\n
+CYNSIA_D.ASM	258	loc_0470+28	txt	46x4	シンシア「あなた、少し勘違いをしてるわね・・・」\r\n	Cynthia: “You're a little mistaken...”\r\n
+CYNSIA_D.ASM	279	loc_0520+11	txt	46x4	シンシア「あたしは大魔法使いシンシア、できないことはないわっ\j7637」\r\n	Cynthia: “I'm the great sorceress Cynthia, there's nothing I can't do!\j7637”\r\n
+CYNSIA_D.ASM	305	loc_059D+16	txt	46x4	シンシア「やぁん、決まってるぅ\j7637」\r\n	Cynthia: “Of course I can!\j7637”\r\n
+CYNSIA_D.ASM	326	loc_060B+11	txt	46x4	ティリス「・・・・・・\j7643」\r\n	Tillis: “............\j7643”\r\n
+CYNSIA_D.ASM	347	loc_0662+11	txt	46x4	エマリス「だったらさ、人魚が人間になる道具を作ってよ\j7637」\r\n	Emaris: “Then why don't you make a tool to turn a mermaid into a human?\j7637”\r\n
+CYNSIA_D.ASM	368	loc_06D7+11	txt	46x4	シンシア「きゃははっ、このあたしに任せなさぁい\j7637」\r\n	Cynthia: “Hahaha, leave it to me!\j7637”\r\n
+CYNSIA_D.ASM	389	loc_0746+11	txt	46x4	シンシア「・・・・・・・」\r\n	Cynthia: “..............”\r\n
+CYNSIA_D.ASM	415	loc_079D+16	txt	46x4	シンシア「・・・作れるかなぁ\j7622」\r\n	Cynthia: “...I wonder if I can make it?\j7622”\r\n
+CYNSIA_D.ASM	436	loc_0809+11	txt	46x4	ティリス「・・・作れるよねっ、『大』がつく魔法使いだもんね\j7637」\r\n	Tillis: “...You can make it. Right, you're a wizard with 'Great' in your name, aren't you?\j7637”\r\n
+CYNSIA_D.ASM	473	loc_0884+27	txt	46x4	シンシア「そ、そうよねっ、きゃはははっ\j7637」\r\n	Cynthia: “Y-Yeah, hahaha\j7637”\r\n
+CYNSIA_D.ASM	494	loc_0929+11	txt	46x4	シンシア「まあ、ドロ船に乗ったつもりで待っててねっ\j7644」\r\n	Cynthia: “Well, just wait for me as if I were on a mud boat\j7644”\r\n
+CYNSIA_D.ASM	524	loc_099C+20	txt	46x4	エマリス「あたしたちも、出かけよっか・・・」\r\n	Emaris: “Shall we go out too...?”\r\n
+CYNSIA_D.ASM	545	loc_0A1E+11	txt	46x4	ティリス「・・・そうだねっ\j7637」\r\n	Tillis: “...Yeah\j7637”\r\n
+FILLY_D.ASM	27	st_0000+27	txt	46x4	エマリス「わわっ、人魚ちゃんだ\j7625」\r\n	Emaris: “Wow, it's a mermaid\j7625”\r\n
+FILLY_D.ASM	48	loc_0097+11	txt	46x4	フィリー「この場所で出会ったことがあるんだけど・・・」\r\n	Philly: “I think I've met you in this place before...”\r\n
+FILLY_D.ASM	69	loc_010A+11	txt	46x4	ティリス「そういえば、そんなこともあったかな・・・」\r\n	Tillis: “Now that you mention it, I think I might have...”\r\n
+FILLY_D.ASM	90	loc_017B+11	txt	46x4	フィリー「あの時は怖くて逃げちゃったの、ごめんなさい\j7644」\r\n	Philly: “I was scared back then and ran away, I'm sorry\j7644”\r\n
+FILLY_D.ASM	111	loc_01F0+11	txt	46x4	エマリス「人魚ちゃん、今日はどうしてここに来たの？」\r\n	Emaris: “Mermaid, why did you come here today?”\r\n
+FILLY_D.ASM	132	loc_0261+11	txt	46x4	フィリー「水の妖精たちが教えてくれたの・・・」\r\n	Philly: “The water fairies told me...”\r\n
+FILLY_D.ASM	153	loc_02CC+11	txt	46x4	フィリー「魔界の城には、素敵な人がいるって\j762D」\r\n	Philly: “That there's a wonderful person in the castle of the demon world.\j762D”\r\n
+FILLY_D.ASM	174	loc_0337+11	txt	46x4	ティリス（お兄さまのことかな・・・）\r\n	Tillis: (I wonder if it's my brother...)\r\n
+FILLY_D.ASM	207	loc_0398+23	txt	46x4	フィリー「それで、ここまでくれば会えるかなって思ったの\j7637」\r\n	Philly: “So I thought I might be able to meet him if I came this far.\j7637”\r\n
+FILLY_D.ASM	228	loc_0443+11	txt	46x4	フィリー「魔界の湖には入っちゃいけないって、いつも言われているんだけどね\j7644」\r\n	Philly: “I'm always told not to go into the lake of the demon world, though.\j7644”\r\n
+FILLY_D.ASM	249	loc_04CC+11	txt	46x4	エマリス「ティリス、強敵が現れたね\j7625」\r\n	Emaris: “Tillis, a formidable opponent has appeared.\j7625”\r\n
+FILLY_D.ASM	270	loc_052F+11	txt	46x4	ティリス「エマリス、何を言っているのかなっ\j7627」\r\n	Tillis: “Emaris, what are you talking about?\j7627”\r\n
+FILLY_D.ASM	291	loc_059A+11	txt	46x4	エマリス「きゃははっ、何でもなぁい\j7637」\r\n	Emaris: “Hahaha, it's nothing.\j7637”\r\n
+FILLY_D.ASM	324	loc_05FD+23	txt	46x4	フィリー「そろそろあたし、珊瑚の湖に帰るね\j7637」\r\n	Philly: “I think I'll head back to the coral lake now.\j7637”\r\n
+FLORA_D.ASM	26	st_0000+26	txt	46x4	エマリス「すっかり服が濡れちゃったね・・・」\r\n	Emaris: “My clothes are completely soaked...”\r\n
+FLORA_D.ASM	47	loc_009E+11	txt	46x4	ティリス「身体も濡れちゃったし、何だか気持ち悪い・・・」\r\n	Tillis: “My body's wet too, and I feel kind of gross...”\r\n
+FLORA_D.ASM	68	loc_0113+11	txt	46x4	フローラ「あら、雨に濡れてしまったのかしら・・・」\r\n	Flora: “Oh, did you get caught in the rain...”\r\n
+FLORA_D.ASM	89	loc_0182+11	txt	46x4	エマリス「見ればわかるじゃん\j7646」\r\n	Emaris: “Can't you tell just by looking?\j7646”\r\n
+FLORA_D.ASM	110	loc_01DF+11	txt	46x4	フローラ「これからしばらく晴れるみたいね」\r\n	Flora: “It looks like it's going to be sunny for a while.”\r\n
+FLORA_D.ASM	131	loc_0246+11	txt	46x4	エマリス「ティリス、服を乾かしちゃおうよ\j7637」\r\n	Emaris: “Tillis, let's dry our clothes.\j7637”\r\n
+FLORA_D.ASM	152	loc_02AF+11	txt	46x4	ティリス「ええ、それはいいけど・・・」\r\n	Tillis: “Yes, that's a good idea, but...”\r\n
+FLORA_D.ASM	173	loc_0312+11	txt	46x4	フローラ「それなら水浴びでもしていくといいわ」\r\n	Flora: “Then why don't you take a bath?”\r\n
+FLORA_D.ASM	194	loc_037D+11	txt	46x4	エマリス「きゃははっ、それいいやっ\j7625」\r\n	Emaris: “Haha, that's a good idea!\j7625”\r\n
+FLORA_D.ASM	215	loc_03E0+11	txt	46x4	ティリス「そうね、どうせ濡れちゃってるしね\j7637」\r\n	Tillis: “Yeah, we're already wet anyway.\j7637”\r\n
+FLORA_D.ASM	275	loc_044B+50	txt	46x4	エマリス「きゃははっ、それっ\j7637」\r\n	Emaris: “Haha, let's do it!\j7637”\r\n
+FLORA_D.ASM	296	loc_0543+11	txt	46x4	ティリス「やだっ、エマリスったら\j762D」\r\n	Tillis: “Oh no, Emaris!\j762D”\r\n
+FLORA_D.ASM	317	loc_05A4+11	txt	46x4	エマリス「ティリス、逃げちゃだめっ\j7637」\r\n	Emaris: “Tillis, don't run away!\j7637”\r\n
+FLORA_D.ASM	338	loc_0607+11	txt	46x4	ティリス「だって、冷たいんだもん\j7637」\r\n	Tillis: “But it's cold!\j7637”\r\n
+FLORA_D.ASM	359	loc_0668+11	txt	46x4	フローラ「ふふっ、深い所もあるから、気をつけてね」\r\n	Flora: “Hehe, there are some deep spots, so be careful.”\r\n
+FLORA_D.ASM	380	loc_06D7+11	txt	46x4	ティリス「エマリス、どこに行っちゃったの？」\r\n	Tillis: “Emaris, where did you go?”\r\n
+FLORA_D.ASM	401	loc_0740+11	txt	46x4	フローラ「ティリス、足元に気をつけてね」\r\n	Flora: “Tillis, watch your step.”\r\n
+FLORA_D.ASM	422	loc_07A5+11	txt	46x4	エマリス「きゃははっ、それっ\j7637」\r\n	Emaris: “Haha, let's do it!\j7637”\r\n
+FLORA_D.ASM	443	loc_0802+11	txt	46x4	ティリス「もうっ、エマリスのばかっ\j7637」\r\n	Tillis: “You idiot, Emaris!\j7637”\r\n
+FLORA_D.ASM	503	loc_0865+50	txt	46x4	ティリス「そろそろ行かなきゃ\j7637」\r\n	Tillis: “I should probably go now.\j7637”\r\n
+FLORA_D.ASM	524	loc_095F+11	txt	46x4	エマリス「ああっ、楽しかったぁ\j7625」\r\n	Emaris: “Ah, that was fun!\j7625”\r\n
+FLORA_D.ASM	545	loc_09BE+11	txt	46x4	フローラ「次に来た時も、また晴れるといいわね」\r\n	Flora: “I hope it's sunny again next time we come.”\r\n
+FLORA_D.ASM	566	loc_0A29+11	txt	46x4	エマリス「ティリス、あたしたちも出かけようっ\j7637」\r\n	Emaris: “Tillis, let's go out too!\j7637”\r\n
+LINCE_D.ASM	26	st_0000+26	txt	46x4	ティリス「もう襲われないようにしなきゃあ・・・」\r\n	Tillis: “I have to make sure I don't get attacked again...”\r\n
+LINCE_D.ASM	47	loc_00A2+11	txt	46x4	エマリス「蔦が伸びてきたら逃げようねっ\j7637」\r\n	Emaris: “Let's run away when the vines start to grow\j7637”\r\n
+LINCE_D.ASM	68	loc_0109+11	txt	46x4	リンス「あっ、お姉ちゃんたち、また会ったにゃ\j7637」\r\n	Rins: “Oh, big sisters, we meet again nya\j7637”\r\n
+LINCE_D.ASM	98	loc_0176+20	txt	46x4	エマリス「リンス、危ないんじゃないの？」\r\n	Emaris: “Rins, isn't it dangerous?”\r\n
+LINCE_D.ASM	119	loc_01FC+11	txt	46x4	リンス「ううん、楽しいにゃ\j7637」\r\n	Rins: “No, it's fun nya\j7637”\r\n
+LINCE_D.ASM	140	loc_0257+11	txt	46x4	リンス「にゃにゃにゃん\j7637」\r\n	Rins: “Nya nya nya\j7637”\r\n
+LINCE_D.ASM	161	loc_02AE+11	txt	46x4	リンス「うにゃにゃっ\j7637」\r\n	Rins: “Unyanya\j7637”\r\n
+LINCE_D.ASM	182	loc_0303+11	txt	46x4	リンス「・・・・・・・・・」\r\n	Rins: “..................”\r\n
+LINCE_D.ASM	203	loc_035C+11	txt	46x4	リンス「・・・飽きたにゃ\j7636」\r\n	Rins: “...I'm bored nya\j7636”\r\n
+LINCE_D.ASM	238	loc_03B5+25	txt	46x4	リンス「あたし、森に帰るにゃ\j7637」\r\n	Rins: “I'm going back to the forest nya\j7637”\r\n
+LINCE_D.ASM	259	loc_0442+11	txt	46x4	ティリス「リンスちゃん、ちょっと待って・・・」\r\n	Tillis: “Rins, wait a minute...”\r\n
+LINCE_D.ASM	280	loc_04AD+11	txt	46x4	リンス「・・・にゃ？」\r\n	Rins: “...nya?”\r\n
+LINCE_D.ASM	301	loc_0500+11	txt	46x4	ティリス「あの、どこに住んでいるの？」\r\n	Tillis: “Um, where do you live?”\r\n
+LINCE_D.ASM	322	loc_0563+11	txt	46x4	リンス「・・・にゃにゃ？」\r\n	Rins: “...Meow?”\r\n
+LINCE_D.ASM	343	loc_05BA+11	txt	46x4	エマリス「ほら、家とか洞窟とかさっ\j7625」\r\n	Emaris: “Like, like a house or a cave\j7625”\r\n
+LINCE_D.ASM	364	loc_061D+11	txt	46x4	リンス「知らない、眠たくなったらそこで寝るにゃ\j7637」\r\n	Rins: “I don't know, I'll sleep there when I get sleepy\j7637”\r\n
+NOELE_D.ASM	35	st_0000+35	txt	46x4	ノーラ「思ってたよりも姿は普通なのね・・・」\r\n	Nora: “You look more normal than I thought...”\r\n
+NOELE_D.ASM	56	loc_00BF+11	txt	46x4	ティリス「・・・どういう意味なの？」\r\n	Tillis: “...What do you mean?”\r\n
+NOELE_D.ASM	77	loc_0120+11	txt	46x4	ノーラ「鬼みたいに醜い奴ばかりと思ってたわ」\r\n	Nora: “I thought they were all ugly like demons”\r\n
+NOELE_D.ASM	98	loc_0189+11	txt	46x4	エマリス「ふん、好き勝手言っちゃって\j7627」\r\n	Emaris: “Hmph, you say whatever you want\j7627”\r\n
+NOELE_D.ASM	124	loc_01EE+16	txt	46x4	ノーラ「でもね、魔物なら容赦はしないの・・・」\r\n	Nora: “But, I won't show mercy to monsters...”\r\n
+NOELE_D.ASM	150	loc_0268+16	txt	46x4	ノーラ「・・・死んでくれる？」\r\n	Nora: “...Will you die?”\r\n
+NOELE_D.ASM	171	loc_02D2+11	txt	46x4	ティリス「ば、ばかな事を言わないでっ\j7636」\r\n	Tillis: “D-Don't say stupid things\j7636”\r\n
+NOELE_D.ASM	192	loc_0337+11	txt	46x4	ノーラ「私が油断したら襲ってくるクセに・・・」\r\n	Nora: “You attack me when I let my guard down...”\r\n
+NOELE_D.ASM	213	loc_03A2+11	txt	46x4	ティリス（エマリス、ばれちゃってるよ？）\r\n	Tillis (Emaris, They've found out, you know?\r\n
+NOELE_D.ASM	234	loc_0407+11	txt	46x4	エマリス（仕方ないね・・・）\r\n	Emaris (I guess there's no helping it...)\r\n
+NOELE_D.ASM	255	loc_0460+11	txt	46x4	エマリス「よく知ってるじゃないのっ\j7636」\r\n	Emaris: “You know a lot, don't you?\j7636”\r\n
+NOELE_D.ASM	276	loc_04C3+11	txt	46x4	ノーラ「あなたたち、あまり人間を襲った事がないの？」\r\n	Nora: “You guys haven't attacked humans very often, have you?”\r\n
+NOELE_D.ASM	297	loc_0534+11	txt	46x4	エマリス「うるさいっ\j7636」\r\n	Emaris: “Shut up!\j7636”\r\n
+NOELE_D.ASM	318	loc_0589+11	txt	46x4	ティリス「エマリス、今は逃げた方がいいかも・・・」\r\n	Tillis: “Emaris, maybe we should run now...”\r\n
+NOELE_D.ASM	339	loc_05F8+11	txt	46x4	エマリス「そうだね、ティリスっ\j7637」\r\n	Emaris: “Yeah, Tillis.\j7637”\r\n
+SERINA_D.ASM	26	st_0000+26	txt	46x4	セリーナ「くすっ、あたし、来てくれるかなって思ってた\j762D」\r\n	Serena: “Hehe, I was wondering if you'd come.\j762D”\r\n
+SERINA_D.ASM	52	loc_00AA+16	txt	46x4	エマリス「待ってたっていうことなのかな・・・」\r\n	Emaris: “Does that mean you were waiting for me...”\r\n
+SERINA_D.ASM	73	loc_0124+11	txt	46x4	ティリス「多分、そうだと思うけど・・・」\r\n	Tillis: “I think so, probably...”\r\n
+SERINA_D.ASM	99	loc_0189+16	txt	46x4	セリーナ「あなたたち、鏡を持ってるよね\j762D」\r\n	Serena: “You guys have a mirror, don't you?\j762D”\r\n
+SERINA_D.ASM	120	loc_01FF+11	txt	46x4	ティリス「う、うん・・・何に使うかは知らないけど・・・」\r\n	Tillis: “Uh, yeah... I don't know what it's for though...”\r\n
+SERINA_D.ASM	141	loc_0274+11	txt	46x4	セリーナ「あたしも一枚だけ持ってるの\j762D」\r\n	Serena: “I have one too.\j762D”\r\n
+SERINA_D.ASM	162	loc_02D9+11	txt	46x4	セリーナ「この鏡、あなたたちにあげる\j762D」\r\n	Serena: “I'll give this mirror to you.\j762D”\r\n
+SERINA_D.ASM	207	loc_033E+35	txt	46x4	ティリス「でも、どうしてあたしたちに・・・」\r\n	Tillis: “But why to us...”\r\n
+SERINA_D.ASM	228	loc_040F+11	txt	46x4	セリーナ「あたしが持ってても、きっと使えないから\j7637」\r\n	Serena: “Even if I had it, I probably wouldn't be able to use it.\j7637”\r\n
+SERINA_D.ASM	249	loc_0480+11	txt	46x4	エマリス「セリーナ、使い方を知ってるの？」\r\n	Emaris: “Serena, do you know how to use it?”\r\n
+SERINA_D.ASM	270	loc_04E7+11	txt	46x4	セリーナ「くすっ、あたしも知らないの\j762D」\r\n	Serena: “Hehe, I don't know either.\j762D”\r\n
+SERINA_D.ASM	291	loc_054C+11	txt	46x4	エマリス「あれ、風は吹いてないのにね・・・」\r\n	Emaris: “Hmm, there's no wind blowing...”\r\n
+SERINA_D.ASM	312	loc_05B5+11	txt	46x4	セリーナ「くすっ、ずっと風を待っていられないもの\j7637」\r\n	Serena: “Hehe, I can't wait for the wind forever.\j7637”\r\n
+SERINA_D.ASM	333	loc_0626+11	txt	46x4	エマリス「きゃははっ、それもそうだよねっ\j7625」\r\n	Emaris: “Haha, that's true.\j7625”\r\n
+SERINA_D.ASM	354	loc_068F+11	txt	46x4	セリーナ「くすっ、あたし、急いで大人にならなきゃ\j762D」\r\n	Serena: “Hehe, I need to hurry up and grow up...\j762D”\r\n
+SERINA_D.ASM	380	loc_0700+16	txt	46x4	エマリス「セリーナ、何を急いでるんだろうね・・・」\r\n	Emaris: “Serena, I wonder what she's in such a hurry for...”\r\n
+SERINA_D.ASM	401	loc_077E+11	txt	46x4	ティリス「だけど、私たちも早く大人にならなきゃね\j7637」\r\n	Tillis: “But we have to grow up quickly too, don't we\j7637”\r\n
+SERINA_D.ASM	422	loc_07EF+11	txt	46x4	エマリス「うんうん、あたし、ちょっとだけ忘れてた\j7644」\r\n	Emaris: “Yeah, yeah, I kind of forgot\j7644”\r\n
+SERINA_D.ASM	443	loc_0860+11	txt	46x4	ティリス「・・・・・・\j7643」\r\n	Tillis: “............\j7643”\r\n
+TERESE_D.ASM	21	st_0000+21	txt	46x4	ティリス「エマリス、ちょっと待って・・・」\r\n	Tillis: “Emaris, wait a minute...”\r\n
+TERESE_D.ASM	42	loc_008D+11	txt	46x4	エマリス「ティリス、どうしたの？」\r\n	Emaris: “Tillis, what's wrong?”\r\n
+TERESE_D.ASM	63	loc_00EC+11	txt	46x4	ティリス「誰かが教会で話をしているみたい・・・」\r\n	Tillis: “It sounds like someone's talking in the church...”\r\n
+TERESE_D.ASM	93	loc_0159+20	txt	46x4	テレーゼ「ルカ、いいですね・・・」\r\n	Therese: “Luca, is that alright...”\r\n
+TERESE_D.ASM	114	loc_01D9+11	txt	46x4	ルカ「はい、司祭さま\j7637」\r\n	Luca: “Yes, Father\j7637”\r\n
+TERESE_D.ASM	135	loc_022E+11	txt	46x4	エマリス「小さい女の子は『ルカ』っていう名前みたいだね」\r\n	Emaris: “It looks like the little girl's name is 'Luca'”\r\n
+TERESE_D.ASM	156	loc_02A3+11	txt	46x4	ティリス「もう一人は誰なのかな・・・」\r\n	Tillis: “I wonder who the other person is...”\r\n
+TERESE_D.ASM	177	loc_0306+11	txt	46x4	エマリス「この建物に住んでいる人間じゃないかな\j7637」\r\n	Emaris: “I think it's someone who lives in this building.\j7637”\r\n
+TERESE_D.ASM	222	loc_0375+35	txt	46x4	テレーゼ「ルカ、そろそろお家に戻りなさい・・・」\r\n	Therese: “Luca, it's about time you went home...”\r\n
+TERESE_D.ASM	243	loc_044A+11	txt	46x4	ルカ「はい、司祭さま\j7637」\r\n	Luca: “Yes, Father\j7637”\r\n
+TERESE_D.ASM	264	loc_049F+11	txt	46x4	ティリス「人間が一人になるみたいだね・・・」\r\n	Tillis: “Looks like there's one human left...”\r\n
+TERESE_D.ASM	285	loc_0508+11	txt	46x4	エマリス「どっちの女の子を襲いに行こうか\j7637」\r\n	Emaris: “Which girl should I attack?\j7637”\r\n
+TERESE_D.ASM	330	loc_0571+35	txt	46x4	エマリス「あたし、可愛い女の子の方がいいな\j7637」\r\n	Emaris: “I'd prefer the cute girl.\j7637”\r\n
+TERESE_D.ASM	351	loc_0644+11	txt	46x4	ティリス「エマリス、あんな小さい女の子を襲っちゃうの？」\r\n	Tillis: “Emaris, you're going to attack such a small girl?”\r\n
+TERESE_D.ASM	372	loc_06B9+11	txt	46x4	エマリス「だって、あたしは連れて帰るだけだもん・・・」\r\n	Emaris: “Well, I'm just going to take her home...”\r\n
+TERESE_D.ASM	393	loc_072C+11	txt	46x4	ティリス「私は咬みついて血を奪わないといけないんだもの・・・」\r\n	Tillis: “I have to bite her and take her blood...”\r\n
+TERESE_D.ASM	440	loc_07A7+37	txt	46x4	テレーゼ「外に誰かいるのっ\j7636」\r\n	Therese: “Is someone outside?\j7636”\r\n
+TERESE_D.ASM	461	loc_0866+11	txt	46x4	エマリス「やばっ、ティリス、逃げよっ\j7644」\r\n	Emaris: “Oh no, Tillis, let's run!\j7644”\r\n

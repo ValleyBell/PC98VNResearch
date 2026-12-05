@@ -25,6 +25,7 @@ In the long run, this information may help with the translation of some of these
 |:--------------------------|:------------------|:---------------------|
 | Dragoon Armor for Adult   | Fairytale         | folder [DragoonArmor](DragoonArmor) |
 | MIME                      | Studio Twin'kle   | folder [mime](mime) |
+| Angel☆Night               | Four･Nine         | folder [four-nine\_dshell](four-nine_dshell) (It is the only game that uses the D-SHELL engine.) |
 | Nostalgia 1907            | Sur De Wave       | folder [Nostalgia1907](Nostalgia1907) |
 
 ## Game list

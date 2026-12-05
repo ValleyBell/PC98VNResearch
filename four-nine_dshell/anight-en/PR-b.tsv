@@ -1,0 +1,704 @@
+#file	line,idx	label	type	textbox	text-JP	text-EN
+PR00.ASM	20	st_0000+20	txt	46x4	空には赤と黒の雲が渦巻き、天には薄光の蒼い月が浮かび、そこに棲む魔物たちに、ささやかな光の恵みを与えている。	Red and black clouds swirl in the sky, and a pale blue moon hangs in the heavens, bestowing a small blessing of light upon the monsters that dwell there.
+PR00.ASM	32	st_0000+32	txt	46x4	その始まりがいつからなのか・・・・・・、	When did it all begin...?
+PR00.ASM	44	st_0000+44	txt	46x4	歴史を知る者は、この世界にすらいない。	No one, even in this world, knows its history.
+PR00.ASM	56	st_0000+56	txt	46x4	遙かなる時の流れは、暗天に浮かぶ魔の月だけが知っているのか・・・	Perhaps only the enigmatic moon floating in the dark sky knows the vast expanse of time...
+PR00.ASM	68	st_0000+68	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・。
+PR00.ASM	80	st_0000+80	txt	46x4	魔の世界・・・暗闇に姿を見せる吸血鬼の城・・・・・・	A world of darkness...the vampire's castle lurking in the shadows...
+PR00.ASM	92	st_0000+92	txt	46x4	血と死を司る伯爵にも、時の女神は微笑みかけている。	Even the Count, who controls blood and death, is smiled upon by the goddess of time.
+PR00.ASM	104	st_0000+104	txt	46x4	伯爵「時というものは残酷なものだ・・・・・・。美しいものには、傷をつけねば気がすまないらしい・・・」	Count: “Time is a cruel thing...It seems it cannot rest until it has wounded something beautiful...”
+PR00.ASM	116	st_0000+116	txt	46x4	伯爵は枯れた薔薇に触れ、その実をひきちぎる。	The Count touches a withered rose and tears off its fruit.
+PR00.ASM	128	st_0000+128	txt	46x4	伯爵「だが、それも、この私の前では無力なものだ。流れゆく時は、すでに私の美しさと共にある・・・」	Count: “But even that is powerless before me. The flow of time is already intertwined with my beauty...”
+PR00.ASM	140	st_0000+140	txt	46x4	手のひらに花びらが散り、流れる風に身を奪われて宙を舞う。	Petals scatter from his palm and are carried away by the wind, dancing in the air.
+PR00.ASM	152	st_0000+152	txt	46x4	いつしか伯爵は授けられた己の不老不死の肉体を見つめていた。	Before he knew it, the Count was gazing at his own immortal body.
+PR00.ASM	175	loc_0535+5	txt	46x4	城の離宮を取り囲むように薔薇が咲き乱れている。	Roses bloom profusely, surrounding the castle's detached palace.
+PR00.ASM	187	loc_0535+17	txt	46x4	真紅と純白の対照的な空間が一面に広がっていた。	A contrasting space of crimson and pure white stretched out before him.
+PR00.ASM	202	loc_05D2+5	txt	46x4	しんとした静寂が、この薔薇園をつつんでいる。	A profound silence envelops this rose garden.
+PR00.ASM	214	loc_05D2+17	txt	46x4	風のそよぐ音がかすかに聞こえてくるだけだ。	Only the faint sound of the wind rustling can be heard.
+PR00.ASM	226	loc_05D2+29	txt	46x4	伯爵「薔薇に宿る精霊も、私の前では無口になる・・・か・・・」	The Count: “Even the spirits residing in the roses become silent in my presence...”
+PR00.ASM	241	loc_06C4+5	txt	46x4	辺りには赤と白の薔薇の色が咲き乱れている。	Red and white roses bloom profusely all around.
+PR00.ASM	253	loc_06C4+17	txt	46x4	荒れている様子もなく、きちんと手入れがなされているようだ。	There is no sign of neglect; it appears to be meticulously cared for.
+PR00.ASM	265	loc_06C4+29	txt	46x4	伯爵「美しいものには、心惹く不思議な魔力がある。薔薇に限らず、それは言える事だ・・・・・・」	The Count: “Beautiful things possess a mysterious, captivating magic. This is true not only of roses...”
+PR00.ASM	280	loc_07E4+5	txt	46x4	赤と白の薔薇が、何の法則性もないように咲き乱れている。	Red and white roses bloom haphazardly, seemingly without any discernible pattern.
+PR00.ASM	299	loc_084D+5	txt	46x4	伯爵「この美しい薔薇の咲く庭園は、私にこそふさわしい・・・」	The Count: “This beautiful rose garden is truly befitting of me...”
+PR00.ASM	311	loc_084D+17	txt	46x4	伯爵がただ一人、この空間の支配者である事を認識させる。	He makes it clear that the Count is the sole ruler of this space.
+PR00.ASM	326	loc_0900+5	txt	46x4	伯爵「創造主とやらも業が深いものだ、私は美しさゆえに永遠の罰を受けたというわけか・・・」	The Count: “The Creator, too, has suffered a great deal of karma. I have been punished eternally because of my beauty...”
+PR00.ASM	338	loc_0900+17	txt	46x4	遙か遠くを見据え、見えない何かに語りかけるように言葉をつむぐ。	He gazes far into the distance, weaving his words as if speaking to something unseen.
+PR00.ASM	350	loc_0900+29	txt	46x4	魔界まで侵入してくる異界の者など、そう多くはいない。	There are not many beings from another world who dare to intrude into the demon realm.
+PR00.ASM	362	loc_0900+41	txt	46x4	ゆっくりとした時を刻む魔界の暦は、この退屈さを罪とまで思わせていた。	The slow pace of time in the demon world's calendar made this boredom seem almost sinful.
+PR00.ASM	402	loc_0AAD+20	txt	28x3	伯爵「もうしばらく、ここで我が身を呪う事にするか・・・」	Count: “Perhaps I'll curse myself here for a little longer...”
+PR00.ASM	408	loc_0AAD+26	txt	28x3	伯爵「城に戻ってワインとの対話でも楽しむとするか・・・」	Count: “Perhaps I'll return to the castle and enjoy a conversation with wine...”
+PR00.ASM	424	loc_0BC5+5	txt	46x4	その時、伯爵に声をかける者がいた。	Just then, someone called out to the Count.
+PR00.ASM	436	loc_0BC5+17	txt	46x4	伯爵「誰かいるのか・・・」	The Count: “Is anyone there...”
+PR00.ASM	453	loc_0BC5+34	txt	46x4	死神「伯爵様、王宮にお客様が見えております、至急お戻りを・・・」	Grim Reaper: “Count, you have a visitor at the palace. Please return immediately...”
+PR00.ASM	465	loc_0BC5+46	txt	46x4	巨大な首狩り鎌を持った者、死を司る冥界の使いが姿を現した。	A figure wielding a gigantic scythe, a messenger of the underworld who presides over death, appeared.
+PR00.ASM	477	loc_0BC5+58	txt	46x4	伯爵「醜い魔物ではないだろうな・・・」	Count: “It's not some hideous monster, is it...?”
+PR00.ASM	489	loc_0BC5+70	txt	46x4	死神「いえ、女性の方だと・・・」	Grim Reaper: “No, it's a woman...”
+PR00.ASM	501	loc_0BC5+82	txt	46x4	淡々と用件だけが伝えられると、また沈黙が訪れる。	After the message was conveyed matter-of-factly, silence fell again.
+PR00.ASM	513	loc_0BC5+94	txt	46x4	生命を持つ者の訪来は、この者にとって興味に値しない。	The arrival of a living being held no interest to this being.
+PR00.ASM	550	loc_0E4C+20	txt	28x3	伯爵「そうか・・・すぐに戻ろう・・・・・・」	Count: “I see... I'll return immediately...”
+PR00.ASM	556	loc_0E4C+26	txt	28x3	伯爵「我が吸血鬼の城に来るとは、さぞかし度胸のある方だろう・・・」	Count: “To come to my vampire castle, you must be quite brave...”
+PR00.ASM	572	loc_0F62+5	txt	46x4	突然の来訪者を迎える為、伯爵は王宮へと足を向けた。	To greet the unexpected visitor, the Count headed towards the palace.
+PR00.ASM	587	loc_0FB6+5	txt	46x4	伯爵はマントをひるがえすと、魔の宿る樹々の森へと歩みはじめた。	The Count billowed his cloak and began walking into the forest of trees harboring evil.
+PR00.ASM	599	loc_0FB6+17	txt	46x4	伯爵「貴方の持っている鎌の切れ味は、本当に良さそうだな・・・」	Count: “The scythe you're holding looks really sharp...”
+PR00.ASM	611	loc_0FB6+29	txt	46x4	死神「お誉めに預かり恐縮でございます・・・」	Grim Reaper: “I'm flattered by your compliment...”
+PR00.ASM	623	loc_0FB6+41	txt	46x4	伯爵「だが、私の可愛い薔薇たちには傷をつけないでくれよ・・・」	Count: “But don't harm my lovely roses...”
+PR00.ASM	635	loc_0FB6+53	txt	46x4	死神「ははっ・・・」	Grim Reaper: “Ha ha...”
+PR00.ASM	664	loc_114E+19	txt	46x4	伯爵が王宮に戻ると、そこには誰もいなかった。	When the Count returned to the palace, there was no one there.
+PR00.ASM	676	loc_114E+31	txt	46x4	伯爵「誰もいないのか・・・」	Count: “No one's here...”
+PR00.ASM	688	loc_114E+43	txt	46x4	いつもと変わりない、閑散とした石の回廊が続いている。	The deserted stone corridor stretched out before him, just as usual.
+PR00.ASM	700	loc_114E+55	txt	46x4	伯爵「私の姿を見て、逃げ出してしまったのだろうか・・・」	Count: “Did they see me and run away...”
+PR00.ASM	712	loc_114E+67	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・。	...............................................................................................................................
+PR00.ASM	724	loc_114E+79	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・。	...............................................................................................................................
+PR00.ASM	736	loc_114E+91	txt	46x4	・・・ふと、きんとした声がどこかから聞こえてきた。	・・・Suddenly, a sharp voice came from somewhere.
+PR00.ASM	748	loc_114E+103	txt	46x4	女の子「こら、どこを見てる\j7646」	Girl: “Hey, where are you looking?\j7646”
+PR00.ASM	760	loc_114E+115	txt	46x4	伯爵「やはり、私に姿を見せられないというのか・・・」	Count: “So, you still won't show yourself to me...”
+PR00.ASM	772	loc_114E+127	txt	46x4	伯爵が指を鳴らすと、城を支える大理石の柱に炎がともる。	The Count snapped his fingers, and flames lit up the marble pillars supporting the castle.
+PR00.ASM	793	loc_114E+148	txt	46x4	伯爵「話にもならないようだ、私に姿だけでも見せてはくれないか・・・」	Count: “It's pointless to talk to you. Won't you at least show yourself to me...”
+PR00.ASM	805	loc_114E+160	txt	46x4	女の子「ちょっと待ってなさいよ\j7627」	Girl: “Just wait a moment\j7627”
+PR00.ASM	822	loc_114E+177	txt	46x4	女の子「死神で呼びつけたのは、あたしなのっ\j7636」	Girl: “I'm the one who summoned you as the Grim Reaper\j7636”
+PR00.ASM	834	loc_114E+189	txt	46x4	伯爵の目の前に、ひと握りで潰せそうな小さな生き物が現れた。	A tiny creature, small enough to be crushed in one hand, appeared before the Count.
+PR00.ASM	846	loc_114E+201	txt	46x4	伯爵「邪妖精か・・・」	Count: “An evil fairy...”
+PR00.ASM	863	loc_114E+218	txt	46x4	邪妖精「うるさいわね\j7636」	Evil Fairy: “Shut up\j7636”
+PR00.ASM	875	loc_114E+230	txt	46x4	伯爵は自嘲するように微笑し、声混じりの吐息をする。	The Count smiled self-deprecatingly and sighed.
+PR00.ASM	887	loc_114E+242	txt	46x4	伯爵「今日の私には、運がないようだ・・・」	Count: “It seems I'm having bad luck today...”
+PR00.ASM	904	loc_114E+259	txt	46x4	邪妖精「・・・は？」	Evil Fairy: “...Huh?”
+PR00.ASM	916	loc_114E+271	txt	46x4	伯爵「死神に見つかってしまったからな」	Count: “Because the Grim Reaper has found me.”
+PR00.ASM	933	loc_114E+288	txt	46x4	邪妖精「きぃーっ\j7636」	Evil Fairy: “Grrr\j7636”
+PR00.ASM	945	loc_114E+300	txt	46x4	邪妖精はふわふわと宙を漂いながら、じっと伯爵を睨んでいる。	The evil fairy floats through the air, glaring intently at the Count.
+PR00.ASM	957	loc_114E+312	txt	46x4	伯爵「貴方の名は何というのだ・・・」	Count: “What is your name...”
+PR00.ASM	974	loc_114E+329	txt	46x4	邪妖精「どうでもいいじゃないの・・・」	Evil Fairy: “Who cares...”
+PR00.ASM	986	loc_114E+341	txt	46x4	伯爵「貴方の名は・・・と聞いたのだが・・・」	Count: “I asked what your name is...”
+PR00.ASM	1003	loc_114E+358	txt	46x4	女の子「カルルよっ\j7636」	Girl: “It's Karl\j7636”
+PR00.ASM	1015	loc_114E+370	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・	........................................................................................................................
+PR00.ASM	1027	loc_114E+382	txt	46x4	カルル「ほっといてよ\j7636　気に入ってるんだからっ\j7636」	Karl: “Leave me alone\j7636 I like it\j7636”
+PR00.ASM	1039	loc_114E+394	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・	........................................................................................................................
+PR00.ASM	1051	loc_114E+406	txt	46x4	伯爵「よく顔の変わる奴だな・・・」	Count: “He's a guy whose face changes a lot...”
+PR00.ASM	1066	loc_1BBC+5	txt	46x4	女の子「カルルぅ、どおしたのぉ？」	Girl: “Karl, what's wrong?”
+PR00.ASM	1087	loc_1BBC+26	txt	46x4	いつの間にか、足元に幼い少女が立ちつくしている。	Before he knew it, a young girl was standing still at his feet.
+PR00.ASM	1099	loc_1BBC+38	txt	46x4	少女「・・・・・・・・・・・・」	Girl: “........................”
+PR00.ASM	1111	loc_1BBC+50	txt	46x4	伯爵「この少女は何者なのだ・・・」	Count: “Who is this girl...?”
+PR00.ASM	1123	loc_1BBC+62	txt	46x4	少女「ほにゃ？」	Girl: “Huh?”
+PR00.ASM	1135	loc_1BBC+74	txt	46x4	カルル「あたしがここに来た理由よ\j7636」	Karl: “That's why I came here\j7636”
+PR00.ASM	1147	loc_1BBC+86	txt	46x4	カルルは古ぼけた紙切れを少女から受け取り、ゆらゆらと伯爵の顔の前に飛び上がる。	Karl takes the old piece of paper from the girl and sways as she leaps in front of the Count's face.
+PR00.ASM	1159	loc_1BBC+98	txt	46x4	伯爵「小さいというのは不憫なものだな・・・・・・」	Count: “It's a pity to be so small...”
+PR00.ASM	1171	loc_1BBC+110	txt	46x4	カルル「うるさいわね、妖精なんだから仕方ないでしょ\j7636」	Karl: “Shut up, I'm a fairy, what can I do?\j7636”
+PR00.ASM	1183	loc_1BBC+122	txt	46x4	手紙を伯爵に突き出すと、カルルは顔を横に向けてしまった。	She thrusts the letter at the Count, then turns her head away.
+PR00.ASM	1195	loc_1BBC+134	txt	46x4	伯爵「手紙・・・か・・・」	Count: “A letter... huh...”
+PR00.ASM	1207	loc_1BBC+146	txt	46x4	カルル「ふんっ、読めばわかるって言ってたわよ\j7636」	Karl: “Hmph, she said I'd understand if I read it\j7636”
+PR00.ASM	1219	loc_1BBC+158	txt	46x4	伯爵は中に綴られている文字の数々に目を走らせる。	The Count scans the words written inside.
+PR00.ASM	1231	loc_1BBC+170	txt	46x4	『伯爵を魔界でも名高い貴公子と認め、我が愛娘に魔の儀礼を学ばせてやってほしい・・・・・・』	‘I would like you to recognize the Count as a renowned nobleman in the demon world and allow my beloved daughter to learn the rituals of the demons...’
+PR00.ASM	1243	loc_1BBC+182	txt	46x4	その手紙は、夢魔、淫獣を統べる淫魔界の大王から送られてきていた。	The letter had been sent by the Great King of the Demon World, who rules over succubi and lustful beasts.
+PR00.ASM	1269	loc_1BBC+208	txt	46x4	カルル「お嬢さまは将来、淫魔界の女王になるんだからねっ\j7636」	Karl: “Your daughter will one day become the queen of the succubus world, you know\j7636”
+PR00.ASM	1281	loc_1BBC+220	txt	46x4	伯爵「他人の夢に入り込み、不貞を働く淫魔の大王もしょせんは親か・・・」	Count: “Even the great king of succubi who enters other people's dreams and commits adultery is still a parent, after all...”
+PR00.ASM	1298	loc_1BBC+237	txt	46x4	カルル「人間の精気を奪うことができるようになるまでよっ\j7636」	Karl: “Until I can steal human life force, that is\j7636”
+PR00.ASM	1310	loc_1BBC+249	txt	46x4	カルル「それまでは礼節を学ばせようというお考えが解らないの？」	Karl: “Don't you understand that I want you to learn manners until then?”
+PR00.ASM	1322	loc_1BBC+261	txt	46x4	伯爵「それは、私の城では礼節とやらが学べるということだな・・・」	Count: “So, manners can be learned in my castle, then...”
+PR00.ASM	1339	loc_1BBC+278	txt	46x4	カルル「そういうことになるんじゃない？」	Karl: “Isn't that what it comes down to?”
+PR00.ASM	1351	loc_1BBC+290	txt	46x4	伯爵「私を前にして、そこまで怒りの態度に徹底した者は初めてだ・・・」	Count: “You're the first to show such thorough anger in front of me...”
+PR00.ASM	1363	loc_1BBC+302	txt	46x4	カルル「ふんっ、誉められたと思っておくわ\j7636」	Karl: “Hmph, I'll take that as a compliment\j7636”
+PR00.ASM	1384	loc_1BBC+323	txt	46x4	少女は邪妖精と新たな主人を見つめ、大きな瞳をくるくるさせている。	The girl stared at the evil fairy and her new master, her large eyes darting around.
+PR00.ASM	1396	loc_1BBC+335	txt	46x4	伯爵（私の妹、ティリスの遊び相手にでもなるだろう・・・）	Count (She'll probably become a playmate for my sister, Tillis...)
+PR00.ASM	1408	loc_1BBC+347	txt	46x4	伯爵は、同じ年端の吸血鬼少女の事を思い出していた。	The Count was thinking of a vampire girl of the same age.
+PR00.ASM	1420	loc_1BBC+359	txt	46x4	伯爵「いいだろう、貴方たちを城であずかろう・・・・」	Count: “Very well, I shall take you in at my castle...”
+PR00.ASM	1432	loc_1BBC+371	txt	46x4	カルル「あなた・・・たち？」	Karl: “You...?”
+PR00.ASM	1444	loc_1BBC+383	txt	46x4	伯爵「カルル、貴方にも私の城で学ぶ事はあるだろう・・・」	Count: “Karl, you too will have something to learn at my castle...”
+PR00.ASM	1456	loc_1BBC+395	txt	46x4	カルル「きぃーっ\j7636\j7628」	Karl: “Grrr..\j7636\j7628”
+PR00.ASM	1468	loc_1BBC+407	txt	46x4	伯爵は、少女の頭を軽く撫でると、奏でるような声で話しかけた。	The Count gently stroked the girl's head and spoke in a melody-like voice.
+PR00.ASM	1480	loc_1BBC+419	txt	46x4	伯爵「貴方の名前を聞かせてくれないか・・・」	Count: “Would you tell me your name...?”
+PR00.ASM	1492	loc_1BBC+431	txt	46x4	少女「あたし・・・エマリス・・・」	Girl: “I'm... Emaris...”
+PR00.ASM	1504	loc_1BBC+443	txt	46x4	城を支える石柱の陰に、服の裾が風に揺られているのが見える。	In the shadow of the stone pillars supporting the castle, the hem of a dress could be seen fluttering in the wind.
+PR00.ASM	1516	loc_1BBC+455	txt	46x4	伯爵「エマリス、貴方の遊び相手が来たようだ・・・」	Count: “Emaris, it seems your playmate has arrived...”
+PR00.ASM	1528	loc_1BBC+467	txt	46x4	少女「・・・？」	Girl: “...?”
+PR00.ASM	1549	loc_1BBC+488	txt	46x4	伯爵「ティリス、そんなに恐がらなくてもいい・・・」	Count: “Tillis, there's no need to be so scared...”
+PR00.ASM	1561	loc_1BBC+500	txt	46x4	ティリス「・・・・・・・・・・・・」	Tillis: “........................”
+PR00.ASM	1573	loc_1BBC+512	txt	46x4	エマリス「・・・にゃは\j762D」	Emaris: “...Nya ha\j762D”
+PR00.ASM	1585	loc_1BBC+524	txt	46x4	エマリスは同じ目の高さを持つ少女を見つけると、嬉しそうに微笑みかけた。	When Emaris spotted the girl, who was the same height as her, she smiled happily.
+PR01.ASM	14	loc_0021+5	txt	46x4	エマリスはゆっくりと歩きだし、少しずつティリスに近づいていく。	Emaris began walking slowly, gradually approaching Tillis.
+PR01.ASM	29	loc_0081+5	txt	46x4	お互いの大きく開いた瞳が、相手の姿を映しだしている。	Their wide-open eyes reflected each other's faces.
+PR01.ASM	41	loc_0081+17	txt	46x4	二人は距離が近づくと、どちらからともなく話しかけた。	As they grew closer, they both spoke.
+PR01.ASM	78	loc_0147+20	txt	28x3	エマリス「にゃは\j762D、かあいいおんなのこ〜\j762D」	Emaris: “Nya-ha\j762D, cute little girl~\j762D”
+PR01.ASM	84	loc_0147+26	txt	28x3	ティリス「あの・・・、あなた・・・だあれ？」	Tillis: “Um... who are you?”
+PR01.ASM	100	loc_0247+5	txt	46x4	ティリスは初めて見る同じ魔界の少女に不思議そうな眼差しを向けていた。	Tillis looked at the girl from the same demon world, whom she was seeing for the first time, with a curious expression.
+PR01.ASM	112	loc_0247+17	txt	46x4	目の前の少女は、背中から突き出した小さな翼を動かして話しかけてくる。	The girl in front of her spoke, moving the small wings that protruded from her back.
+PR01.ASM	124	loc_0247+29	txt	46x4	エマリス「あたし、さっきお城に着いたの、エマリスっていうの\j762D」	Emaris: “I just arrived at the castle, my name is Emaris\j762D”
+PR01.ASM	136	loc_0247+41	txt	46x4	ティリス「・・・えま・・・りす・・・」	Tillis: “...Ema...ris...”
+PR01.ASM	148	loc_0247+53	txt	46x4	エマリス「うんうん、あなたは？」	Emaris: “Yes, yes, and you?”
+PR01.ASM	160	loc_0247+65	txt	46x4	ティリス「あの、私・・・ティリス・・・・・・」	Tillis: “Um, I'm... Tillis...”
+PR01.ASM	172	loc_0247+77	txt	46x4	しばらく静かな時間が過ぎたあと、エマリスはにこにこしながら話し出す。	After a period of silence, Emaris began speaking with a smile.
+PR01.ASM	184	loc_0247+89	txt	46x4	エマリス「リスっていう名前、かあいいおんなのこがおおいよね\j762D」	Emaris: “There are a lot of cute girls with the name 'squirrel'\j762D”
+PR01.ASM	196	loc_0247+101	txt	46x4	エマリス「ありすでしょ、いーりす、えりす、かりす、にゃは\j762D」	Emaris: “It's Alice, right? Eris, Eris, Karis, nya ha\j762D”
+PR01.ASM	208	loc_0247+113	txt	46x4	少女たちは、お互いの微笑みを見つめながら、仲良く話を続ける。	The girls continued their friendly conversation, gazing at each other's smiles.
+PR01.ASM	224	loc_05B9+5	txt	46x4	エマリスは小さな翼を動かしながらティリスに駆け寄った。	Emaris flapped her small wings and ran towards Tillis.
+PR01.ASM	236	loc_05B9+17	txt	46x4	エマリス「やっぱり、かあいい\j762D」	Emaris: “She's so cute after all\j762D”
+PR01.ASM	248	loc_05B9+29	txt	46x4	じっと見つめられて、ティリスは怯えたように身体を縮める。	Stared at intently, Tillis shrinks back in fear.
+PR01.ASM	260	loc_05B9+41	txt	46x4	ティリス「・・・・・・\j7621」	Tillis: “......\j7621”
+PR01.ASM	272	loc_05B9+53	txt	46x4	エマリス「ティリスだったよねっ\j762D」	Emaris: “You're Tillis, right?\j762D”
+PR01.ASM	284	loc_05B9+65	txt	46x4	ティリス「・・・はい？」	Tillis: “...Yes?”
+PR01.ASM	296	loc_05B9+77	txt	46x4	エマリス「隠れてないで、出ておいでよっ\j7637」	Emaris: “Don't hide, come out\j7637”
+PR01.ASM	308	loc_05B9+89	txt	46x4	ティリスは後ろから押されるようにして、柱の陰から姿を現した。	Tillis is pushed from behind and emerges from behind the pillar.
+PR01.ASM	320	loc_05B9+101	txt	46x4	ティリス「きゃああっ\j7637」	Tillis: “Ahhh\j7637”
+PR01.ASM	332	loc_05B9+113	txt	46x4	エマリス「にゃははっ\j762D」	Emaris: “Nya ha ha!\j762D”
+PR01.ASM	344	loc_05B9+125	txt	46x4	二人の少女は宮廷の赤い絨毯に座り、お互いの顔を見つめて微笑んでいる。	The two girls sit on the red carpet in the palace, gazing at each other and smiling.
+PR01.ASM	363	loc_08E0+5	txt	46x4	エマリス「あのおんなのこ、ティリスっていうの？」	Emaris: “Is that girl Tillis?”
+PR01.ASM	375	loc_08E0+17	txt	46x4	伯爵はエマリスを少し見つめただけで、何も言わなかった。	The Count looks at Emaris for a moment but says nothing.
+PR01.ASM	387	loc_08E0+29	txt	46x4	エマリス「・・・？」	Emaris: “...?”
+PR01.ASM	399	loc_08E0+41	txt	46x4	カルル（何か言いなさいよねっ\j7627）	Karl: (Say something!\j7627)
+PR01.ASM	411	loc_08E0+53	txt	46x4	カルル「そうですよ、お嬢さま\j7637」	Karl: “Yes, my lady.\j7637”
+PR01.ASM	423	loc_08E0+65	txt	46x4	エマリス「・・・\j762D」	Emaris: “...\j762D”
+PR01.ASM	435	loc_08E0+77	txt	46x4	小鳥のように翼を動かしながら、エマリスは柱に隠れる少女に近づいていく。	Flapping her wings like a bird, Emaris approaches the girl hiding behind the pillar.
+PR01.ASM	450	loc_0AD0+5	txt	46x4	エマリス「そこから出ておいでよっ\j762D」	Emaris: “Come out from there!\j762D”
+PR01.ASM	462	loc_0AD0+17	txt	46x4	エマリスは柱の近くまで歩いて行き、ぴたっと立ち止まった。	Emaris walked to the pillar and stopped abruptly.
+PR01.ASM	474	loc_0AD0+29	txt	46x4	柱に隠れるティリスを見つめて、尻尾を左右に揺らせている。	She watched Tillis hiding behind the pillar, her tail swaying from side to side.
+PR01.ASM	511	loc_0BE1+20	txt	28x3	エマリス（ちょっぴり驚かせちゃおっかな\j762D）	Emaris: (Maybe I'll surprise her a little.\j762D)
+PR01.ASM	517	loc_0BE1+26	txt	28x3	ティリス「・・・・・・・・・・・・」	Tillis: “...”
+PR01.ASM	533	loc_0CD7+5	txt	46x4	ティリスは翼と尻尾の生えた少女を、不思議そうに見つめている。	Tillis looked at the girl with wings and a tail with a curious expression.
+PR01.ASM	545	loc_0CD7+17	txt	46x4	エマリス（・・・・・・\j7637）	Emaris (......\j7637)
+PR01.ASM	557	loc_0CD7+29	txt	46x4	エマリスは尻尾の動きをぴたっと止め、小さな翼をいっぱいに広げて見せた。	Emaris stopped the movement of her tail abruptly and spread her small wings wide.
+PR01.ASM	569	loc_0CD7+41	txt	46x4	ティリス「・・・\j763A」	Tillis: “......\j763A”
+PR01.ASM	581	loc_0CD7+53	txt	46x4	驚いて柱の向こうに隠れたティリスを、エマリスはそっと覗き込む。	Emaris peeked cautiously at Tillis, who had hidden behind the pillar in surprise.
+PR01.ASM	593	loc_0CD7+65	txt	46x4	エマリス「・・・ねえねえ\j7637」	Emaris: “......Hey, hey\j7637”
+PR01.ASM	605	loc_0CD7+77	txt	46x4	ティリス「きゃああっ\j7645」	Tillis: “Ahhh!\j7645”
+PR01.ASM	617	loc_0CD7+89	txt	46x4	エマリス「きゃああっ\j762D」	Emaris: “Ahhh!\j762D”
+PR01.ASM	629	loc_0CD7+101	txt	46x4	ティリス「・・・・・・\j7645」	Tillis: “......\j7645”
+PR01.ASM	641	loc_0CD7+113	txt	46x4	エマリスは驚くティリスの真似をして、楽しそうに遊んでいた。	Emaris was playing happily, imitating Tillis's surprise.
+PR01.ASM	657	loc_0FA3+5	txt	46x4	小さな翼をゆっくりと広げて、エマリスは飛び上がる真似をしている。	Slowly spreading her small wings, Emaris pretended to take flight.
+PR01.ASM	669	loc_0FA3+17	txt	46x4	ティリス「・・・・・・\j7645」	Tillis: “......\j7645”
+PR01.ASM	681	loc_0FA3+29	txt	46x4	ティリスは怯えるような目で、エマリスを見つめている。	Tillis stared at Emaris with frightened eyes.
+PR01.ASM	693	loc_0FA3+41	txt	46x4	エマリス「どーしたの\j762D」	Emaris: “What's wrong?\j762D”
+PR01.ASM	705	loc_0FA3+53	txt	46x4	突然、尻尾と翼を必死に動かしてティリスを驚かせた。	Suddenly, she frantically moved her tail and wings, startling Tillis.
+PR01.ASM	717	loc_0FA3+65	txt	46x4	ティリス「・・・きゃん\j7644」	Tillis: “...Kyaaa\j7644”
+PR01.ASM	729	loc_0FA3+77	txt	46x4	エマリス「にゃはははっ\j762D」	Emaris: “Nyahahaha\j762D”
+PR01.ASM	761	loc_11BA+10	txt	46x4	カルル「取り敢えず、喧嘩にならなくてよかったかな\j7637」	Karl: “At least it didn't turn into a fight\j7637”
+PR01.ASM	773	loc_11BA+22	txt	46x4	伯爵「カルル、その代りに貴方が怒っていたようだ」	Count: “Karl, it seems you were the one who was angry instead.”
+PR01.ASM	785	loc_11BA+34	txt	46x4	カルル「まったく、ひとこと多いわね\j7636」	Karl: “Honestly, you always have to say one thing\j7636”
+PR01.ASM	805	loc_12B9+10	txt	46x4	カルル「まったく、お嬢さまったら\j7622」	Karl: “Honestly, my lady\j7622”
+PR01.ASM	817	loc_12B9+22	txt	46x4	伯爵「少し悪戯が過ぎるようだな・・・・・・」	Count: “It seems you've gone a little too far with your pranks...”
+PR01.ASM	829	loc_12B9+34	txt	46x4	カルル「そうなの、だからこの城に勉強にね\j7637」	Karl: “That's right, that's why I came to this castle to study\j7637”
+PR01.ASM	841	loc_12B9+46	txt	46x4	伯爵「だが、貴方より少しは口の利き方を知っているようだ」	Count: “But it seems she knows a little more about how to speak than you do.”
+PR01.ASM	858	loc_12B9+63	txt	46x4	カルル「うるさいっ\j7636　余計なお世話よ\j7636」	Karl: “Shut up\j7636　 Mind your own business\j7636”
+PR02.ASM	7	st_0000+7	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・\j763F	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・\j763F
+PR02.ASM	19	st_0000+19	txt	46x4	ティリス「エマリス・・・起きて・・・・・・」	Tillis: “Emaris... wake up...”
+PR02.ASM	31	st_0000+31	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・\j763F	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・\j763F
+PR02.ASM	43	st_0000+43	txt	46x4	ティリス「エマリスったら\j7646」	Tillis: “Emaris...\j7646”
+PR02.ASM	69	st_0000+69	txt	46x4	エマリス「・・・・・・ティリス？」	Emaris: “...Tillis?”
+PR02.ASM	81	st_0000+81	txt	46x4	ティリス「うん、もう起きる時間だよ\j762D」	Tillis: “Yeah, it's time to wake up.\j762D”
+PR02.ASM	93	st_0000+93	txt	46x4	エマリス「・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・」	Emaris: “............................................................”
+PR02.ASM	105	st_0000+105	txt	46x4	エマリス「もうちょっとだけ・・・・・・」	Emaris: “Just a little longer...”
+PR02.ASM	117	st_0000+117	txt	46x4	ティリス「・・・・・・\j7643」	Tillis: “......\j7643”
+PR02.ASM	129	st_0000+129	txt	46x4	エマリス「・・・\j763F」	Emaris: “...\j763F”
+PR02.ASM	141	st_0000+141	txt	46x4	ゆさゆさゆさ\j7637	Shake, shake, shake\j7637
+PR02.ASM	153	st_0000+153	txt	46x4	少女の身体を優しく揺すり、心地好い眠りを妨げる。	She gently shook the girl's body, disturbing her peaceful sleep.
+PR02.ASM	165	st_0000+165	txt	46x4	ティリス「もう、起きてったら\j7637」	Tillis: “Come on, get up now.\j7637”
+PR02.ASM	177	st_0000+177	txt	46x4	エマリス「・・・んん・・・もう少しぃ\j7621」	Emaris: “...Mm... just a little longer.\j7621”
+PR02.ASM	189	st_0000+189	txt	46x4	ティリス「今日は執事さんが『大事な話がある』って言ってたじゃないの\j7637」	Tillis: “The butler said he had something important to tell you today, didn't he?\j7637”
+PR02.ASM	201	st_0000+201	txt	46x4	エマリス「大丈夫だって、カルルの事はおいといても・・・」	Emaris: “It's okay, even if we leave Karl aside...”
+PR02.ASM	213	st_0000+213	txt	46x4	ティリス「また、そんな事を言ってる・・・」	Tillis: “There you go again...”
+PR02.ASM	225	st_0000+225	txt	46x4	エマリスの頰を指先で押しながら、ティリスは優しく話しかけた。	Tillis spoke gently, pressing her fingertips against Emaris's cheek.
+PR02.ASM	237	st_0000+237	txt	46x4	ティリス「執事さん、ずっとエマリスの事を心配してるんだよ？」	Tillis: “The butler has been worried about you all this time, you know?”
+PR02.ASM	249	st_0000+249	txt	46x4	エマリス「う〜ん・・・・・・・・・\j763F」	Emaris: “Hmm...\j763F”
+PR02.ASM	261	st_0000+261	txt	46x4	ティリス「・・・・・・\j7627」	Tillis: “......\j7627”
+PR02.ASM	273	st_0000+273	txt	46x4	ばしばしばし\j763A	Smack, smack\j763A
+PR02.ASM	285	st_0000+285	txt	46x4	ティリスは枕を取り上げ、押し付けるように無邪気に叩いた。	Tillis picked up the pillow and innocently smacked it.
+PR02.ASM	297	st_0000+297	txt	46x4	ティリス「・・・寝ないでったら\j7637」	Tillis: “...Don't go to sleep.\j7637”
+PR02.ASM	309	st_0000+309	txt	46x4	エマリス「んん、わかったわよぉ・・・」	Emaris: “Hmm, I get it...”
+PR02.ASM	321	st_0000+321	txt	46x4	けだるそうにベットから転がると、服を着替えてティリスの前にやってきた。	She rolled out of bed listlessly, changed her clothes, and came in front of Tillis.
+PR02.ASM	342	st_0000+342	txt	46x4	エマリス「ティリスの意地悪・・・」	Emaris: “Tillis, you're so mean...”
+PR02.ASM	359	st_0000+359	txt	46x4	ティリス「何も意地悪なんてしてないじゃない\j7644」	Tillis: “I'm not being mean at all\j7644”
+PR02.ASM	371	st_0000+371	txt	46x4	エマリス「きゃははっ、冗談だってば\j762D」	Emaris: “Hahaha, I'm just kidding\j762D”
+PR02.ASM	383	st_0000+383	txt	46x4	ティリス「もう、すぐにふざけるんだから・・・」	Tillis: “You're always joking around...”
+PR02.ASM	395	st_0000+395	txt	46x4	ティリス「でも、執事さん来ないね、どうしたのかな？」	Tillis: “But the butler hasn't come, I wonder what happened?”
+PR02.ASM	407	st_0000+407	txt	46x4	エマリス「心配ないよ、またお義兄さまに文句を言ってるに決まってるって\j7637」	Emaris: “Don't worry, he's probably complaining to my brother-in-law again\j7637”
+PR02.ASM	419	st_0000+419	txt	46x4	ティリス「そうかなぁ・・・」	Tillis: “I wonder...”
+PR02.ASM	436	st_0000+436	txt	46x4	エマリス「カルルってば、お義兄さまの事が嫌いだしぃ\j7625」	Emaris: “Karl hates my brother-in-law after all\j7625”
+PR02.ASM	448	st_0000+448	txt	46x4	ティリス「・・・・・・\j7643」	Tillis: “......\j7643”
+PR03.ASM	5	st_0000+5	txt	46x4	そして、その頃・・・・・・	And at that time...
+PR03.ASM	31	st_0000+31	txt	46x4	伯爵は誰もいない王宮の玉座で、ワイングラスを傾けていた。	The Earl was sitting on the throne in the empty palace, sipping wine from his glass.
+PR03.ASM	43	st_0000+43	txt	46x4	赤く澄んだ液体は甘い芳香を漂わせ、伯爵に無機の色香を知らしめている。	The clear red liquid emitted a sweet fragrance, revealing an inorganic allure to the Earl.
+PR03.ASM	55	st_0000+55	txt	46x4	伯爵「・・・・・・・・・」	The Count: “...”
+PR03.ASM	67	st_0000+67	txt	46x4	今、伯爵はすっかり城の執事になってしまったカルルを待ち続けていた。	The Count was now waiting for Karl, who had completely become the castle's butler.
+PR03.ASM	79	st_0000+79	txt	46x4	伯爵「カルル、この私を待たせるとは進歩のない奴だ・・・」	The Count: “Karl, to keep me waiting like this, you haven't made any progress...”
+PR03.ASM	91	st_0000+91	txt	46x4	伯爵は、カルルが城に訪ねてきた時を思い出していた。	The Count was remembering the time Karl had visited the castle.
+PR03.ASM	128	loc_0285+20	txt	28x3	伯爵「また、エマリスのことを話すのだろう・・・」	The Count: “He'll probably talk about Emaris again...”
+PR03.ASM	134	loc_0285+26	txt	28x3	伯爵「執事の名士となるには遠い道のりだな・・・」	The Count: “He has a long way to go to become a respected butler...”
+PR03.ASM	150	loc_038D+5	txt	46x4	伯爵は魔界に伝わる歴代の執事の姿を思い浮かべていた。	The Count was picturing the figures of the butlers throughout history in the demon world.
+PR03.ASM	162	loc_038D+17	txt	46x4	何故か、セバスチャンという名前だけが脳裏に浮かぶ。	For some reason, only the name Sebastian came to mind.
+PR03.ASM	174	loc_038D+29	txt	46x4	伯爵「仕える先で悩む事のなさそうな名前だな・・・・・・」	Count: “That's a name that suggests you won't have any trouble finding someone to serve...”
+PR03.ASM	186	loc_038D+41	txt	46x4	だが、資質より名前が信頼されるのなら悪くはないと思えた。	But if a name is trusted more than one's abilities, then it's not so bad, he thought.
+PR03.ASM	201	loc_04E2+5	txt	46x4	エマリスが城に住むようになって以来、伯爵は一切の躾をしていない。	Since Emaris came to live in the castle, the Count hadn't disciplined her at all.
+PR03.ASM	213	loc_04E2+17	txt	46x4	外出、睡眠、全ての時間をティリスと一緒に過ごさせているだけだった。	He simply had her spend all her time with Tillis, whether going out or sleeping.
+PR03.ASM	225	loc_04E2+29	txt	46x4	伯爵（幼い頃から辛い想いをする事はない・・・・・・）	Count: (She won't have to suffer from childhood...)
+PR03.ASM	237	loc_04E2+41	txt	46x4	伯爵は、遠い日に抱いていた心の傷を見つめ直していた。	The Count was re-examining the emotional wounds he had carried long ago.
+PR03.ASM	249	loc_04E2+53	txt	46x4	伯爵「今の私は、生を受けた者としては幸せなのかもしれんな」	Count: “Perhaps I am fortunate to have been born.”
+PR03.ASM	264	loc_06A4+5	txt	46x4	伯爵は、グラスを持った白い手を目前にかざす。	The Count raised his white hand, holding a glass, in front of him.
+PR03.ASM	276	loc_06A4+17	txt	46x4	ワインの赤い輪郭が、現実と夢幻の世界を鋭く切り裂いていた。	The red outline of the wine sharply cut through the world of reality and fantasy.
+PR03.ASM	288	loc_06A4+29	txt	46x4	カルル「こら、伯爵、何をたそがれてるのよ\j7636」	Karl: “Hey, Count, what are you lost in thought about?\j7636”
+PR03.ASM	300	loc_06A4+41	txt	46x4	カルルは伯爵が持つグラスの向こうにいた。	Karl was on the other side of the glass the Count was holding.
+PR03.ASM	312	loc_06A4+53	txt	46x4	伯爵はグラスの中の小妖精に向かって話しかける。	The Count spoke to the little fairy in the glass.
+PR03.ASM	324	loc_06A4+65	txt	46x4	伯爵「早かったじゃないか・・・」	Count: “You're early...”
+PR03.ASM	341	loc_06A4+82	txt	46x4	カルル「あたしにだって、色々と用事があるんだから\j7636」	Karl: “I have things to do too, you know.\j7636”
+PR03.ASM	353	loc_06A4+94	txt	46x4	伯爵「カルル、あまり恐い顔をしないでくれ・・・」	Count: “Karl, don't make such a scary face...”
+PR03.ASM	365	loc_06A4+106	txt	46x4	グラスは、そこに映るカルルを醜悪な姿へと変貌させていた。	The glass was transforming Karl's reflection into a hideous figure.
+PR03.ASM	377	loc_06A4+118	txt	46x4	伯爵の瞳には、グラスの中のカルルが映しだされている。	The Count's eyes reflected Karl in the glass.
+PR03.ASM	394	loc_06A4+135	txt	46x4	カルル「・・・恐い？」	Karl: “...Scary?”
+PR03.ASM	406	loc_06A4+147	txt	46x4	伯爵「貴方の可愛い顔が台無しだ・・・」	Count: “Your pretty face is ruined...”
+PR03.ASM	423	loc_06A4+164	txt	46x4	カルル「えっ、ええっ\j7645」	Karl: “Huh? What?\j7645”
+PR03.ASM	435	loc_06A4+176	txt	46x4	伯爵「その程度で頰を紅らめるとは、執事にしては可愛い奴だ・・・」	Count: “To blush over something like that, you're quite a cute butler...”
+PR03.ASM	447	loc_06A4+188	txt	46x4	カルル（どういう意味だったんだろ・・・\j7643）	Karl: (What did he mean by that...?\j7643)
+PR03.ASM	459	loc_06A4+200	txt	46x4	伯爵「カルル、貴方が私に話したい用件とはエマリスの事か・・・」	Count: “Karl, is it about Emaris that you wanted to talk to me about...?”
+PR03.ASM	476	loc_06A4+217	txt	46x4	カルル「そうよ、わかっているのなら話が早いわね\j7637」	Karl: “Yes, if you know that, then this will be quick.\j7637”
+PR03.ASM	488	loc_06A4+229	txt	46x4	カルル「お嬢さまもそろそろ年頃だし・・・」	Karl: “The young lady is getting on in years...”
+PR03.ASM	500	loc_06A4+241	txt	46x4	カルル「人間の精気を奪い取る方法を教えてあげて欲しいんだけど・・・」	Karl: “I'd like you to teach her how to drain human life force...”
+PR03.ASM	512	loc_06A4+253	txt	46x4	伯爵はグラスをテーブルに置いて、カルルに瞳を向ける。	The Count placed the glass on the table and turned his eyes to Karl.
+PR03.ASM	524	loc_06A4+265	txt	46x4	伯爵「吸血鬼の私がか・・・」	Count: “Me, a vampire...?”
+PR03.ASM	541	loc_06A4+282	txt	46x4	カルル「だって、まだティリスさまも人間の血を吸った事がないんでしょ？」	Karl: “But Lady Tillis hasn't drunk human blood yet, has she?”
+PR03.ASM	553	loc_06A4+294	txt	46x4	カルル「あたし、ティリスさまと一緒に教えるのかと思ってたけど・・・」	Karl: “I thought I'd teach her together with Lady Tillis...”
+PR03.ASM	565	loc_06A4+306	txt	46x4	伯爵「それは名案だな・・・」	Count: “That's a good idea...”
+PR03.ASM	577	loc_06A4+318	txt	46x4	カルル「・・・えっ？」	Karl: “...Huh?”
+PR03.ASM	589	loc_06A4+330	txt	46x4	伯爵「ティリスとエマリスに、ちょっとした試練を与えてやろう・・・」	Count: “I'll give Tillis and Emaris a little trial...”
+PR03.ASM	601	loc_06A4+342	txt	46x4	カルル「・・・試練って？」	Karl: “...A trial?”
+PR03.ASM	613	loc_06A4+354	txt	46x4	伯爵「魔族としての儀式、人間狩りをするだけだ・・・」	Count: “It's just a ritual for demons, a human hunt...”
+PR03.ASM	625	loc_06A4+366	txt	46x4	カルル「それってどういう・・・」	Karl: “What do you mean by that...”
+PR03.ASM	637	loc_06A4+378	txt	46x4	伯爵「ティリスとエマリスをここに呼ぶがいい・・・」	Count: “Summon Tillis and Emaris here...”
+PR03.ASM	654	loc_06A4+395	txt	46x4	カルル「あたしに命令しないでっ\j7636」	Karl: “Don't order me around\j7636”
+PR03.ASM	666	loc_06A4+407	txt	46x4	伯爵「貴方は執事なのだろう、他に理由が必要なのか・・・」	Count: “You're the butler, do you need any other reason...”
+PR03.ASM	678	loc_06A4+419	txt	46x4	カルル「きぃーっ\j7628」	Karl: “Grrr!\j7628”
+PR03.ASM	690	loc_06A4+431	txt	46x4	カルル「わかったわよっ\j7636」	Karl: “Fine\j7636”
+PR03.ASM	716	loc_06A4+457	txt	46x4	カルルは怒りながら黒い球体の中に消えてしまった。	Karl angrily disappeared into the black sphere.
+PR03.ASM	728	loc_06A4+469	txt	46x4	伯爵「素直に言うことを聞くとは、やはり執事の才能があるのかもしれんな・・・」	Count: “To be so obedient, perhaps you do have the talent of a butler after all...”
+PR04.ASM	34	st_0000+34	txt	46x4	カルル「お嬢さま、ティリスさまっ\j7637」	Karl: “My lady, Lady Tillis\j7637”
+PR04.ASM	46	st_0000+46	txt	46x4	カルルは瞬間移動の能力を使って、逃げるように少女たちの部屋へとやってきた。	Karl used his teleportation ability to escape to the girls' room.
+PR04.ASM	63	st_0000+63	txt	46x4	ティリス「あら、執事さん、遅かったのねっ\j7637」	Tillis: “Oh, butler, you're late\j7637”
+PR04.ASM	75	st_0000+75	txt	46x4	カルル「本当は色々とお話しすることがあったんですけど・・・」	Karl: “Actually, there were a lot of things I wanted to talk to you about...”
+PR04.ASM	87	st_0000+87	txt	46x4	カルルは、先程の伯爵とのやりとりを話し始める。	Karl began to recount his earlier exchange with the Count.
+PR04.ASM	99	st_0000+99	txt	46x4	カルル「・・・というわけで、お呼びしてくるようにと\j7621」	Karl: “...So, I've been told to go and fetch him.\j7621”
+PR04.ASM	116	st_0000+116	txt	46x4	エマリス「ふぅん、人間・・・ねぇ・・・」	Emaris: “Hmm, a human... huh...”
+PR04.ASM	128	st_0000+128	txt	46x4	ティリス「まあ、お兄さまが呼んでるなら・・・」	Tillis: “Well, if my brother is calling for him...”
+PR04.ASM	140	st_0000+140	txt	46x4	エマリス「・・・・・・\j7643」	Emaris: “......\j7643”
+PR04.ASM	157	st_0000+157	txt	46x4	ティリス「エマリス、お兄さまの所に行きましょ\j7637」	Tillis: “Emaris, let's go to see your brother.\j7637”
+PR04.ASM	169	st_0000+169	txt	46x4	カルル「ティリスさま、伯爵なら王宮にいますから・・・」	Karl: “Lady Tillis, the Count is in the palace...”
+PR04.ASM	181	st_0000+181	txt	46x4	ティリス「執事さん、ありがとっ\j762D」	Tillis: “Thanks, butler.\j762D”
+PR04.ASM	197	st_0000+197	txt	46x4	ティリスはカルルに微笑むと、王宮へと走っていった。	Tillis smiled at Karl and ran off towards the palace.
+PR04.ASM	209	st_0000+209	txt	46x4	エマリス「あっ、もうティリスってば・・・」	Emaris: “Oh, Tillis, you're so...”
+PR04.ASM	221	st_0000+221	txt	46x4	エマリス「それで、カルルは行かないの？」	Emaris: “So, Karl, aren't you going?”
+PR04.ASM	238	st_0000+238	txt	46x4	カルル「あたしは伯爵が苦手なんですっ\j7644」	Karl: “I don't like the Count...\j7644”
+PR04.ASM	250	st_0000+250	txt	46x4	エマリス「ふ〜ん、じゃあ行ってくるね\j7637」	Emaris: “Hmm, well, I'll go then...\j7637”
+PR05.ASM	19	st_0000+19	txt	46x4	伯爵「・・・・・・・・・・・・・・・・・・」	Count: “....................................”
+PR05.ASM	31	st_0000+31	txt	46x4	伯爵はティリスとエマリスが現れるのを待ち続けていた。	The Count continued to wait for Tillis and Emaris to appear.
+PR05.ASM	43	st_0000+43	txt	46x4	伯爵「カルル、どこかで遊んでいるのではないだろうな・・・」	Count: “Karl, I hope he's not playing somewhere...”
+PR05.ASM	60	st_0000+60	txt	46x4	ティリス「・・・お兄さまっ\j762D」	Tillis: “...Brother...\j762D”
+PR05.ASM	72	st_0000+72	txt	46x4	ティリスはにっこりと微笑みながら、伯爵を愛しそうに呼びかけた。	Tillis smiled brightly and called out to the Count affectionately.
+PR05.ASM	84	st_0000+84	txt	46x4	伯爵「エマリスはどうした・・・」	Count: “Where's Emaris...”
+PR05.ASM	96	st_0000+96	txt	46x4	ティリス「そろそろ来ると思います\j762D」	Tillis: “I think they'll be here soon.\j762D”
+PR05.ASM	108	st_0000+108	txt	46x4	伯爵「そうか・・・」	Count: “I see...”
+PR05.ASM	120	st_0000+120	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・
+PR05.ASM	137	st_0000+137	txt	46x4	ティリス「私、ちょっと様子を見てこようかな・・・」	Tillis: “I think I'll go and check on things...”
+PR05.ASM	149	st_0000+149	txt	46x4	伯爵「そのうち来るだろう、心配する事はない」	Count: “They'll be here eventually, there's nothing to worry about.”
+PR05.ASM	166	st_0000+166	txt	46x4	ティリス「・・・はい、それなら私も待っています\j762D」	Tillis: “...Yes, then I'll wait too.\j762D”
+PR05.ASM	203	loc_043B+20	txt	28x3	伯爵「ティリス、貴方は人間を知っているか・・・」	Count: “Tillis, do you know humans...”
+PR05.ASM	209	loc_043B+26	txt	28x3	伯爵「・・・・・・・・・・・・・・・」	Count: “..............................”
+PR05.ASM	230	loc_0539+10	txt	46x4	ティリス「エマリス、どうしたのかな・・・」	Tillis: “Emaris, what's wrong...”
+PR05.ASM	242	loc_0539+22	txt	46x4	伯爵「ティリス、待ちくたびれたのか・・・」	Count: “Tillis, are you tired of waiting...”
+PR05.ASM	254	loc_0539+34	txt	46x4	ティリス「そんな事はないけど・・・」	Tillis: “That's not true, but...”
+PR05.ASM	266	loc_0539+46	txt	46x4	ティリス「でも、今の時間は好き\j762D」	Tillis: “But I like this time of day.\j762D”
+PR05.ASM	298	loc_0695+10	txt	46x4	ティリス「人間って、森の向こうにいる種族の事ですね？」	Tillis: “Humans are the race that lives beyond the forest, right?”
+PR05.ASM	310	loc_0695+22	txt	46x4	伯爵「私たち、吸血鬼の一族が魔力を高めるには、人間の純血が必要なのだ・・・」	Count: “For us vampires to enhance our magical power, we need the pure blood of humans...”
+PR05.ASM	322	loc_0695+34	txt	46x4	ティリスは熱っぽい瞳を伯爵に向けている。	Tillis gazed at the Count with passionate eyes.
+PR05.ASM	334	loc_0695+46	txt	46x4	伯爵「エマリスには、人間を襲うことができるのだろうか・・・」	Count: “I wonder if Emaris is capable of attacking humans...”
+PR05.ASM	346	loc_0695+58	txt	46x4	ティリス「エマリスは優しいもの・・・」	Tillis: “Emaris is a gentle person...”
+PR05.ASM	358	loc_0695+70	txt	46x4	伯爵「だが、あの少女にも淫魔の血は流れている・・・」	Count: “But the blood of a succubus flows in that girl's veins too...”
+PR05.ASM	370	loc_0695+82	txt	46x4	伯爵「いつか、血の衝動に目覚めるかもしれない・・・」	Count: “Someday, she might awaken to her bloodlust...”
+PR05.ASM	387	loc_0695+99	txt	46x4	ティリス「エマリス、恐い姿になっちゃうの？」	Tillis: “Will Emaris turn into a scary form?”
+PR05.ASM	399	loc_0695+111	txt	46x4	伯爵「それは私には知り得ないことだ・・・」	Count: “That is something I cannot know...”
+PR05.ASM	416	loc_0695+128	txt	46x4	ティリス「私、お兄さまが襲えって言うのなら・・・」	Tillis: “If my brother tells me to attack...”
+PR05.ASM	428	loc_0695+140	txt	46x4	伯爵「ティリス、それはエマリスと二人で考えればいい・・・」	Count: “Tillis, that's something you and Emaris should think about together...”
+PR05.ASM	440	loc_0695+152	txt	46x4	ティリス「・・・はい\j762D」	Tillis: “...Yes\j762D”
+PR06.ASM	24	st_0000+24	txt	46x4	エマリス「お待たせっ\j7637」	Emaris: “Sorry to keep you waiting\j7637”
+PR06.ASM	36	st_0000+36	txt	46x4	ティリス「エマリス、遅いよ・・・」	Tillis: “Emaris, you're late...”
+PR06.ASM	48	st_0000+48	txt	46x4	エマリス「あははっ、カルルと話してたから遅くなっちゃった\j7644」	Emaris: “Haha, I was talking to Karl, so I'm late\j7644”
+PR06.ASM	60	st_0000+60	txt	46x4	伯爵「カルル、やはり私の邪魔をしていたか・・・」	Count: “So Karl was getting in my way after all...”
+PR06.ASM	72	st_0000+72	txt	46x4	エマリス「おせっかいで心配症だからね、カルルって\j7637」	Emaris: “Karl is so nosy and worried\j7637”
+PR06.ASM	84	st_0000+84	txt	46x4	エマリスは尻尾で宙に弧を描きながら、くすくすと笑っている。	Emaris giggled, her tail arcing in the air.
+PR06.ASM	96	st_0000+96	txt	46x4	伯爵「エマリス、貴方は人間というものを知っているか」	Count: “Emaris, do you know what a human is?”
+PR06.ASM	113	st_0000+113	txt	46x4	エマリス「・・・人間？」	Emaris: “...Humans?”
+PR06.ASM	125	st_0000+125	txt	46x4	伯爵「我々とは違う世界の生き物の事だ・・・」	Count: “They are creatures from a different world than ours...”
+PR06.ASM	137	st_0000+137	txt	46x4	エマリス「あとでカルルに聞いてみるっ\j7637」	Emaris: “I'll ask Karl about it later.\j7637”
+PR06.ASM	149	st_0000+149	txt	46x4	伯爵は、思考をめぐらすように深く瞳を閉じる。	The Count closes his eyes deeply, as if deep in thought.
+PR06.ASM	161	st_0000+161	txt	46x4	伯爵「ティリス・・・、エマリス・・・」	Count: “Tillis... Emaris...”
+PR06.ASM	173	st_0000+173	txt	46x4	伯爵「貴方たちも、魔族として立派な年齢だ・・・」	Count: “You are all of a respectable age for demons...”
+PR06.ASM	185	st_0000+185	txt	46x4	伯爵「そろそろ人間を襲う事を覚えてもいい頃だろう・・・」	Count: “It's about time you learned to attack humans...”
+PR06.ASM	197	st_0000+197	txt	46x4	伯爵「私たちは人間の血を生命の源とするのだからな・・・」	Count: “We draw our life force from human blood...”
+PR06.ASM	214	st_0000+214	txt	46x4	エマリス「うんうん\j7637」	Emaris: “Yes, yes\j7637”
+PR06.ASM	226	st_0000+226	txt	46x4	伯爵「エマリス、貴方は血ではなく精気を奪い取るのだ・・・」	Count: “Emaris, you will steal their vitality, not their blood...”
+PR06.ASM	238	st_0000+238	txt	46x4	エマリス「うんうんっ\j7637」	Emaris: “Yes, yes\j7637”
+PR06.ASM	250	st_0000+250	txt	46x4	伯爵「人間の生命を奪うことはない・・・」	Count: “You will not take their lives...”
+PR06.ASM	262	st_0000+262	txt	46x4	伯爵「貴方たちは初めて人間を襲いに行くのだからな・・・」	Count: “This will be your first time attacking humans...”
+PR06.ASM	279	st_0000+279	txt	46x4	ティリス「それでは、どうしたらいいのですか？」	Tillis: “So, what should we do?”
+PR06.ASM	291	st_0000+291	txt	46x4	伯爵「人間を捕まえて、城に連れてくればいい・・・」	Count: “Capture a human and bring them to the castle...”
+PR06.ASM	303	st_0000+303	txt	46x4	エマリス「ここまで運んでくるの、重たそうだねっ\j7644」	Emaris: “It looks like it will be heavy to carry them all the way here\j7644”
+PR06.ASM	315	st_0000+315	txt	46x4	伯爵「エマリス、人間を捕まえたらカルルを呼ぶがいい・・・」	Count: “Emaris, once you've captured a human, call Karl...”
+PR06.ASM	332	st_0000+332	txt	46x4	エマリス「そっか、あっという間に移動ができるんだよねっ\j7637」	Emaris: “That's right, we can travel in no time\j7637”
+PR06.ASM	344	st_0000+344	txt	46x4	その時、王宮がひときわ明るく照らしだされた。	At that moment, the royal palace was illuminated with exceptional brightness.
+PR06.ASM	356	st_0000+356	txt	46x4	伯爵「今宵は魔界の月が満ちている、儀式を始めるに相応しい夜だ・・・」	Count: “Tonight the demon world's moon is full; it's a fitting night to begin the ceremony...”
+PR06.ASM	368	st_0000+368	txt	46x4	エマリス「あたしも見るっ\j7637」	Emaris: “I want to see it too\j7637”
+PR06.ASM	384	st_0000+384	txt	46x4	だが、エマリスが窓の格子に手を掛けた時には、月は雲の中に沈んでいた。	But by the time Emaris reached for the window bars, the moon had already sunk behind the clouds.
+PR06.ASM	401	st_0000+401	txt	46x4	エマリス「・・・ちぇ\j7646」	Emaris: “...Tch...\j7646”
+PR06.ASM	413	st_0000+413	txt	46x4	伯爵「儀式は次に魔界の月の満ちるまでとしよう・・・」	Count: “Let's postpone the ceremony until the demon world's moon is full again...”
+PR06.ASM	430	st_0000+430	txt	46x4	エマリス「次の満月って、いつなの？」	Emaris: “When is the next full moon?”
+PR06.ASM	442	st_0000+442	txt	46x4	伯爵「太陽のある世界では、五十日ほど先のはずだ・・・」	Count: “In the world with a sun, it should be about fifty days from now...”
+PR06.ASM	454	st_0000+454	txt	46x4	伯爵は立ち上がり、王宮に敷かれた真紅の絨毯を歩き出す。	The Count stood up and began walking across the crimson carpet laid out in the palace.
+PR06.ASM	466	st_0000+466	txt	46x4	伯爵「私が話をしたかったのはそれだけだ・・・」	Count: “That's all I wanted to tell you...”
+PR06.ASM	478	st_0000+478	txt	46x4	ティリス「・・・はい\j762D」	Tillis: “...Yes\j762D”
+PR06.ASM	515	loc_0B85+20	txt	28x3	伯爵「必要があればカルルを呼ぶといい・・・」	Count: “If necessary, you can call Karl...”
+PR06.ASM	521	loc_0B85+26	txt	28x3	伯爵「準備が整えば王宮までくるがいい・・・」	Count: “Come to the palace when you're ready...”
+PR06.ASM	543	loc_0C8B+5	txt	46x4	そう言い残して、伯爵は王宮を後にした。	With those words, the Count left the palace.
+PR06.ASM	560	loc_0C8B+22	txt	46x4	エマリス「ティリス、早くお部屋に戻ろっ\j7637」	Emaris: “Tillis, let's go back to our room quickly.\j7637”
+PR06.ASM	572	loc_0C8B+34	txt	46x4	ティリス「う、うん・・・・・・」	Tillis: “Uh, yeah...”
+PR07.ASM	24	st_0000+24	txt	46x4	ティリス「城の外って、何があるんだろうね・・・」	Tillis: “I wonder what's outside the castle...”
+PR07.ASM	36	st_0000+36	txt	46x4	ティリスは不安そうな表情をして、窓の外を眺めている。	Tillis looked out the window with a worried expression.
+PR07.ASM	48	st_0000+48	txt	46x4	エマリス「外に出ようとしても門番の恐い人が通してくれないしね\j7637」	Emaris: “Even if we wanted to go outside, the scary gatekeeper wouldn't let us through.\j7637”
+PR07.ASM	60	st_0000+60	txt	46x4	ティリス「うん・・・そうだよね・・・」	Tillis: “Yeah... that's true...”
+PR07.ASM	77	st_0000+77	txt	46x4	エマリス「薔薇園も泉も見飽きちゃったし・・・」	Emaris: “I'm tired of looking at the rose garden and the fountain...”
+PR07.ASM	89	st_0000+89	txt	46x4	エマリス「魔界樹で森の向こうは見えないし・・・」	Emaris: “And we can't see beyond the forest because of the Demon Tree...”
+PR07.ASM	101	st_0000+101	txt	46x4	エマリス「入っちゃいけない場所だってあるし・・・」	Emaris: “There are places you're not allowed to go...”
+PR07.ASM	118	st_0000+118	txt	46x4	エマリス「でも、これからはいっぱい遊べるんだねっ\j7637」	Emaris: “But from now on we can play a lot, right?\j7637”
+PR07.ASM	130	st_0000+130	txt	46x4	顔いっぱいに笑顔を浮かべるエマリスに、ティリスは遠慮がちに話しかけた。	Seeing Emaris's face beaming with a smile, Tillis spoke hesitantly.
+PR07.ASM	147	st_0000+147	txt	46x4	ティリス「あのね、エマリス・・・」	Tillis: “Hey, Emaris...”
+PR07.ASM	159	st_0000+159	txt	46x4	エマリス「・・・どうしたの？」	Emaris: “...What's up?”
+PR07.ASM	171	st_0000+171	txt	46x4	ティリス「人間って、どうすれば捕まえられるのかな？」	Tillis: “How do you catch a human?”
+PR07.ASM	183	st_0000+183	txt	46x4	エマリス「ティリスは吸血鬼なんだからさ、『がぶ\j7637』って咬めばいいんじゃない？」	Emaris: “Since Tillis is a vampire, shouldn't you just ‘bite\j7637’ them?”
+PR07.ASM	195	st_0000+195	txt	46x4	両手の人差し指を唇の端にあて、咬みつくポーズをとっている。	She placed the index fingers of both hands to the corners of her lips, making a biting gesture.
+PR07.ASM	207	st_0000+207	txt	46x4	ティリス「調べておいた方がいいかな・・・」	Tillis: “Maybe I should look into it...”
+PR07.ASM	219	st_0000+219	txt	46x4	エマリス「どうしよっか？」	Emaris: “What should we do?”
+PR07.ASM	256	loc_0590+20	txt	28x3	ティリス「執事さんに教えてもらうのがいいかな・・・」	Tillis: “Maybe we should ask the butler...”
+PR07.ASM	262	loc_0590+26	txt	28x3	エマリス「あたし、お義兄さまに教えてもらってくる\j7637」	Emaris: “I'll go ask my brother-in-law\j7637”
+PR07.ASM	283	loc_06A0+10	txt	46x4	ティリス「あ、私も・・・」	Tillis: “Oh, me too...”
+PR07.ASM	295	loc_06A0+22	txt	46x4	エマリス「ティリスはいいよ、ここで待ってて\j7637」	Emaris: “It's okay, Tillis, wait here\j7637”
+PR07.ASM	307	loc_06A0+34	txt	46x4	扉を閉めて、エマリスは回廊を飛び去っていった。	Closing the door, Emaris flew away down the corridor.
+PR07.ASM	323	loc_06A0+50	txt	46x4	ティリス「もう、エマリスったら・・・」	Tillis: “Oh, Emaris...”
+PR07.ASM	339	loc_07E7+5	txt	46x4	ティリスは髪飾りの蝙蝠を外すと、鼻先を押した。	Tillis took off the bat hair ornament and pressed her nose.
+PR07.ASM	356	loc_07E7+22	txt	46x4	エマリス「その髪飾り、どうしたの？」	Emaris: “Where did you get that hair ornament?”
+PR07.ASM	368	loc_07E7+34	txt	46x4	ティリス「昔、執事さんにもらったの\j7637」	Tillis: “The butler gave it to me a long time ago\j7637”
+PR07.ASM	380	loc_07E7+46	txt	46x4	髪に飾りを戻して、カルルに聞いたことをそのまま話す。	She put the ornament back in her hair and told Karl exactly what he had told her.
+PR07.ASM	397	loc_07E7+63	txt	46x4	ティリス「執事さんを呼び出せるんだって・・・」	Tillis: “I heard you can summon the butler...”
+PR07.ASM	409	loc_07E7+75	txt	46x4	エマリス「あたし、もらってないっ\j7646」	Emaris: “I didn't get one!\j7646”
+PR08.ASM	25	st_0000+25	txt	46x4	黒い球体が二人の前に現れ、そこからカルルが現れた。	A black sphere appeared before the two of them, and Karl emerged from it.
+PR08.ASM	37	st_0000+37	txt	46x4	カルル「ティリスさま、どうかしましたか？」	Karl: “Lady Tillis, is something wrong?”
+PR08.ASM	54	st_0000+54	txt	46x4	エマリス「あたしにも、髪飾りちょうだいっ\j7636」	Emaris: “Give me a hair ornament too\j7636”
+PR08.ASM	66	st_0000+66	txt	46x4	カルル「・・・は？」	Karl: “...Huh?”
+PR08.ASM	78	st_0000+78	txt	46x4	エマリス「あたしにもティリスと同じ髪飾りが欲しいっ\j7636」	Emaris: “I want the same hair ornament as Tillis\j7636”
+PR08.ASM	90	st_0000+90	txt	46x4	カルル「は、はぁ・・・」	Karl: “Uh, I see...”
+PR08.ASM	102	st_0000+102	txt	46x4	エマリス「あたしだってカルルに来て欲しい時はいっぱいあるんだから\j7636」	Emaris: “There are plenty of times when I want Karl to come over too\j7636”
+PR08.ASM	114	st_0000+114	txt	46x4	カルル「う〜ん・・・」	Karl: “Hmm...”
+PR08.ASM	126	st_0000+126	txt	46x4	カルル「お嬢さまに渡すと雑用で呼ばれますからね\j7637」	Karl: “If I give it to the young lady, she'll just call me for chores\j7637”
+PR08.ASM	143	st_0000+143	txt	46x4	エマリス「・・・・・・\j7645」	Emaris: “......\j7645”
+PR08.ASM	155	st_0000+155	txt	46x4	エマリスは後ろを向いて、カルルの言ったことが聞こえないふりをする。	Emaris turned her back, pretending not to hear what Karl had said.
+PR08.ASM	167	st_0000+167	txt	46x4	ティリス「それで、執事さんを呼んだのは・・・」	Tillis: “So, the reason you summoned the butler was...”
+PR08.ASM	179	st_0000+179	txt	46x4	どうすれば人間の襲えるのか、ティリスはカルルに訪ねてみた。	Tillis asked Karl how to attack humans.
+PR08.ASM	191	st_0000+191	txt	46x4	カルル「人間を捕まえるには・・・、ということですか？」	Karl: “You mean, how do we capture humans...?”
+PR08.ASM	208	st_0000+208	txt	46x4	ティリス「お兄さまは、眠らせたり気を失わせればいいって話していたの・・・」	Tillis: “My brother said we just need to put them to sleep or knock them unconscious...”
+PR08.ASM	220	st_0000+220	txt	46x4	カルル（あの伯爵、やっと重い腰をあげたのね・・・）	Karl: (That count, he's finally gotten around to doing something...)
+PR08.ASM	232	st_0000+232	txt	46x4	ティリス「執事さん、どうかしたの？」	Tillis: “Butler, is something wrong?”
+PR08.ASM	249	st_0000+249	txt	46x4	カルル「なんでもないですから、気にしないで下さいねっ\j7645」	Karl: “Nothing at all, please don't worry about it.\j7645”
+PR08.ASM	266	st_0000+266	txt	46x4	カルル「人間に襲いかかる方法ですけど、ティリスさまは咬みつけばいいですよ\j7637」	Karl: “As for how to attack humans, Lady Tillis, you just need to bite them.\j7637”
+PR08.ASM	278	st_0000+278	txt	46x4	カルル「お嬢さまは、先に人間を捕まえてから、体液を身体に流し込むんです\j7637」	Karl: “You, my lady, first capture the human, then inject your bodily fluids into their body.\j7637”
+PR08.ASM	307	st_0000+307	txt	46x4	ティリス「やっぱり・・・咬みつくの\j7645」	Tillis: “I thought... I'd bite them.\j7645”
+PR08.ASM	319	st_0000+319	txt	46x4	カルル「そうです、首筋に『がぶっ\j7636』というのが吸血鬼の姿ですから\j7637」	Karl: “That's right, a ‘bite\j7636’ on the neck is what a vampire looks like.\j7637”
+PR08.ASM	331	st_0000+331	txt	46x4	ティリス「・・・・・・\j7621」	Tillis: “......\j7621”
+PR08.ASM	343	st_0000+343	txt	46x4	カルル「ティリスさまが血を吸ったり、お嬢さまの体液を相手に与えるとですね・・・」	Karl: “When Lady Tillis drinks blood, or when my lady gives her bodily fluids to the target...”
+PR08.ASM	355	st_0000+355	txt	46x4	カルル「大抵の人間なら気を失いますから・・・」	Karl: “Most humans will lose consciousness...”
+PR08.ASM	367	st_0000+367	txt	46x4	ティリス「血を吸うだけでいいの？」	Tillis: “Is it enough to just drink blood?”
+PR08.ASM	379	st_0000+379	txt	46x4	カルル「それが難しいのですが・・・\j7645」	Karl: “That's the difficult part...\j7645”
+PR08.ASM	396	st_0000+396	txt	46x4	カルル「でも、お二人で力を合わせれば大丈夫ですよ\j7637」	Karl: “But if you two work together, it'll be fine.\j7637”
+PR08.ASM	408	st_0000+408	txt	46x4	カルル「でも、最初は儀式みたいなものですから\j7644」	Karl: “But the first time is like a ritual.\j7644”
+PR08.ASM	425	st_0000+425	txt	46x4	ティリス「上手にできるかな・・・」	Tillis: “I wonder if I can do it well...”
+PR08.ASM	437	st_0000+437	txt	46x4	カルル「心配ないですよ、ちゃんとやれますから\j7636」	Karl: “Don't worry, you can do it.\j7636”
+PR08.ASM	449	st_0000+449	txt	46x4	カルルは二人を安心させるように、優しく微笑んだ。	Karl smiled gently to reassure them.
+PR08.ASM	466	st_0000+466	txt	46x4	エマリス「そろそろお義兄さまの所に行こうよ\j7637」	Emaris: “Let's go see my brother-in-law now.\j7637”
+PR08.ASM	478	st_0000+478	txt	46x4	ティリス「・・・そうね、執事さんも行きましょ\j7637」	Tillis: “...Yes, let's go, butler.\j7637”
+PR08.ASM	495	st_0000+495	txt	46x4	カルル「は、はい・・・\j7644」	Karl: “Y-yes...\j7644”
+PR08.ASM	507	st_0000+507	txt	46x4	カルル（あの伯爵は苦手なんだけどなぁ\j7643）	Karl (I don't like that count.\j7643)
+PR08.ASM	533	st_0000+533	txt	46x4	伯爵は静閑とした王宮に立ち、静かに二人が訪れるのを待っていた。	The count stood in the quiet palace, silently waiting for the two to arrive.
+PR08.ASM	545	st_0000+545	txt	46x4	カルル「伯爵っ\j7636」	Karl: “Count\j7636”
+PR08.ASM	557	st_0000+557	txt	46x4	伯爵「そんなに大声で呼ばなくても、よく聞こえている」	Count: “You don't have to call out so loudly, I can hear you perfectly well.”
+PR08.ASM	574	st_0000+574	txt	46x4	カルル「まったく、返事ぐらいしなさいよね\j7627」	Karl: “Honestly, at least answer me!\j7627”
+PR08.ASM	586	st_0000+586	txt	46x4	ティリス「お兄さま、準備ができました\j762D」	Tillis: “Brother, I'm ready!\j762D”
+PR08.ASM	598	st_0000+598	txt	46x4	エマリス「いつでも出発できるよっ\j7637」	Emaris: “We can leave anytime\j7637”
+PR09.ASM	19	st_0000+19	txt	46x4	その頃、伯爵は琥珀色の液体をグラスにそそいでいた。	Meanwhile, the Count was pouring an amber liquid into a glass.
+PR09.ASM	31	st_0000+31	txt	46x4	エマリス「お義兄さまっ\j7637」	Emaris: “Brother-in-law\j7637”
+PR09.ASM	43	st_0000+43	txt	46x4	伯爵「私には過去を懐かしむ事もできないみたいだな」	Count: “It seems I can't even reminisce about the past.”
+PR09.ASM	60	st_0000+60	txt	46x4	エマリス「どうしたの？」	Emaris: “What's wrong?”
+PR09.ASM	72	st_0000+72	txt	46x4	伯爵「エマリス、貴方には関係のないことだ・・・」	Count: “Emaris, it's none of your business...”
+PR09.ASM	84	st_0000+84	txt	46x4	エマリス「ふ〜ん、まあいいや\j7637」	Emaris: “Hmm, whatever.\j7637”
+PR09.ASM	96	st_0000+96	txt	46x4	エマリスは尻尾を振りながら伯爵に話しかけた。	Emaris wagged her tail and spoke to the Count.
+PR09.ASM	113	st_0000+113	txt	46x4	エマリス「人間の襲い方なんだけど、あたしはどうすればいいのかなっ\j7637」	Emaris: “About how to attack humans, what should I do?\j7637”
+PR09.ASM	125	st_0000+125	txt	46x4	エマリス「ティリスは吸血鬼だから、咬めばいいと思うんだけど・・・」	Emaris: “Tillis is a vampire, so I think you should bite...”
+PR09.ASM	137	st_0000+137	txt	46x4	瞳を隠す金髪を手でかきあげて、エマリスを見つめた。	He pushed back the golden hair that was covering his eyes and looked at Emaris.
+PR09.ASM	149	st_0000+149	txt	46x4	伯爵「エマリス、貴方は何をすればいいか知っているのか・・・」	Count: “Emaris, do you know what you're supposed to do...?”
+PR09.ASM	161	st_0000+161	txt	46x4	エマリス「精気を奪えばいいって、さっき言ってたじゃん\j7637」	Emaris: “You just said I should drain their life force, didn't you?\j7637”
+PR09.ASM	173	st_0000+173	txt	46x4	伯爵「どうすれば奪えるのかと聞いているのだ・・・」	Count: “I'm asking how you do that...”
+PR09.ASM	190	st_0000+190	txt	46x4	エマリス「・・・・・・・・・」	Emaris: “...”
+PR09.ASM	202	st_0000+202	txt	46x4	エマリス「知らないっ\j7644」	Emaris: “I don't know!\j7644”
+PR09.ASM	214	st_0000+214	txt	46x4	伯爵「やはりそうか・・・・・・」	Count: “I thought so...”
+PR09.ASM	251	loc_0533+20	txt	28x3	伯爵「エマリス、私の精気を奪わせてやろうか・・・」	Count: “Emaris, shall I let you drain my life force...?”
+PR09.ASM	257	loc_0533+26	txt	28x3	伯爵「そういう事はカルルに聞けばいいだろう・・・」	Count: “You should ask Karl about such things...”
+PR09.ASM	273	loc_063F+5	txt	46x4	伯爵「エマリス、貴方に私が話すまでもない・・・」	Count: “Emaris, there's no need for me to explain it to you...”
+PR09.ASM	291	loc_063F+23	txt	46x4	エマリス「戻るの面倒だし、やっぱりお義兄さまが教えてよ\j7637」	Emaris: “It's too much trouble to go back, so I'll just have my brother-in-law teach me after all\j7637”
+PR09.ASM	303	loc_063F+35	txt	46x4	伯爵「何も知らぬようだな、まあいいだろう・・・」	Count: “You seem to know nothing, but that's fine...”
+PR09.ASM	335	loc_0781+10	txt	46x4	エマリス「ほんとにいいの？」	Emaris: “Are you really sure?”
+PR09.ASM	347	loc_0781+22	txt	46x4	伯爵「半人前のサキュバスなど、私の相手ではない・・・」	Count: “A half-baked succubus is no match for me...”
+PR09.ASM	379	loc_0857+10	txt	46x4	エマリス「やったあ\j7636」	Emaris: “Yay\j7636”
+PR09.ASM	391	loc_0857+22	txt	46x4	伯爵「ついて来るがいい・・・・・・」	Count: “Follow me...”
+PR09.ASM	403	loc_0857+34	txt	46x4	エマリス「うんうんっ\j7637」	Emaris: “Yes, yes\j7637”
+PR10.ASM	31	loc_0009+28	txt	62x3	エマリスは伯爵の部屋に入ると、ベットの上に飛び乗った。	Emaris entered the Count's room and jumped onto the bed.
+PR10.ASM	45	loc_0009+42	txt	62x3	エマリス「きゃははっ、お義兄さまのベットって大きいっ\j7637」	Emaris: “Hahaha, my brother-in-law's bed is so big\j7637”
+PR10.ASM	59	loc_0009+56	txt	62x3	伯爵「エマリス、貴方の着ているものが邪魔なようだな・・・」	Count: “Emaris, it seems your clothes are getting in the way...”
+PR10.ASM	73	loc_0009+70	txt	62x3	エマリス「ふぅん、脱げばいいのかなっ\j7637」	Emaris: “Hmm, should I take them off\j7637”
+PR10.ASM	87	loc_0009+84	txt	62x3	光沢を放つ赤いレザーを脱ぎ、ビザールのジッパーを下ろしてゆく。	She took off her shiny red leather and began to unzip her bizarre jacket.
+PR10.ASM	117	loc_0009+114	txt	62x3	エマリス「みんな脱いじゃえばいいの？」	Emaris: “Should we all just take our clothes off?”
+PR10.ASM	131	loc_0009+128	txt	62x3	伯爵「これからの儀式に、身を隠すものは必要ない・・・」	Count: “There is no need to cover yourself during this ceremony...”
+PR10.ASM	145	loc_0009+142	txt	62x3	エマリス「そっか、裸になんなきゃいけないんだねっ\j7637」	Emaris: “Oh, so I have to get naked then...\j7637”
+PR10.ASM	159	loc_0009+156	txt	62x3	身体を起こして、身に着けているものを乱暴に脱いでゆく。	She sits up and roughly takes off her clothes.
+PR10.ASM	173	loc_0009+170	txt	62x3	エマリス「な、なによ・・・」	Emaris: “W-what's going on...”
+PR10.ASM	187	loc_0009+184	txt	62x3	伯爵「エマリス、焦って服を脱ぐのはかまわないが・・・」	Count: “Emaris, it's fine to take your clothes off in a hurry, but...”
+PR10.ASM	219	loc_047C+16	txt	28x3	伯爵「私の部屋に脱ぎ散らすのはやめてくれないか・・・」	Count: “Please stop leaving your clothes scattered around my room...?”
+PR10.ASM	225	loc_047C+22	txt	28x3	伯爵「私を魅せる脱ぎ方も考えたほうがいいだろう・・・」	Count: “You should think about how to undress in a way that will impress me...”
+PR10.ASM	249	loc_058F+12	txt	62x3	エマリス「きゃははっ、裸の方が気持ちいいんだもんっ\j7637」	Emaris: “Hahaha, it feels better when I'm naked\j7637”
+PR10.ASM	263	loc_058F+26	txt	62x3	シーツの心地を肌に感じながら、ベットに仰向けになろうとする。	Feeling the comfort of the sheets against her skin, she tries to lie down on the bed on her back.
+PR10.ASM	277	loc_058F+40	txt	62x3	エマリス「羽根が邪魔だなぁ・・・」	Emaris: “These wings are getting in the way...”
+PR10.ASM	291	loc_058F+54	txt	62x3	伯爵「翼を広げて後ろに倒れるといいだろう・・・」	Count: “You should spread your wings and fall backward...”
+PR10.ASM	305	loc_058F+68	txt	62x3	エマリス「あ、そっかそっか\j7637」	Emaris: “Oh, that's right\j7637”
+PR10.ASM	319	loc_058F+82	txt	62x3	椅子にマントを掛ける伯爵の姿を、枕にのせた頭を起こして眺めている。	She raises her head, which is resting on the pillow, and watches the Count drape his cape over a chair.
+PR10.ASM	336	loc_07AF+7	txt	62x3	エマリス「だって、お義兄さまが脱げって言ったんじゃん\j7637」	Emaris: “But my brother-in-law told me to take them off\j7637”
+PR10.ASM	350	loc_07AF+21	txt	62x3	腰から外したガードルを尻尾に引っ掛け、それを振り回して放り投げた。	She hooks the girdle she took off her waist onto her tail, swings it around, and throws it away.
+PR10.ASM	364	loc_07AF+35	txt	62x3	伯爵「エマリス、そこでおとなしく待っているんだな・・・」	Count: “Emaris, wait there quietly...”
+PR10.ASM	378	loc_07AF+49	txt	62x3	エマリス「どれくらい時間がかかるのっ？」	Emaris: “How long will it take?”
+PR10.ASM	392	loc_07AF+63	txt	62x3	伯爵「貴方がシーツの心地を楽しむことはできる時間だろう・・・」	Count: “It should take long enough for you to enjoy the comfort of the sheets...”
+PR10.ASM	406	loc_07AF+77	txt	62x3	エマリスはベットに横たわる。	Emaris lies down on the bed.
+PR10.ASM	425	loc_07AF+96	txt	62x3	シーツの繊細な感触に肌を押し付け、そして枕を抱きしめる。	She pressed her skin against the delicate feel of the sheets and hugged the pillow.
+PR10.ASM	444	loc_07AF+115	txt	62x3	エマリス「まだなのかな・・・」	Emaris: “Not yet...”
+PR10.ASM	463	loc_07AF+134	txt	62x3	マントを椅子に掛けて装飾を外してゆく伯爵の姿を、ベットに寝て眺めている。	She lay in bed, watching the Earl drape his cloak over the chair and remove the decorations.
+PR10.ASM	491	loc_0B10+18	txt	62x3	エマリス「お義兄さまの裸なんて、初めて見たっ\j7637」	Emaris: “This is the first time I've ever seen my brother-in-law naked...\j7637”
+PR10.ASM	505	loc_0B10+32	txt	62x3	伯爵「貴方たちに見せる必要はないだろう・・・」	Count: “There's no need to show this to you...”
+PR10.ASM	524	loc_0B10+51	txt	62x3	エマリス「そりゃあ、そうだけど・・・」	Emaris: “Well, that's true, but...”
+PR10.ASM	538	loc_0B10+65	txt	62x3	伯爵「私の美しさを隠すには、あの程度では不十分だ・・・」	Count: “That's not enough to hide my beauty...”
+PR10.ASM	552	loc_0B10+79	txt	62x3	初めて見る伯爵の裸身を、エマリスは自分のものと比べていた。	Emaris compared the Count's naked body, which she was seeing for the first time, to her own.
+PR10.ASM	571	loc_0B10+98	txt	62x3	エマリス「お義兄さまにも尻尾が生えてるっ\j7637」	Emaris: “Brother-in-law has a tail too\j7637”
+PR10.ASM	585	loc_0B10+112	txt	62x3	伯爵「これは乙女を惑わす魔悦を与える『摩羅』だ・・・」	Count: “This is the 'Mara,' which gives seductive pleasure to tempt maidens...”
+PR10.ASM	617	loc_0DE1+16	txt	28x3	伯爵「これを貴方の女陰で感じ取るがいい・・・」	Count: “Feel this with your vagina...”
+PR10.ASM	623	loc_0DE1+22	txt	28x3	伯爵「貴方が精気を奪う為には都合がいい・・・」	Count: “It's convenient for you to drain my life force...”
+PR10.ASM	642	loc_0EE4+7	txt	62x3	細い指が少女の割れ目に近づき、ぴったりと閉じた秘唇をなぞる。	Slender fingers approached the girl's cleft, tracing her tightly closed lips.
+PR10.ASM	656	loc_0EE4+21	txt	62x3	エマリス「んんっ、お義兄さまっ、くすぐったいっ\j7644」	Emaris: “Mmm, brother-in-law, that tickles!\j7644”
+PR10.ASM	675	loc_0EE4+40	txt	62x3	伯爵「裸身を私に晒し、身体を熱くしていても、まだ少女だということか・・・」	Count: “Even though you've exposed your naked body to me and your body is burning with heat, you're still a girl...”
+PR10.ASM	689	loc_0EE4+54	txt	62x3	膨らみを撫でていた指を狭間に割り込ませ、エマリスの花びらを開いた。	He slipped the fingers that had been stroking her swelling between her labia and parted Emaris's petals.
+PR10.ASM	708	loc_0EE4+73	txt	62x3	エマリス「きゃうっ、痛いっ\j7636」	Emaris: “Ahh, it hurts\j7636”
+PR10.ASM	727	loc_0EE4+92	txt	62x3	伯爵「見かけは少女のようだが、身体は淫魔として成長していたようだな・・・」	The Count: “She looks like a young girl, but it seems her body has grown into that of a succubus...”
+PR10.ASM	741	loc_0EE4+106	txt	62x3	花芯から溢れた透明の雫が、会陰を伝ってシーツに流れ落ちる。	Transparent drops overflowing from her core flow down her perineum onto the sheets.
+PR10.ASM	763	loc_11D0+7	txt	62x3	伯爵「摩羅から吐き出された精液を、貴方のここで受け取るのだ・・・」	The Count: “Receive the semen that is ejaculated from your penis here...”
+PR10.ASM	777	loc_11D0+21	txt	62x3	指先が少女の丘にふれ、割れ目を撫で下ろす。	His fingertips touch the girl's mound and stroke down the cleft.
+PR10.ASM	796	loc_11D0+40	txt	62x3	エマリス「あふっ、くすぐったいよぉ・・・」	Emaris: “Ahh, that tickles...”
+PR10.ASM	810	loc_11D0+54	txt	62x3	伯爵「エマリス、貴方にも淫魔の血が、しっかりと流れているようだ・・・」	Count: “Emaris, it seems the succubus's blood flows strongly within you as well...”
+PR10.ASM	824	loc_11D0+68	txt	62x3	狭間を擦る指に、ぬめっとした粘膜の感触が感じられた。	He felt the slimy texture of mucous membrane as his fingers rubbed against her vulva.
+PR10.ASM	838	loc_11D0+82	txt	62x3	エマリス「お義兄さまっ、なんだか身体が熱いのっ\j7636」	Emaris: “Brother-in-law, my body feels so hot...\j7636”
+PR10.ASM	857	loc_11D0+101	txt	62x3	指先が粘膜を包み隠している花びらをかき分ける。	His fingertips parted the petals that concealed the mucous membrane.
+PR10.ASM	876	loc_11D0+120	txt	62x3	ねっとりした蜜が溢れだし、会陰を濡らしてゆく。	A sticky nectar oozed out, wetting her perineum.
+PR10.ASM	911	loc_14F5+16	txt	28x3	伯爵「これだけ濡れていればいいだろう・・・」	Count: “This should be enough...”
+PR10.ASM	917	loc_14F5+22	txt	28x3	伯爵「すでに精気を奪えるということか・・・」	Count: “Does this mean I can already drain your life force...”
+PR10.ASM	936	loc_15F4+7	txt	62x3	熱い肉の塊が、エマリスの恥丘を撫で擦る。	The hot mass of flesh stroked Emaris's pubic mound.
+PR10.ASM	950	loc_15F4+21	txt	62x3	エマリス「ふあ、お義兄さま・・・なにするのかな・・・」	Emaris: “Ah, brother-in-law... what are you going to do...”
+PR10.ASM	964	loc_15F4+35	txt	62x3	伯爵「貴方に精気を分けてやるだけだ・・・」	Count: “I'm just going to share my life force with you...”
+PR10.ASM	978	loc_15F4+49	txt	62x3	少女の腰を片手で持ち上げ、摩羅の先を割れ目に押し付ける。	He lifted the girl's hips with one hand and pressed the tip of his penis against her cleft.
+PR10.ASM	992	loc_15F4+63	txt	62x3	狭間から染み出した愛液が、秘腔を狙う摩羅に潤いを与える。	The love juice seeping from between her legs moistened his penis as it aimed at her secret cavity.
+PR10.ASM	1006	loc_15F4+77	txt	62x3	伯爵「さあ、楽しむがいい・・・」	Count: “Now, enjoy yourself...”
+PR10.ASM	1025	loc_15F4+96	txt	62x3	秘肉を押し分け、先端が少女の粘膜に包まれる。	He pushes aside her secret flesh, and the tip is enveloped in the girl's mucous membrane.
+PR10.ASM	1039	loc_15F4+110	txt	62x3	エマリス「あはっ、股に熱いのが挟まってる・・・」	Emaris: “Ah, something hot is stuck between my legs...”
+PR10.ASM	1053	loc_15F4+124	txt	62x3	伯爵「もっと熱くしてやろう・・・」	Count: “I'll make it even hotter...”
+PR10.ASM	1067	loc_15F4+138	txt	62x3	エマリス「うん、お義兄さまっ\j7637」	Emaris: “Yes, brother-in-law...\j7637”
+PR10.ASM	1081	loc_15F4+152	txt	62x3	好奇の瞳に見つめられながら、少女の身体を引き寄せる。	He pulls the girl's body closer, under her curious gaze.
+PR10.ASM	1095	loc_15F4+166	txt	62x3	固く閉ざした未踏の孔を押し広げ、膣腔を深々を貫いた。	He pushes open the tightly closed, untouched opening and penetrates deep into her vaginal cavity.
+PR10.ASM	1112	loc_19F8+7	txt	62x3	摩羅の先で花びらを押し開き、少女の内粘膜の感触を楽しむ。	He pushes open the petals with the tip of his penis, enjoying the sensation of the girl's inner mucous membrane.
+PR10.ASM	1131	loc_19F8+26	txt	62x3	エマリス「お義兄さまっ、何だか温かいっ\j7637」	Emaris: “Brother-in-law, it feels so warm...\j7637”
+PR10.ASM	1145	loc_19F8+40	txt	62x3	伯爵「これから、もっと熱くしてやろう・・・」	The Count: “Now, I'll make it even hotter...”
+PR10.ASM	1159	loc_19F8+54	txt	62x3	エマリス「うんうんっ\j7637」	Emaris: “Yes, yes\j7637”
+PR10.ASM	1173	loc_19F8+68	txt	62x3	固く閉じた孔に押しあてたまま、少女の身体を引き寄せる。	He pressed against the tightly closed opening and pulled the girl's body closer.
+PR10.ASM	1187	loc_19F8+82	txt	62x3	孔を割き秘膜を押し破って、エマリスの処女膣腔を貫いた。	He tore the opening, broke through the membrane, and penetrated Emaris's virgin vaginal cavity.
+PR10.ASM	1209	loc_1C06+12	txt	62x3	エマリス「んああっ、痛あっ\j7636」	Emaris: “Ahhh, it hurts...\j7636”
+PR10.ASM	1223	loc_1C06+26	txt	62x3	伯爵「淫魔の貴方が痛いとは、滑𥡴な話だな・・・」	The Count: “For a succubus like you to feel pain is quite a surprise...”
+PR10.ASM	1242	loc_1C06+45	txt	62x3	エマリス「お義兄さまっ、身体に何か入ってきたよっ\j7644」	Emaris: “Brother-in-law, something's inside me...\j7644”
+PR10.ASM	1256	loc_1C06+59	txt	62x3	伯爵「エマリス、貴方が驚いてどうする・・・」	The Count: “Emaris, what good does it do to be surprised...”
+PR10.ASM	1270	loc_1C06+73	txt	62x3	エマリスは太股を震わせて、身を割く痛みに耐えている。	Emaris's thighs trembled as she endured the tearing pain.
+PR10.ASM	1284	loc_1C06+87	txt	62x3	伯爵「さあ、私の精気を奪うといい・・・」	The Count: “Now, go ahead and take my life force...”
+PR10.ASM	1298	loc_1C06+101	txt	62x3	摩羅に貫かれた腹部を撫で、潤んだ瞳で見つめる少女を見返した。	He stroked his abdomen, which was pierced by his penis, and looked back at the girl who was staring at him with teary eyes.
+PR10.ASM	1312	loc_1C06+115	txt	62x3	エマリス「どうすればいいかわからないよっ\j7621」	Emaris: “I don't know what to do!\j7621”
+PR10.ASM	1326	loc_1C06+129	txt	62x3	伯爵「初めてなら・・・知るはずもないか・・・」	Count: “If it's your first time... I suppose you wouldn't know...”
+PR10.ASM	1358	loc_1F42+16	txt	28x3	伯爵「それでは私が精気を与えてやろう・・・」	Count: “Then I shall give you some vitality...”
+PR10.ASM	1364	loc_1F42+22	txt	28x3	伯爵「私が貴方の身体を動かしてやろう・・・」	Count: “I shall move your body...”
+PR10.ASM	1383	loc_2041+7	txt	62x3	少女の身体を支えて、ゆっくりとした動きで摩羅の抽送を始める。	Supporting the girl's body, he slowly begins to thrust his penis in and out.
+PR10.ASM	1402	loc_2041+26	txt	62x3	エマリス「痛っ、・・・あふっ、ああんっ\j7636」	Emaris: “Ouch... Ah, ahh\j7636”
+PR10.ASM	1416	loc_2041+40	txt	62x3	伯爵「エマリス、貴方の膣で動く摩羅の感触を楽しむがいい・・・」	Count: “Emaris, enjoy the feeling of my penis moving inside your vagina...”
+PR10.ASM	1435	loc_2041+59	txt	62x3	エマリス「お義兄さま、そんなっ、動いちゃいやあっ\j7636」	Emaris: “Brother-in-law, no, stop moving\j7636”
+PR10.ASM	1454	loc_2041+78	txt	62x3	少女の身体に摩羅が出入りして、薄い肉襞を捲りあげる。	His penis moved in and out of the girl's body, parting the thin folds of flesh.
+PR10.ASM	1468	loc_2041+92	txt	62x3	初めての赤い雫が蜜壺から溢れる透明な雫と混じり合う。	The first drops of red mingled with the clear drops overflowing from her honey pot.
+PR10.ASM	1482	loc_2041+106	txt	62x3	伯爵「今の貴方は痛みと快楽の狭間にいるということか・・・」	The Count: “So, you are currently caught between pain and pleasure...”
+PR10.ASM	1496	loc_2041+120	txt	62x3	エマリス「いやっ、いや・・・ん、んはぅ・・・」	Emaris: “No, no... mm, mmm...”
+PR10.ASM	1510	loc_2041+134	txt	62x3	伯爵「精気の味を知れば、すぐに楽しめるかもしれんな・・・」	The Count: “Once you taste the life force, you might soon find pleasure in it...”
+PR10.ASM	1532	loc_23B2+12	txt	62x3	少女の腰に手を添えて、血のにじむ秘唇を捲るように打ちつける。	He placed his hands on the girl's waist and thrust into her, parting her blood-stained secret lips.
+PR10.ASM	1546	loc_23B2+26	txt	62x3	エマリス「お義兄さまっ、いやっ、痛い痛いっ\j7636」	Emaris: “Brother-in-law, no, it hurts, it hurts\j7636”
+PR10.ASM	1560	loc_23B2+40	txt	62x3	蜜壺から溢れ出た愛液と、少女の赤い雫が太股へと流れ出す。	The love fluid overflowing from her honey pot and the girl's red drops flowed down her thighs.
+PR10.ASM	1579	loc_23B2+59	txt	62x3	エマリス「うあっ、はぁはぁ・・・ひぐうっ\j7636」	Emaris: “Ah, haa haa... higuuh\j7636”
+PR10.ASM	1593	loc_23B2+73	txt	62x3	伯爵「淫魔の血が、すぐに快楽を与えてくれよう・・・」	Count: “The succubus's blood will soon give you pleasure...”
+PR10.ASM	1612	loc_23B2+92	txt	62x3	エマリス「あっ、あたしの身体で何か動いてるうっ、いやあっ\j7636」	Emaris: “Ah, something's moving inside my body, ah, nooo\j7636”
+PR10.ASM	1626	loc_23B2+106	txt	62x3	伯爵「エマリス、貴方の身体を精気を吐き出す摩羅が貫いている・・・」	Count: “Emaris, your body is being penetrated by a penis that spews vital energy...”
+PR10.ASM	1640	loc_23B2+120	txt	62x3	エマリス「お義兄さまっ、早く精気を出してっ、早く抜いてえっ\j7636」	Emaris: “Brother-in-law, hurry up and release your vital energy, hurry up and pull it out\j7636”
+PR10.ASM	1654	loc_23B2+134	txt	62x3	伯爵「そうだな、先に精気の味を知るのもいいだろう・・・」	Count: “That's right, it would be good for you to taste the vital energy first...”
+PR10.ASM	1671	loc_2737+7	txt	62x3	エマリスの太股を大きく開き、身体を少しだけ持ち上げる。	He spreads Emaris's thighs wide and lifts her body slightly.
+PR10.ASM	1703	loc_27B3+16	txt	28x3	伯爵「まずは貴方の身体に私の精液をそそいでやろう・・・」	Count: “First, I'll pour my semen into your body...”
+PR10.ASM	1709	loc_27B3+22	txt	28x3	伯爵「だが、貴方の身体も楽しませてもらうとしよう・・・」	Count: “But I'll also enjoy your body...”
+PR10.ASM	1728	loc_28CA+7	txt	62x3	絡み付く肉襞の感触を楽しみながら、少女の身体をぐいと引き寄せた。	Enjoying the sensation of her clinging flesh, he pulled the girl's body closer.
+PR10.ASM	1747	loc_28CA+26	txt	62x3	エマリス「はあっ・・・、はああっ\j7636」	Emaris: “Ah... ahhh\j7636”
+PR10.ASM	1761	loc_28CA+40	txt	62x3	伯爵「貴方も少しは動いてみるといい・・・」	Count: “You should move a little too...”
+PR10.ASM	1775	loc_28CA+54	txt	62x3	淫らな音を立てる秘孔を打ちながら、支えていた腕を離してゆく。	As he struck her sensitive spots, which were making lewd sounds, he released his arms that had been supporting her.
+PR10.ASM	1789	loc_28CA+68	txt	62x3	エマリス「んあっ、いやっ、お義兄さまっ\j7644」	Emaris: “Ah, no, brother-in-law\j7644”
+PR10.ASM	1808	loc_28CA+87	txt	62x3	伯爵「そろそろ楽しめるようになってきたか・・・」	Count: “It seems you're starting to enjoy this now...”
+PR10.ASM	1822	loc_28CA+101	txt	62x3	摩羅の仕打ちに身体を震わせる少女の姿を、じっくりと堪能する。	He savored the sight of the girl trembling from his actions.
+PR10.ASM	1836	loc_28CA+115	txt	62x3	伯爵「いい声で鳴くようになってきたな・・・」	Count: “You're making such nice sounds now...”
+PR10.ASM	1855	loc_28CA+134	txt	62x3	エマリス「あっあっ、はあっ\j7636」	Emaris: “Ah, ah, ahh\j7636”
+PR10.ASM	1869	loc_28CA+148	txt	62x3	淫液を溢れさせる壺の奥が、摩羅をきつく締め付けてくる。	The depths of her overflowing vulva tightened around his penis.
+PR10.ASM	1883	loc_28CA+162	txt	62x3	エマリス「お義兄さまあっ、おかしくなっちゃうよっ\j7636」	Emaris: “Brother-in-law, I'm going crazy\j7636”
+PR10.ASM	1897	loc_28CA+176	txt	62x3	伯爵「エマリス、精気の味を覚えておくがいい・・・」	Count: “Emaris, remember the taste of my life force...”
+PR10.ASM	1911	loc_28CA+190	txt	62x3	エマリス「はああっ、だめっ、お義兄さまっ、ふああぁあっ\j7636」	Emaris: “Ahhh, no, brother-in-law, ahhh\j7636”
+PR10.ASM	1925	loc_28CA+204	txt	62x3	震える少女の身体を押さえつけ、熱っぽい内腔に精気を吐き出した。	He held down the trembling girl's body and released his life force into her feverish cavity.
+PR10.ASM	1939	loc_28CA+218	txt	62x3	エマリス「はあっ・・・ふはっ、はあぁ・・・・・・」	Emaris: “Ahhh... hah, ahhh...”
+PR10.ASM	1953	loc_28CA+232	txt	62x3	塊が肉襞を叩くたび、少女の身体がびくんと弾ける。	Each time the mass hit her fleshy folds, the girl's body twitched.
+PR10.ASM	1967	loc_28CA+246	txt	62x3	エマリス「お義兄さまぁ、身体の中が温かくってぬるぬるするぅ・・・\j7644」	Emaris: “Brother-in-law, it's so warm and slippery inside my body...\j7644”
+PR10.ASM	1985	loc_2EFA+7	txt	62x3	締め付ける肉襞を押し破るように、奥深くまで勢いよく抽送を繰り返す。	He thrust vigorously deep inside her, as if trying to break through her constricting fleshy folds.
+PR10.ASM	2004	loc_2EFA+26	txt	62x3	エマリス「ひうっ、痛くしちゃいやなのっ\j7636」	Emaris: “Ahh, please don't hurt me\j7636”
+PR10.ASM	2023	loc_2EFA+45	txt	62x3	伯爵「すぐに貴方の方から、快楽を貪れるようになるだろう・・・」	The Earl: “Soon you'll be the one devouring pleasure...”
+PR10.ASM	2037	loc_2EFA+59	txt	62x3	身体を支えていた手を離して、少女の身体をベットに落としてゆく。	He releases the hand that was supporting her body and drops the girl's body onto the bed.
+PR10.ASM	2051	loc_2EFA+73	txt	62x3	エマリス「はふっ、お義兄さま・・・もう終わったのかな・・・」	Emaris: “Ahh, brother-in-law...is it over already...”
+PR10.ASM	2065	loc_2EFA+87	txt	62x3	伯爵「エマリス、精気を与えてやるのは、これからだ・・・」	The Earl: “Emaris, I'm just about to give you my life force...”
+PR10.ASM	2079	loc_2EFA+101	txt	62x3	膣から腹部を突き上げるように、激しく上壁を擦り続ける。	He continues to rub the upper wall violently, thrusting upwards from her vagina towards her abdomen.
+PR10.ASM	2093	loc_2EFA+115	txt	62x3	エマリス「はうっ、あっあっ、はっあっあうっ\j7636」	Emaris: “Ahh, ahh, hah, hah, aah...\j7636”
+PR10.ASM	2112	loc_2EFA+134	txt	62x3	太股を震わせながら、打ち付けられる腰が少しずつ浮いてくる。	Her thighs tremble as her hips slowly begin to lift from the impact.
+PR10.ASM	2126	loc_2EFA+148	txt	62x3	エマリス「はあんっ、あっあっ、あううっ\j7636」	Emaris: “Ahh, ahh, aah...\j7636”
+PR10.ASM	2140	loc_2EFA+162	txt	62x3	伯爵「そろそろ、貴方の膣を精気で満たしてやろう・・・」	The Earl: “Now, I'll fill your vagina with my life force...”
+PR10.ASM	2154	loc_2EFA+176	txt	62x3	奥壁を小突いて、まだ浅い少女の膣を執拗に打ち続ける。	He continues to thrust relentlessly, poking the back wall and relentlessly hitting the girl's still shallow vagina.
+PR10.ASM	2168	loc_2EFA+190	txt	62x3	エマリス「お義兄さま、お腹が破れちゃうよっ、ふああっ\j7636」	Emaris: “Brother-in-law, my stomach's going to burst, ahhh\j7636”
+PR10.ASM	2186	loc_33F0+7	txt	62x3	震える少女の身体を押さえつけ、熱っぽい内腔に精気を吐き出した。	He held down the trembling girl's body and released his life force into her feverish cavity.
+PR10.ASM	2205	loc_33F0+26	txt	62x3	エマリス「はあっ・・・ふはっ、はあぁ・・・・・・」	Emaris: “Ahhh... hah, ahhh...”
+PR10.ASM	2224	loc_33F0+45	txt	62x3	塊が肉襞を叩くたび、少女の身体がびくんと弾ける。	Each time the mass hit her fleshy folds, the girl's body twitched.
+PR10.ASM	2238	loc_33F0+59	txt	62x3	エマリス「お義兄さまぁ、身体の中が温かくってぬるぬるするぅ・・・\j7644」	Emaris: “Brother-in-law, it's so warm and slippery inside my body...\j7644”
+PR10.ASM	2257	loc_33F0+78	txt	62x3	痙攣する少女の秘所を捲りながら、収まっていた摩羅を引き抜いた。	He pulled out his penis as he pulled back the girl's convulsing vulva.
+PR10.ASM	2271	loc_33F0+92	txt	62x3	伯爵「このような奪い方もあるということだ・・・」	Count: “So this is another way to take it...”
+PR10.ASM	2285	loc_33F0+106	txt	62x3	エマリス「気持ち悪いけど、少しだけ気持ちいい・・・」	Emaris: “It's disgusting, but it feels a little good...”
+PR10.ASM	2299	loc_33F0+120	txt	62x3	熱い精気を受けとめた腹部を、ゆっくりと撫でながら話す。	He spoke, slowly stroking his abdomen, which had received the hot semen.
+PR10.ASM	2313	loc_33F0+134	txt	62x3	伯爵「さあ、もういいだろう・・・」	Count: “Now, that should be enough...”
+PR10.ASM	2327	loc_33F0+148	txt	62x3	エマリス「・・・・・・・・・」	Emaris: “...”
+PR10.ASM	2341	loc_33F0+162	txt	62x3	エマリス「ここから精気が出たのっ？」	Emaris: “Is this where the semen came from?”
+PR10.ASM	2355	loc_33F0+176	txt	62x3	血と愛液に濡れた摩羅を見つめて、少女は身体を起こしてゆく。	Staring at the penis drenched in blood and vaginal fluid, the girl rose to her feet.
+PR10.ASM	2380	loc_33F0+201	txt	62x3	エマリス「精気って、とんな味がするんだろっ\j7637」	Emaris: “I wonder what vital energy tastes like...\j7637”
+PR10.ASM	2394	loc_33F0+215	txt	62x3	ふわりと宙に舞い、小さな手で摩羅を摑みあげる。	She floated gently into the air and grasped the penis with her small hands.
+PR10.ASM	2408	loc_33F0+229	txt	62x3	流れ落ちる淫汁を指で掬い、舌でぺろりと舐めた。	She scooped up the flowing vaginal fluid with her fingers and licked it with her tongue.
+PR10.ASM	2422	loc_33F0+243	txt	62x3	エマリス「・・・あまぁいっ\j7637」	Emaris: “...It's sweet\j7637”
+PR10.ASM	2436	loc_33F0+257	txt	62x3	エマリス「カルルがくれる木の実と同じ味がするっ\j7637」	Emaris: “It tastes just like the berries Karl gives me\j7637”
+PR10.ASM	2468	loc_3A32+16	txt	28x3	伯爵「カルル、何というものを与えているのだ・・・」	Count: “Karl, what have you been giving her...”
+PR10.ASM	2474	loc_3A32+22	txt	28x3	伯爵「カルル、密かに精気の味を覚えさせていたか・・・」	Count: “Karl, you've been secretly teaching her the taste of life force...”
+PR10.ASM	2493	loc_3B41+7	txt	62x3	エマリス「お義兄さまっ、さっきのぬるぬるってまだ出るの？」	Emaris: “Brother-in-law, is that slimy stuff still coming out?”
+PR10.ASM	2507	loc_3B41+21	txt	62x3	伯爵「エマリス、私の生命力を侮らないことだ・・・」	Count: “Emaris, don't underestimate my life force...”
+PR10.ASM	2521	loc_3B41+35	txt	62x3	エマリス「ほんとっ、だったら出してっ\j7637」	Emaris: “Really? Then let it out\j7637”
+PR10.ASM	2538	loc_3C4D+7	txt	62x3	エマリス「あたし、甘いから気に入ってたんだっ\j7637」	Emaris: “I liked it because it was sweet\j7637”
+PR10.ASM	2552	loc_3C4D+21	txt	62x3	摩羅の先から染み出す汁を舐めながら、エマリスはにっこりと微笑む。	Licking the juice oozing from the tip of his penis, Emaris smiles brightly.
+PR10.ASM	2566	loc_3C4D+35	txt	62x3	エマリス「これと同じ味がするんだよっ\j7637」	Emaris: “It tastes just like this\j7637”
+PR10.ASM	2580	loc_3C4D+49	txt	62x3	エマリス「ジュースにすると、こんなにぬるぬるになるのかな・・・」	Emaris: “I wonder if it would be this slimy if it were made into juice...”
+PR10.ASM	2595	loc_3DC1+7	txt	62x3	翼をゆっくりと動かして、身体を宙で上下させる。	She slowly moves her wings, bobbing her body up and down in the air.
+PR10.ASM	2609	loc_3DC1+21	txt	62x3	咥えられた先の膨らみが、少女の薄い口唇を捲る。	The bulge at the tip, held in her mouth, partes the girl's thin lips.
+PR10.ASM	2623	loc_3DC1+35	txt	62x3	エマリス「はぁはぁ、んっ・・・ん、んんーっ\j7636」	Emaris: “Haa haa, mm... mm, mmm-\j7636”
+PR10.ASM	2637	loc_3DC1+49	txt	62x3	伯爵「さすがは淫魔というところか・・・」	Count: “As expected of a succubus...”
+PR10.ASM	2651	loc_3DC1+63	txt	62x3	エマリス「お義兄さま、まだ出ないの？」	Emaris: “Brother-in-law, aren't you going to cum yet?”
+PR10.ASM	2665	loc_3DC1+77	txt	62x3	伯爵「いいだろう、しっかり咥えるんだ・・・」	Count: “It's alright, hold it firmly in your mouth...”
+PR10.ASM	2684	loc_3DC1+96	txt	62x3	口唇で摩羅を優しく撫で擦り、深く咥えて味蕾で舐りあげる。	She gently strokes his penis with her lips, then takes it deep into her mouth and licks it with her taste buds.
+PR10.ASM	2698	loc_3DC1+110	txt	62x3	エマリス「んんっ、んあっ・・・んはぁ・・・」	Emaris: “Mmm, ah... mmm...”
+PR10.ASM	2730	loc_408F+16	txt	28x3	伯爵「エマリス、精気の味を確かめるがいい・・・」	Count: “Emaris, taste the life force...”
+PR10.ASM	2736	loc_408F+22	txt	28x3	伯爵「エマリス、こぼさないように味わうんだ・・・」	Count: “Emaris, savor it without spilling...”
+PR10.ASM	2760	loc_4198+12	txt	62x3	舌の柔らかい粘膜に導かれて、喉の奥へと液体を吐き出した。	Guided by the soft mucous membrane of her tongue, she expels the liquid down her throat.
+PR10.ASM	2774	loc_4198+26	txt	62x3	エマリス「ふっ、んふっ・・・くぷっ、んん・・・」	Emaris: “Huff, huff... gulp, mmm...”
+PR10.ASM	2793	loc_4198+45	txt	62x3	溢れ出た精液を手のひらに受け、少女はじっと見つめている。	The girl catches the overflowing semen in her palm and stares at it intently.
+PR10.ASM	2807	loc_4198+59	txt	62x3	エマリス「このぬるぬるしたのが精気かぁ・・・」	Emaris: “So this slimy stuff is life force...”
+PR10.ASM	2821	loc_4198+73	txt	62x3	伯爵「これは精気の一つにすぎない・・・」	Count: “This is only one aspect of life force...”
+PR10.ASM	2835	loc_4198+87	txt	62x3	エマリス「・・・もっとあるの？」	Emaris: “...Is there more?”
+PR10.ASM	2849	loc_4198+101	txt	62x3	伯爵「精気とは生命ある者であれば持っているものだ・・・」	Count: “Life force is something that all living things possess...”
+PR10.ASM	2863	loc_4198+115	txt	62x3	手のひらに溜まった液体を、また少女はじっと見つめる。	The girl stares intently again at the liquid collected in her palm.
+PR10.ASM	2877	loc_4198+129	txt	62x3	エマリス「これが・・・お義兄さまの生命のちょっとなんだ・・・」	Emaris: “This is... a little bit of my brother-in-law's life...”
+PR10.ASM	2891	loc_4198+143	txt	62x3	伯爵「そういうことだな・・・」	Count: “I see...”
+PR10.ASM	2905	loc_4198+157	txt	62x3	エマリス「お義兄さまの・・・精気かぁ・・・」	Emaris: “My brother-in-law's... vitality, huh...”
+PR10.ASM	2919	loc_4198+171	txt	62x3	少女は手のひらの精液を舐め取ると、瞳を潤ませて微笑んでくる。	The girl licks the semen from her palm and smiles, her eyes glistening.
+PR10.ASM	2933	loc_4198+185	txt	62x3	エマリス「生命って甘いんだねっ\j762D」	Emaris: “Life is sweet, isn't it?\j762D”
+PR10.ASM	2955	loc_461C+12	txt	62x3	絡み付く少女の舌を、吐き出された液体が勢いよく叩く。	The expelled liquid forcefully slaps against the girl's entwining tongue.
+PR10.ASM	2969	loc_461C+26	txt	62x3	エマリス「んぷっ、んぐぅ・・・んくっ・・・」	Emaris: “Mmmph, mmm... mmmph...”
+PR10.ASM	2988	loc_461C+45	txt	62x3	少女が顔を上げると、咥えていた摩羅が口唇を捲って飛び出す。	The girl lifts her head, and the penis she was holding in her mouth pops out, parting her lips.
+PR10.ASM	3002	loc_461C+59	txt	62x3	そして口内に広がる粘ついた液を、少しずつ飲み干してゆく。	She slowly drinks down the sticky liquid that spreads in her mouth.
+PR10.ASM	3016	loc_461C+73	txt	62x3	エマリス「・・・んくっ、んん・・・はふぅ・・・」	Emaris: “... mmmph, mmm... hah...”
+PR10.ASM	3030	loc_461C+87	txt	62x3	喉を鳴らして飲み下すと、潤んだ瞳でにっこりと微笑んでくる。	She swallows, making a gulping sound, and smiles sweetly with moist eyes.
+PR10.ASM	3044	loc_461C+101	txt	62x3	エマリス「にゃはは、飲んじゃったぁ\j762D」	Emaris: “Nya ha ha, I drank it all\j762D”
+PR10.ASM	3072	loc_48B0+18	txt	62x3	そして、宙に浮かんでいた身体を、ゆっくりとベットに下ろしてくる。	Then, she slowly lowers her body, which had been floating in the air, onto the bed.
+PR10.ASM	3086	loc_48B0+32	txt	62x3	エマリス「身体が温かくって気持ちいいのっ\j762D」	Emaris: “My body is warm and feels good\j762D”
+PR10.ASM	3100	loc_48B0+46	txt	62x3	うっすらと笑みを浮かべたまま、可愛い寝息を立てはじめる。	With a faint smile still on her face, she begins to breathe softly in her sleep.
+PR10.ASM	3114	loc_48B0+60	txt	62x3	伯爵「しばらく休んでいるがいい・・・」	Count: “You should rest for a while...”
+PR11.ASM	24	st_0000+24	txt	46x4	エマリスの心と身体は、ふわふわと浮いているような感覚に包まれていた。	Emaris's mind and body were enveloped in a feeling of floating.
+PR11.ASM	36	st_0000+36	txt	46x4	エマリス「お義兄さま、あたしにずっと精気をちょうだい\j762D」	Emaris: “Brother-in-law, please keep giving me your life force.\j762D”
+PR11.ASM	48	st_0000+48	txt	46x4	伯爵「エマリス、貴方は何の為に人間界に行くつもりなのか・・・」	Count: “Emaris, why do you intend to go to the human world...?”
+PR11.ASM	65	st_0000+65	txt	46x4	エマリス「あはっ、あははっ\j7643」	Emaris: “Ahaha, ahahaha.\j7643”
+PR11.ASM	87	st_0000+87	txt	46x4	カルル「お嬢さまっ\j7637」	Karl: “My lady\j7637”
+PR11.ASM	99	st_0000+99	txt	46x4	カルルとティリスが王宮に向かって歩いてきた。	Karl and Tillis walked towards the royal palace.
+PR11.ASM	111	st_0000+111	txt	46x4	ティリス「私、執事さんから襲い方とか聞いちゃったよ？」	Tillis: “I heard about how to attack from the butler.”
+PR11.ASM	123	st_0000+123	txt	46x4	エマリス「あたしもね、お義兄さまから聞いちゃったっ\j7637」	Emaris: “Me too, I heard it from you, brother-in-law.\j7637”
+PR11.ASM	164	st_0000+164	txt	46x4	カルル「・・・・・・・・・」	Karl: “...”
+PR11.ASM	176	st_0000+176	txt	46x4	カルル「お嬢さま、何かあったのですか？」	Karl: “My lady, is something wrong?”
+PR11.ASM	193	st_0000+193	txt	46x4	エマリス「お義兄さまに精気をもらったの\j762D」	Emaris: “My brother-in-law gave me some vitality.\j762D”
+PR11.ASM	205	st_0000+205	txt	46x4	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・	・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・
+PR11.ASM	222	st_0000+222	txt	46x4	カルル「・・・そ、そうですかっ\j7636」	Karl: “...I see.\j7636”
+PR11.ASM	234	st_0000+234	txt	46x4	伯爵「どうやら、二人とも揃ったようだな・・・」	Count: “It seems you two are here...”
+PR12.ASM	28	st_0000+28	txt	46x4	伯爵「貴方たちに課せられる課題を話しておこう・・・」	Count: “Let me tell you about the task assigned to you...”
+PR12.ASM	40	st_0000+40	txt	46x4	二人は真剣な面持ちで、伯爵の姿を見つめている。	The two looked at the Count with serious expressions.
+PR12.ASM	52	st_0000+52	txt	46x4	伯爵「期日は次に魔界の満月が訪れる時までの五十日・・・」	Count: “The deadline is fifty days, until the next full moon in the demon world...”
+PR12.ASM	64	st_0000+64	txt	46x4	エマリス「うんうん・・・」	Emaris: “Mmhmm...”
+PR12.ASM	81	st_0000+81	txt	46x4	カルル「でも、人間の棲む世界と魔界とは、時間の流れが少しだけ違いますから・・・」	Karl: “But the flow of time is slightly different in the human world and the demon world...”
+PR12.ASM	93	st_0000+93	txt	46x4	カルル「実際には、五十一日ありますけどねっ\j7637」	Karl: “Actually, it's fifty-one days, though.\j7637”
+PR12.ASM	110	st_0000+110	txt	46x4	ティリス「やっぱり、執事さんって物知りなんだねっ\j7637」	Tillis: “As expected, the butler is very knowledgeable.\j7637”
+PR12.ASM	122	st_0000+122	txt	46x4	伯爵「生贄にする人間は、美しい乙女を三人ほどでいいだろう・・・」	Count: “Three beautiful maidens should be enough to be sacrificed...”
+PR12.ASM	134	st_0000+134	txt	46x4	エマリス「乙女を三人かぁ・・・」	Emaris: “Three maidens, huh...”
+PR12.ASM	151	st_0000+151	txt	46x4	カルル「お嬢さま、頑張ってくださいね、ティリスさまもしっかり\j7637」	Karl: “Good luck, my lady, and you too, Tillis.\j7637”
+PR12.ASM	163	st_0000+163	txt	46x4	ティリス「・・・うん\j762D」	Tillis: “...Yes.\j762D”
+PR12.ASM	175	st_0000+175	txt	46x4	伯爵「カルル、貴方はしっかりと執事の任を果たせ」	Count: “Karl, you must fulfill your duties as butler properly.”
+PR12.ASM	192	st_0000+192	txt	46x4	カルル「きぃーっ\j7628」	Karl: “Grrr!\j7628”
+PR12.ASM	204	st_0000+204	txt	46x4	伯爵「ティリス、エマリスとの連絡、行動の記録、私への報告・・・」	Count: “Tillis, keep in touch with Emaris, record your actions, and report to me...”
+PR12.ASM	221	st_0000+221	txt	46x4	カルル「お嬢さまたちの為なら・・・」	Karl: “For the sake of my ladies...”
+PR12.ASM	233	st_0000+233	txt	46x4	エマリス「カルルも頑張ってね、きゃははっ\j7637」	Emaris: “You do your best too, Karl, ha ha ha.\j7637”
+PR12.ASM	245	st_0000+245	txt	46x4	伯爵「まずは私にワインを持ってきていただこう」	Count: “First, bring me some wine.”
+PR12.ASM	262	st_0000+262	txt	46x4	カルル「・・・・・・\j7627」	Karl: “......\j7627”
+PR12.ASM	274	st_0000+274	txt	46x4	伯爵「さあ、ティリス、エマリス、貴方たちは行くがいい・・・」	Count: “Now, Tillis, Emaris, you two go...”
+PR12.ASM	286	st_0000+286	txt	46x4	ティリス「・・・はい\j762D」	Tillis: “...Yes\j762D”
+PR12.ASM	303	st_0000+303	txt	46x4	エマリス「わくわくっ\j7625」	Emaris: “I'm so excited!\j7625”
+PR12.ASM	344	st_0000+344	txt	46x4	伯爵「待て、いい忘れた事がある・・・」	Count: “Wait, there's something I forgot to tell you...”
+PR12.ASM	356	st_0000+356	txt	46x4	伯爵の声で、ティリス、エマリス、カルルの皆が立ち止まった。	At the Count's voice, Tillis, Emaris, and Karl all stopped.
+PR12.ASM	393	loc_0816+20	txt	28x3	伯爵「天使という種族に出会ったら気をつける事だ・・・」	Count: “Be careful if you encounter a race called angels...”
+PR12.ASM	399	loc_0816+26	txt	28x3	伯爵「貴方が小さいという事は承知の上だが・・・」	Count: “I know you're small, but...”
+PR12.ASM	420	loc_0924+10	txt	46x4	カルル「・・・あたし？」	Karl: “...Me?”
+PR12.ASM	432	loc_0924+22	txt	46x4	伯爵「私の大切なワインを引きずったりしないでくれよ・・」	Count: “Don't drag my precious wine around...”
+PR12.ASM	449	loc_0924+39	txt	46x4	カルル「知らないわよ、ふんっ\j7646」	Karl: “I don't know, hmph\j7646”
+PR12.ASM	480	loc_0924+70	txt	46x4	ティリス「執事さんも大変ね\j7643」	Tillis: “Being a butler must be tough\j7643”
+PR12.ASM	492	loc_0924+82	txt	46x4	エマリス「だって執事だもん、きゃははっ\j7637」	Emaris: “Well, I am a butler, hehe\j7637”
+PR12.ASM	504	loc_0924+94	txt	46x4	ティリス「・・・・・・\j7643」	Tillis: “......\j7643”
+PR12.ASM	521	loc_0924+111	txt	46x4	エマリス「それじゃあ、いこっか\j7637」	Emaris: “Well then, let's go\j7637”
+PR12.ASM	533	loc_0924+123	txt	46x4	ティリス「・・・うん\j762D」	Tillis: “...Yes.\j762D”
+PR12.ASM	554	loc_0B94+10	txt	46x4	ティリス「・・・天使？」	Tillis: “...Angels?”
+PR12.ASM	566	loc_0B94+22	txt	46x4	伯爵「私たち、魔の者とは対極に位置する種族のことだ・・・」	Count: “They are a race that is the complete opposite of us demons...”
+PR12.ASM	578	loc_0B94+34	txt	46x4	エマリス「天使って悪い種族なんだ・・・」	Emaris: “Angels are an evil race...”
+PR12.ASM	590	loc_0B94+46	txt	46x4	伯爵「今の貴方たちでは相手にならないだろう・・・」	Count: “You two are no match for them in your current state...”
+PR12.ASM	602	loc_0B94+58	txt	46x4	ティリス「それなら隠れたらいいのねっ\j762D」	Tillis: “Then we should hide\j762D”
+PR12.ASM	619	loc_0B94+75	txt	46x4	エマリス「飛んで逃げればいいよっ\j7625」	Emaris: “We can just fly away\j7625”
+PR12.ASM	631	loc_0B94+87	txt	46x4	伯爵「エマリス、天使にも羽根はある・・・」	Count: “Emaris, angels have wings too...”
+PR12.ASM	648	loc_0B94+104	txt	46x4	エマリス「やっぱり隠れよっと\j7645」	Emaris: “I think I'll hide after all\j7645”
+PR12.ASM	660	loc_0B94+116	txt	46x4	カルル「それではお嬢さま、ティリスさま、お気をつけて・・・」	Karl: “Well then, my lady, Lady Tillis, please take care...”
+PR12.ASM	672	loc_0B94+128	txt	46x4	エマリス「うんうん\j7637」	Emaris: “Yes, yes\j7637”
+PR12.ASM	689	loc_0B94+145	txt	46x4	ティリス「それじゃあ行ってきます\j7637」	Tillis: “Then I'll be going now.\j7637”

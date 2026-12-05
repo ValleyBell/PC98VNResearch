@@ -1,0 +1,460 @@
+D-Shell Script Format
+=====================
+The script format consists of a series of commands. There is no file header - execution starts at file offset 0.
+
+Commands
+--------
+00 DOSEXIT - exit to DOS, return code 0
+	no parameters
+01 LDSCR - load new script file
+	? bytes - [file path] script file to load
+	This terminates execution of the current script. Execution continues at file offset 0 of the new script.
+02 LDSCRS - load new script file into one of 3 slots
+	2 bytes - [val/var] slot to load (should result in 0..2)
+	? bytes - [file path]
+03 DUMMY03 - no effect
+	no parameters
+04 CALLSCR - call script by slot ID
+	2 bytes - [val/var] slot to load (should result in 0..2)
+	The script "data segment" register, as well as the file offset of the next command are pushed to an internal stack for use with the return command.
+	It then continues execution at offset 0 of the script in the specified slot.
+05 JP - jump to offset
+	2 bytes - file offset to continue execution at, relative to the offset of the pointer
+06 JPT - conditional jump: true
+	2 bytes - file offset to continue execution at, relative to the offset of the pointer
+	The jump is only taken, when the "condition" flag is <true>. ((cs:346A & 02h) == 02h)
+	The "condition" flag is always set to <true> (02h) after the command, regardless of whether the jump was taken or not.
+07 JPF - conditional jump: false
+	2 bytes - file offset to continue execution at, relative to the offset of the pointer
+	The jump is only taken, when the "condition" flag is <false>. ((cs:346A & 02h) == 00h)
+	The "condition" flag is always set to <true> (02h) after the command, regardless of whether the jump was taken or not.
+08 JPIDX - jump by index
+	2 bytes - [val/var] index
+	2 bytes - number of jump pointers n
+	2*n bytes - list of file offsets to jump to, relative to beginning of the list
+	This command jumps to the "index"-th offset of the list.
+	If the index is larger than the list, then execution continues right after the list.
+09 CALL - subroutine call
+	2 bytes - file offset of the subroutine to execute, relative to the offset of the pointer
+	The script "data segment" register, as well as the file offset of the next command are pushed to an internal stack for use with the return command.
+	The stack allows for about 30 levels of nesting.
+0A CALLT - conditional subroutine call: true
+	2 bytes - file offset of the subroutine to execute, relative to the offset of the pointer
+	see JPT and CALL commands
+0B CALLF - conditional subroutine call: false
+	2 bytes - file offset of the subroutine to execute, relative to the offset of the pointer
+	see JPF and CALL commands
+0C CALLIDX - conditional subroutine call by index
+	2 bytes - [val/var] index
+	2 bytes - number of jump pointers n
+	2*n bytes - list of file offsets to jump to, relative to beginning of the list
+	see JPIDX and CALL commands
+0D RET - subroutine return
+	The return address is popped from an internal stack.
+0E MOV - set variable = value
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+0F MOVI - set variable = value
+	2 bytes - destination variable ID
+	2 bytes - value for source value
+10 MOVM - set multiple variables
+	2 bytes - variable ID, start
+	2 bytes - variable ID, end
+	2 bytes - [val/var] fill value
+	This sets all variables from [start..end] (including) to the fill value.
+11 INC - increment variable by 1
+	2 bytes - variable ID
+12 DEC - decrement variable by 1
+	2 bytes - variable ID
+13 ADD - variable = variable + value
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+14 SUB - variable = variable - value
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+15 MUL - set destination variable = source 1 * source 2
+	2 bytes - [val/var] source value 1
+	2 bytes - [val/var] source value 2
+	2 bytes - destination variable ID
+	The multiplication assumes two signed 2-byte integers.
+16 DIV - set destination variable = source 1 / source 2
+	2 bytes - [val/var] source value 1
+	2 bytes - [val/var] source value 2
+	2 bytes - destination variable ID
+	The division assumes two signed 2-byte integers.
+17 MOD - set destination variable = source 1 % source 2
+	2 bytes - [val/var] source value 1
+	2 bytes - [val/var] source value 2
+	2 bytes - destination variable ID
+	The division assumes two signed 2-byte integers. The remainder of the division is stored in the destination variable.
+18 OR - variable = variable <binary OR> value
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+19 AND - variable = variable <binary AND> value
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+1A XOR - variable = variable <binary XOR> value
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+1B SHL - shift variable left by "value" bits
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+1C SHR - shift variable right by "value" bits
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+1D BCLR - clear/unset bit number "value" in variable
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+1E BSET - set bit number "value" in variable
+	2 bytes - destination variable ID
+	2 bytes - [val/var] source value
+1F CMP - compare two variables
+	2 bytes - [val/var] source value A
+	1 byte - comparision method
+		0 = equal (A == B)
+		1 = not equal (A != B)
+		2 = less than (A < B)
+		3 = less or equal (A <= B)
+		4 = greater or equal (A >= B)
+		5 = greater than (A > B)
+	2 bytes - [val/var] source value B
+	When the comparision result is <false>, then then "condition" flag is set to <false>. ((cs:346A & 02h) == 00h)
+	When the comparision result is <true>, then the "condition" flag is kept as-is. It is *not* explicitly set to <true>.
+	The flag is only set by specific instructions.
+20 WAITSW - wait for 1 frame, then switch GDC graphics planes
+	no parameters
+21 GPASET - set graphics plane to access
+	2 bytes - [val/var] plane to read/write to
+		0 = currently displayed GDC plane
+		1 = other GDC plane
+22 CMD22 - set image draw mode? (set byte_164F6)
+	2 bytes - [val/var] ??
+23 CMD23 - ??
+	2 bytes - [val/var] index
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+24 CMD24 - ??
+	2 bytes - [val/var] index
+	2 bytes - [val/var] X position in steps of 8 pixels
+	2 bytes - [val/var] Y position in steps of 1 pixels
+25 DUMMY25 - no effect
+	no parameters
+26 CMD26 - ?? (free something)
+	2 bytes - [val/var] index
+27 DUMMY27 - no effect
+	no parameters
+28 CMD28 - ?? (does some GFX stuff)
+	no parameters
+29 GCLEAR - clears graphics memory
+	no parameters
+2A CMD2A - clear rectangle? (GFX stuff)
+	2 bytes - [val/var] X position in steps of 8 pixels
+	2 bytes - [val/var] Y position in steps of 1 pixels
+	2 bytes - [val/var] X size in steps of 8 pixels
+	2 bytes - [val/var] Y size in steps of 1 pixels
+	2 bytes - [val/var] ?? (mode?)
+2B DUMMY2B - no effect
+	no parameters
+2C DUMMY2C - no effect
+	no parameters
+2D IMGLD0 - load image file into slot 0
+	? bytes - [file path] image file
+	Note: Same as command 30 with image slot index 0.
+2E IMGDRW0 - decompress image file to screen buffer, then free it (image slot 0)
+	2 bytes - [val/var] placement X position in steps of 8 pixels, -1 = use image file's default position
+	2 bytes - [val/var] placement Y position in steps of 1 pixels, -1 = use image file's default position
+	2 bytes - [val/var] mode (0 = opaque, 1 = transparent)
+	Note: Same as command 31 followed by command 32, both with image slot index 0.
+2F IMGFRE0 - free image in slot 0
+	no parameters
+	Note: Same as command 2F with image slot index 0.
+30 IMGLD - load image file into slot
+	2 bytes - [val/var] image slot index
+	? bytes - [file path] image file
+31 IMGDRAW - decompress image file to screen buffer
+	2 bytes - [val/var] image slot index
+	2 bytes - [val/var] placement X position in steps of 8 pixels, -1 = use image file's default position
+	2 bytes - [val/var] placement Y position in steps of 1 pixels, -1 = use image file's default position
+	2 bytes - [val/var] mode (0 = opaque, 1 = transparent)
+32 IMGFREE - free image file
+	2 bytes - [val/var] image slot index
+33 CMD33 - ?? (palette fade related)
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+34 LDTBSTY - load text box style
+	2 bytes - [val/var] text box style index
+	? bytes - [file path] (WIN1.BIN / WIN2.BIN)
+35 TBSTYLE - set text box style
+	2 bytes - [val/var] text box style index (value for TextBox+16h)
+		-1 = no border
+		0+ = border style loaded by command 34 (0 = menu border, 1 = dialogue border)
+36 TB36 - no effect
+	2 bytes - [val/var] ignored
+	2 bytes - [val/var] ignored
+	2 bytes - [val/var] ignored
+	2 bytes - [val/var] ignored
+	2 bytes - [val/var] ignored
+	2 bytes - [val/var] ignored
+	2 bytes - [val/var] ignored
+	The first parameter is used to do some offset calculation, but then the function just does nothing with it.
+	It looks like this was used to set up text box properties at some point. (border style?)
+	The first parameter always matches the value of the parameter from the previous CMD35 command.
+37 TBACTV - set active text box (and do other things??)
+	2 bytes - [val/var] text box ID (must be 00h..0Fh, other values will cause memory corruption)
+38 TBCOORD - set text box coordinates (position/size)
+	2 bytes - [val/var] X position in steps of 8 pixels [TextBox+00h]
+	2 bytes - [val/var] Y position in pixels [TextBox+02h]
+	2 bytes - [val/var] X size in steps of 16 pixels [TextBox+04h]
+	2 bytes - [val/var] Y size in steps of 16 pixels [TextBox+06h]
+	Note: The text box size here includes an additional border.
+	      The printable area is (sizeX-3) full-width characters wide and (sizeY-3) lines high.
+	      Reaching the width limit will cause an automatic line break.
+	      Reaching the lower end of the box will cause the text cursor to wrap around to the first line.
+39 TBOPN - open text box
+	no parameters
+	always used before text is drawn
+3A TBCLS - close text box
+	no parameters
+3B TPOSRES - reset text draw position to 0,0
+	no parameters
+3C TPOSSET - set text draw position
+	2 bytes - [val/var] X position (<0 = don't set)
+	2 bytes - [val/var] Y position (<0 = don't set)
+3D TCOLOR - set text colour
+	2 bytes - [val/var] main colour (00h..0Fh), drawn at x,y+0
+	2 bytes - [val/var] shadow colour 1 (00h..0Fh to set colour, 10h..FFh to disable), drawn at x,y+1
+	2 bytes - [val/var] shadow colour 2 (00h..0Fh to set colour, 10h..FFh to disable), drawn at x,y+2
+3E TBOLD - set text boldness mode
+	2 bytes - [val/var] boldness mode
+		-1 = keep current mode
+		0 = thin
+		1 = bold
+3F CHRDLY - set character print delay
+	2 bytes - [val/var] number of frames to wait
+	Setting the character print delay causes the game to wait for N frames between drawing each character.
+40 PRINT - print text
+	? bytes - [str] text string to be drawn to the screen
+41 CMD41 - ?? (free and realloc some memory)
+	no parameters
+42 CMD42 - ??
+	no parameters
+43 DUMMY43 - no effect
+	no parameters
+44 CMD44 - ?? (free something)
+	no parameters
+45 CMD45 - ?? (load some file)
+	? bytes - [file path]
+	This is used to load MS_CUR2.BIN.
+46 CMD46 - ??
+	no parameters
+47 CMD47 - ??
+	no parameters
+48 CMD48 - ??
+	2 bytes - [var] ?? (destination 1)
+	2 bytes - [var] ?? (destination 2)
+49 CMD49 - ??
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+4A CMD4A - ??
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+	2 bytes - [val/var] ??
+4B KEYGET2 - get currently held keyboard key
+	2 bytes - [var] destination for mask of pressed key
+	This function has no wait or timeout.
+	TODO: It calls SWI 40h / function 34h before returning the key.
+4C KEYPRST - wait for user key press or timeout
+	2 bytes - [var] destination for mask of pressed key
+	2 bytes - [val/var] maximum number of frames to wait
+	This waits for the user to (1) release all keys and (2) then press a new key.
+	The key code of the pressed key is returned in the destination variable.
+	After N frames (2nd parameter) without key press event, it returns and sets the destination variable to 0.
+4D CMD4D - ??
+	2 bytes - [val/var] ??
+	Depending on the value, it sets (cs:346A & 04h).
+	Value == 0 -> (cs:346A & 04h) = 04h
+	Value != 0 -> (cs:346A & 04h) = 00h
+	The flag seems to be unused.
+4E SMODGET - get sound mode
+	2 bytes - [var] variable that the sound mode is written to
+4F WAIT1 - wait 1 frame
+	no parameters
+50 WAITN - wait N frames
+	2 bytes - [val/var] number of frames to wait
+51 FRMSET - set frame counter
+	2 bytes - [val/var] new value of frame counter
+52 FRMGET - get frame counter
+	2 bytes - [var] variable to store current frame counter in
+53 SMODSET - set sound mode and load sound driver
+	2 bytes - [val/var] sound mode
+	Sound modes:
+		0 - no sound (doesn't change "condition" flag)
+		1 - OPN mode (PMD sound driver)
+		2 - OPNA mode (PMDB2 sound driver)
+		3 - MIDI mode (MMD/MMDE sound driver)
+	This command sets the "condition" flag to <true> (02h) when loading the sound driver was successful and to <false> (00h) when loading failed.
+54 BGMLOAD - load music file
+	? bytes - [file path] music file to load, without file extension
+	The engine appends a file extension based on the current sound mode before loading the song.
+		sound mode 1 - ".M"
+		sound mode 2 - ".M2"
+		sound mode 3 - ".MMD"
+55 BGMPLAY - play currently loaded music
+	no parameters
+56 BGMSTOP - stop music
+	no parameters
+57 BGMFADE - fade music out
+	2 bytes - [val/var] fade speed, 0 = fastest .. 255 = slowest (the high byte is ignored)
+58 SELOAD - load sound effect file
+	? bytes - [file path] sound effect file to load, without file extension
+	The engine appends a file extension based on the current sound mode before loading the song.
+		sound mode 1/2 - ".EFC"
+		sound mode 3 - ".MME"
+59 SEPLAY - play sound effect
+	2 bytes - [val/var] number of sound effect to play
+5A SESTOP - stop sound effect
+	no parameters
+5B DUMMY5B - no effect
+	no parameters
+5C DUMMY5C - no effect
+	no parameters
+5D DUMMY5D - no effect
+	no parameters
+5E DUMMY5E - no effect
+	no parameters
+5F DUMMY5F - no effect
+	no parameters
+60 DUMMY60 - no effect
+	2 bytes - ignored
+61 DUMMY61 - no effect
+	no parameters
+62 DUMMY62 - no effect
+	no parameters
+63 CMD63 - ??
+	2 bytes - [var] ?? (destination)
+64 KEYGET - get currently held keyboard key
+	2 bytes - [var] destination for mask of pressed key
+	This function has no wait or timeout.
+65 CMD65 - ?? (waits for something)
+	no parameters
+66 BTST - test if a specific bit is set in a variable
+	2 bytes - [var] variable ID to check
+	2 bytes - [val/var] bit number to check (0 = mask 0001h .. 15 = mask 8000h)
+	When the result is <false>, then then "condition" flag is set to <false>. ((cs:346A & 02h) == 00h)
+	When the result is <true>, then the "condition" flag is kept as-is. It is *not* explicitly set to <true>.
+67 MTST - test if a bit of a mask is set in a variable
+	2 bytes - [var] variable ID to check
+	2 bytes - [val/var] mask to check
+	The result is <true>, when the variable has at least one bit of the mask set, i.e. (variable & mask) != 0.
+	When the result is <false>, then then "condition" flag is set to <false>. ((cs:346A & 02h) == 00h)
+	When the result is <true>, then the "condition" flag is kept as-is. It is *not* explicitly set to <true>.
+68 CALLPOP - pops the return address of the last CALL from the stack
+69 CMD69 - ?? (load some file)
+	? bytes - [file path]
+	This is used to load SEL.BIN.
+6A CMD6A - start choice selection?
+	no parameters
+6B CMD6B - ?? [related to choices]
+	2 bytes - [val/var] ?? (written to cs:E1F2h)
+	2 bytes - [val/var] ?? (written to cs:E1F4h)
+6C CMD6C - print choice
+	2 bytes - [val/var] choice index
+	? bytes - [str] choice text
+	Note: Each call of this function draws a new line with the choice text. (no \r\n required at the end)
+	The choice index is assigned to the respective line (for the selection return value). It does not affect the visible order of the choices.
+6D CMD6D - ask user to select choice and wait until the choice is taken
+	2 bytes - [val/var] ??
+	2 bytes - [var] index of selected choice
+6E CMD6E - ask user to select choice, but return instantly
+	2 bytes - [val/var] ??
+	2 bytes - [var] index of selected choice
+	Note: Used in main menu. This function lets you combine choice selection with custom per-frame code, e.g. a timeout.
+6F OUTB - write byte to I/O port
+	2 bytes - [val/var] port to write to
+	2 bytes - [val/var] value to write (only the low byte is used)
+70 OUTW - write word to I/O port
+	2 bytes - [val/var] port to write to
+	2 bytes - [val/var] value to write
+71 INB - read byte from I/O port and write it into a variable
+	2 bytes - [var] destination variable (result is 00h..FFh)
+	2 bytes - [val/var] port to read from
+72 INW - read word from I/O port and write it into a variable
+	2 bytes - [var] destination variable
+	2 bytes - [val/var] port to read from
+73 IMGBLIT - draw image data from screen buffer to actual screen, using an 8-frame dither effect
+	2 bytes - [val/var] X position in steps of 8 pixels
+	2 bytes - [val/var] Y position in steps of 1 pixels
+	2 bytes - [val/var] X size in steps of 8 pixels
+	2 bytes - [val/var] Y size in steps of 1 pixels
+74 CMD74 - ??
+	2 bytes - pointer to list of strings (absolute file offset)
+	Each of the strings is terminated by a 00 byte, just like inline [str].
+	The list is terminated by an empty string. (which consists of a single 00 byte)
+75 MOVS - copy string from script to variable memory
+	2 bytes - [var] destination variable to start at
+	? bytes - [str] string that is copied to variable memory
+	The 00 byte that terminates the string is copies as well.
+76 PRINTV - print text from variable memory
+	2 bytes - [var] variable where text begins
+77 GAMSAVE - save data to ANIGHT##.DSV
+	2 bytes - [val/var] slot ID of the file (1 .. 3)
+78 GAMLOAD - load data from ANIGHT##.DSV
+	2 bytes - [val/var] slot ID of the file (1 .. 3)
+79 LDFNT8 - load ANK font file
+	? bytes - [file path] font file
+	This loads a 2560 bytes large font file (usually "ANK_FONT.BIN") that is used to draw character codes 20..7F and A0..DF.
+7A VAR2SAV - copies the current variable memory to "save game" memory
+	no parameters
+7B SAV2VAR - copies "save game" memory to the current variable memory, then all scripts
+	no parameters
+7C GAMCHK - check existence of ANIGHT##.DSV and write the file's date/time to variable memory
+	2 bytes - [val/var] slot ID of the file (1 .. 3)
+	2 bytes - [var] variable to start writing date/time text to
+	When the file exists, it writes 18 bytes to variable memory (overwrites 9 variables). It then sets the "condition" flag to <true> (02h)
+	When the file is missing, it sets the "condition" flag to <false> (00h).
+7D CMD7D - ??
+	no parameters
+	This checks the byte at cs:9FC6h.
+	When the value is != 0, it sets the "condition" flag to <true> (02h).
+	When the value is == 0, it sets the "condition" flag to <false> (00h).
+7E KEYDWNT - ??
+	2 bytes - [var] destination for mask of pressed key
+	2 bytes - [val/var] number of frames to wait
+	This waits for the user to hold down a key.
+	The key code of the pressed key is returned in the destination variable.
+	After N frames (2nd parameter) without key being held, it returns and sets the destination variable to 0.
+	Note: The function will repeatedley trigger for held keys.
+7F CFGSAVE - save data to ANIGHT##.DSS
+	no parameters
+80 CFGLOAD - load data from ANIGHT##.DSS
+	no parameters
+
+Parameters
+----------
+[val/var] - This 2-byte value can either be a raw integer or a reference to a variable.
+	0000h..7FFFh = value 0000h..7FFFh
+	8000h..87FFh = work RAM, variable 000h..7FFh
+	8800h..8FFFh = save game RAM, variable 000h..7FFh
+	9000h..97FFh = settings RAM, variable 000h..7FFh
+	9800h..BFFFh = invalid variable
+	C000h..FFFFh = value C000h..FFFFh
+[var] - This 2-byte value references a variable and is expected to be in the range of [8000h..BFFFh].
+[str] - variable-length string, terminated by a 00 byte
+[file path] - variable-length file path
+	The first byte is the disk drive where the file is to be read from. It can be 0 or 1.
+	After that, the actual file name follows, which is a null-terminated string.
+
+Text drawing
+------------
+Texts are usual C-style strings that are terminated by a 00 byte.
+
+Single-byte characters (bytes 01..7F and A0..DF) are supported and drawn properly with 8 pixels width.
+They use the shorter font from ROM page 0. (i.e. not the mirror from pages 9/10)
+Double-byte Shift-JIS characters are always drawn 16 pixels wide. (Shift-JIS codes 8540..869E show up with incorrect padding.)
+
+The following byte codes are special:
+- 0A - increase Y position by 20 pixels (does NOT touch the X position)
+- 0D - reset X position

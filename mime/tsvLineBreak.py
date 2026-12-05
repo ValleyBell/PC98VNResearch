@@ -465,7 +465,15 @@ def add_breaks_to_line(text: str, line_cols: list, line_id: int) -> tuple:
 	# strip trailing spaces on all lines but the last one
 	for lid in range(len(lines) - 1):
 		lines[lid] = lines[lid].rstrip()
-	return ('\\n'.join(lines), (max_xpos, len(lines) - tbox_ybase))
+	if config.newline_mode == 0:
+		newline_str = "\\n"
+	elif config.newline_mode == 1:
+		newline_str = "\\r\\n"
+	elif config.newline_mode == 2:
+		newline_str = "\\r"
+	else:
+		newline_str = ""
+	return (newline_str.join(lines), (max_xpos, len(lines) - tbox_ybase))
 
 def remove_break_from_line(text: str, SENTENCE_END_CHRS: set) -> str:
 	is_newline = False
@@ -505,8 +513,17 @@ def remove_break_from_line(text: str, SENTENCE_END_CHRS: set) -> str:
 		if is_newline:
 			is_newline = False
 			next_pos = pos + chrlen
-			if text[next_pos : next_pos+2] == '\\\n':
-				next_pos += 2	# skip line end marker
+			if config.newline_mode == 0:
+				if text[next_pos : next_pos+2] == '\\\n':
+					next_pos += 2	# skip line end marker
+			elif config.newline_mode == 1:
+				if text[next_pos : next_pos+2] == '\\\r':
+					next_pos += 2	# skip line end marker #1
+				if text[next_pos : next_pos+2] == '\\\n':
+					next_pos += 2	# skip line end marker #2
+			elif config.newline_mode == 2:
+				if text[next_pos : next_pos+2] == '\\\r':
+					next_pos += 2	# skip line end marker
 			#print(f"Next: {text[next_pos : next_pos+2]}")
 			if keep_next_nl:
 				pass	# keep at the beginning of the text
@@ -609,6 +626,8 @@ def main(argv):
 	aparse.add_argument("-n", "--text-column", type=int, help="column to use for text to insert (1 = first column)", default=6)
 	aparse.add_argument("-q", "--quote-mode", type=int, help="mode for slanted quotation marks,\n" \
 			"0 = full-width,\n1/2 = half-width", default=1)
+	aparse.add_argument("-l", "--newline-mode", type=int, help="mode for line breaks,\n" \
+			"0 = \\n,\n1 = \\r\\n", default=0)
 	aparse.add_argument("-p", "--hyphenation", action="store_true", help="apply hyphenation to words when breaking lines (saves screen space)")
 	aparse.add_argument("in_file", help="input file (.TSV)")
 	aparse.add_argument("out_file", help="output file (.TSV)")
